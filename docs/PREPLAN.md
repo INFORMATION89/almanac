@@ -53,7 +53,7 @@ MVP: a working Google Calendar client implementing the approved core UI and basi
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
-See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation with a fixed monochrome + red direction; moodboard review pending. Preserve calendar-specific colors as a distinct data-encoding concern; exact treatment unresolved. No final token values or visual assets approved.
+See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation; monochrome + red is the default theme, with optional Material You dynamic colors. Calendar-specific colors must remain prominent and independent of theme selection. Moodboard review and exact treatment pending. No final token values or visual assets approved.
 
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.

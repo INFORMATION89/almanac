@@ -49,7 +49,7 @@ D037 Android 1.0 includes calendar sets, event templates, one-tap video meeting 
 D038 Favorite time zones and optional daily briefing deferred.
 D039 Natural-language event creation in 1.0, not MVP; deterministic English/Spanish approach and research requirement retained. Supersedes D036's original timing.
 D040 MVP is a functional calendar with the agreed UI design; additional 1.0 features do not gate MVP. Detailed acceptance criteria still to be frozen.
-D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Fixed palette rather than wallpaper-derived dynamic color is the working interpretation; calendar data colors remain separately approved by D014/D021, exact visual treatment pending.
+D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Default fixed palette with optional wallpaper-derived Material You dynamic colors (clarified by owner). Calendar-specific colors remain visible and should stand out against monochrome surfaces, independent of theme selection; exact visual treatment pending.
 
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
