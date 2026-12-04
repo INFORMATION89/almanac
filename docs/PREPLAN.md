@@ -11,7 +11,7 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Prototype: standard Material 3 Expressive. Motion UI migration required for 1.0 design phase; prefer native Compose animation and existing libraries. Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
 - Home-screen widgets in 1.0. Prioritize Live Updates for ongoing events (scheduled progress and remaining time, not upcoming event countdown); eligibility must be verified against Android policy. Android 14/15 fallback; no policy workarounds. Smartspacer optional, not a release priority. Apple Live Activities research deferred until iOS planning.
 - Directions actions for events with physical destinations; only installed compatible apps (Google Maps, Transit if supported, OSM-compatible clients). Verify actual handoff contracts.
-- No in-app generative AI. Research deterministic English/Spanish natural-language input; feature deferred until after 1.0.
+- No in-app generative AI. Deterministic English/Spanish natural-language event creation is a 1.0 target, not MVP; research maintained libraries before implementation.
 - Future optional integrations: Solstice/Meridian weather, Open-Meteo fallback, Commonplace notes/tasks through PSC (interoperability implementation belongs in PSC), MCP, additional calendar providers. Core works without integrations.
 - No generated project artwork; AI-assisted icons/mockups allowed. Use licensed real assets. Desktop UX may learn from Notion Calendar, but native performance is a goal.
 
@@ -44,9 +44,16 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Preserve and open existing attachments; adding files deferred. Manual participant email entry and optional native contact picker.
 - Ask before sending invitations or notifying attendees of material changes, within provider-supported semantics; research notification restrictions and communicate any unavoidable delivery behavior. Accept/decline/tentative offline with pending status and durable queue.
 - Undo personal-event deletions; explicit confirmation before attendee-affecting cancellations. Specify safe undo and delivery ordering in sync block.
-- Research deterministic English/Spanish natural-language parsers; feature deferred until after 1.0.
+- Natural-language creation moved into 1.0 by the owner (supersedes initial Block 05 deferral). Research deterministic English/Spanish parsers; confirm parsed fields before saving.
 
-Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Candidate additions require separate owner approval.
+Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approved calendar sets, templates, one-tap meeting join, non-destructive duplicate consolidation, condensed secondary calendars, ICS sharing and optional month heatmap for 1.0. Favorite time zones and daily briefing are deferred.
+
+## MVP versus Android 1.0
+MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: sign-in, calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Exact account, recurrence-editing and reminders allocation to be frozen in later blocks.
+1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
+
+## Visual direction
+See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation with a fixed monochrome + red direction; moodboard review pending. Preserve calendar-specific colors as a distinct data-encoding concern; exact treatment unresolved. No final token values or visual assets approved.
 
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
@@ -57,8 +64,8 @@ Google sync: research incremental tokens, conditional writes/ETags, durable muta
 M0 — product and architecture specification, research, decision log, task graph and explicit owner approval.
 M1 — working shared architecture and native interoperability proof with fixtures.
 M2 — Google provider, auth, offline sync and correctness tests.
-M3 — working Android app with Schedule/Month and event workflows.
-M4 — alpha: reminders, widgets, search/navigation and eligible Live Updates as approved.
+M3 — functional Android MVP with approved Schedule/Month UI and core event workflows.
+M4 — alpha: complete remaining approved calendar capabilities, reminders, widgets, search/navigation, competitive features and eligible Live Updates; natural-language research and implementation allocation to be frozen.
 M5 — visual design and Motion UI migration.
 M6 — beta: reliability, privacy, accessibility, battery and performance verification.
 M7 — Android 1.0, release and support documentation.

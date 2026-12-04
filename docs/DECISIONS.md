@@ -42,7 +42,14 @@ D032 Preserve conferencing links; create Meet where supported; preserve/open att
 D033 Manual email and optional native contact picker.
 D034 Ask before sending invitations or material-change notices where supported; offline RSVP queue and pending state.
 D035 Personal deletion undo; confirm attendee-affecting cancellations.
-D036 Deterministic English/Spanish parser research; natural-language entry post-1.0.
+D036 Deterministic English/Spanish parser research; initial post-1.0 allocation superseded by D039.
+
+## 2026-12-04 — Competitive features and release direction accepted
+D037 Android 1.0 includes calendar sets, event templates, one-tap video meeting join, non-destructive duplicate event consolidation, condensed secondary calendars, ICS event sharing and optional month heatmap.
+D038 Favorite time zones and optional daily briefing deferred.
+D039 Natural-language event creation in 1.0, not MVP; deterministic English/Spanish approach and research requirement retained. Supersedes D036's original timing.
+D040 MVP is a functional calendar with the agreed UI design; additional 1.0 features do not gate MVP. Detailed acceptance criteria still to be frozen.
+D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Fixed palette rather than wallpaper-derived dynamic color is the working interpretation; calendar data colors remain separately approved by D014/D021, exact visual treatment pending.
 
 ## Open
-Remaining design details and gesture validation, editor edge cases, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for unapproved feature candidates. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor edge cases, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
