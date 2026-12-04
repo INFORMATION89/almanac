@@ -15,6 +15,17 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Future optional integrations: Solstice/Meridian weather, Open-Meteo fallback, Commonplace notes/tasks through PSC (interoperability implementation belongs in PSC), MCP, additional calendar providers. Core works without integrations.
 - No generated project artwork; AI-assisted icons/mockups allowed. Use licensed real assets. Desktop UX may learn from Notion Calendar, but native performance is a goal.
 
+## Confirmed calendar functionality (Block 03)
+- Google calendars only for 1.0; no independent local-only calendars. Offline cache and pending mutations remain local.
+- Select, create, rename and manage calendars within provider permissions.
+- Timed, all-day and multi-day events; full recurrence and individual occurrence editing.
+- Invite participants and respond to invitations; explicitly specify notification and offline side effects in later blocks.
+- Respect Google colors with optional local overrides; define override scope later.
+- Offline search plus remote results when needed, with clear offline coverage and deduplication; verify provider limits.
+- Preserve existing special Google event types and provider-specific fields; creation of special types is not required. Never silently degrade read-only or unsupported fields.
+- Display calendar-provided events including birthdays where accessible; separate task management and Google Tasks integration deferred.
+- English and Spanish for 1.0; localization-ready architecture.
+
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
 
@@ -32,13 +43,13 @@ M7 — Android 1.0, release and support documentation.
 M8 — separate desktop design freeze and native implementation.
 M9 — optional ecosystem integrations.
 
-Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search and reminders are proposals requiring confirmation. Name availability is not formally cleared; review before public release.
+Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search is confirmed; reminders and milestone allocation remain to be specified. Name availability is not formally cleared; review before public release.
 
 ## Decision blocks
 01 foundations — confirmed.
 02 naming/identity — Almanac selected for repository; legal clearance pending.
-03 calendar functionality — next.
-04 day/month navigation and interactions.
+03 calendar functionality — confirmed.
+04 day/month navigation and interactions — next.
 05 event editor and attendee behavior.
 06 accounts/provider capabilities.
 07 offline sync and conflicts.

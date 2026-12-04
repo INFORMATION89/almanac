@@ -12,5 +12,15 @@ D008 repository/product working name Almanac; formal clearance pending.
 D009 future optional weather, PSC/Commonplace, other providers and MCP; no in-app generative AI.
 D010 no code until first viable product decisions and design freeze; Sonnet-first, maintainability and cost-aware verification.
 
+## 2026-12-04 — Block 03 accepted
+D011 Google calendars only; select/create/rename/manage within provider permissions.
+D012 Timed, all-day and multi-day events; full recurrence and individual occurrence editing.
+D013 Invite attendees and respond to invitations.
+D014 Google colors with optional local overrides.
+D015 Offline search with additional remote results when needed.
+D016 Preserve existing special Google event types; their creation is not required.
+D017 Display calendar-provided events; separate task management deferred.
+D018 English and Spanish for 1.0; localization-ready architecture.
+
 ## Open
-Calendar capabilities, interaction details, editor, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Interaction details, editor, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
