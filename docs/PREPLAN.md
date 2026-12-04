@@ -1,0 +1,56 @@
+# Almanac — M0 pre-plan
+
+Status: planning, not frozen. Updated 2026-12-04.
+Purpose: produce a comprehensive specification and ordered, testable implementation plan before coding. Confirmed requirements below are distinct from proposals and research questions.
+
+## Confirmed product decisions (Block 1 and subsequent corrections)
+- Working product name: Almanac. Public open-source distribution; Apache-2.0 approved (license text and release naming clearance pending).
+- Android first, Android 14+; shared Rust core, native UIs. No Electron or mandatory independently hosted server. Keep iOS compatible without committing to release; Windows/macOS planning follows Android.
+- Direct Google Calendar API; multiple Google accounts; offline read/create/edit/delete with durable local changes uploaded on reconnect. Additional providers optional after first release.
+- Two main destinations: Schedule and Month. Schedule is one day per vertically paged screen, swipe up for next day and down for previous, never a continuous multi-day agenda. Month is a split calendar grid and selected-day events. Return to today and optional week numbers. Event creation placement and overflowing-day gestures remain to be decided.
+- Prototype: standard Material 3 Expressive. Motion UI migration required for 1.0 design phase; prefer native Compose animation and existing libraries. Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
+- Home-screen widgets in 1.0. Prioritize Live Updates for ongoing events (scheduled progress and remaining time, not upcoming event countdown); eligibility must be verified against Android policy. Android 14/15 fallback; no policy workarounds. Smartspacer optional, not a release priority. Apple Live Activities research deferred until iOS planning.
+- Directions actions for events with physical destinations; only installed compatible apps (Google Maps, Transit if supported, OSM-compatible clients). Verify actual handoff contracts.
+- No in-app generative AI. Natural-language input may be considered via deterministic parsers after research; not approved yet.
+- Future optional integrations: Solstice/Meridian weather, Open-Meteo fallback, Commonplace notes/tasks through PSC (interoperability implementation belongs in PSC), MCP, additional calendar providers. Core works without integrations.
+- No generated project artwork; AI-assisted icons/mockups allowed. Use licensed real assets. Desktop UX may learn from Notion Calendar, but native performance is a goal.
+
+## Proposed architecture (not frozen)
+Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
+
+Google sync: research incremental tokens, conditional writes/ETags, durable mutation queue, idempotent creates, retries, token invalidation and conflict handling. No webhook-dependent promise of immediate synchronization. Establish account isolation and safe disconnect behavior. Recurrence, time zones, all-day dates, invitation side effects and lossless provider round-tripping require dedicated specifications. Google OAuth verification and distribution feasibility are early gates.
+
+## Proposed milestones (ordering subject to freeze)
+M0 — product and architecture specification, research, decision log, task graph and explicit owner approval.
+M1 — working shared architecture and native interoperability proof with fixtures.
+M2 — Google provider, auth, offline sync and correctness tests.
+M3 — working Android app with Schedule/Month and event workflows.
+M4 — alpha: reminders, widgets, search/navigation and eligible Live Updates as approved.
+M5 — visual design and Motion UI migration.
+M6 — beta: reliability, privacy, accessibility, battery and performance verification.
+M7 — Android 1.0, release and support documentation.
+M8 — separate desktop design freeze and native implementation.
+M9 — optional ecosystem integrations.
+
+Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search and reminders are proposals requiring confirmation. Name availability is not formally cleared; review before public release.
+
+## Decision blocks
+01 foundations — confirmed.
+02 naming/identity — Almanac selected for repository; legal clearance pending.
+03 calendar functionality — next.
+04 day/month navigation and interactions.
+05 event editor and attendee behavior.
+06 accounts/provider capabilities.
+07 offline sync and conflicts.
+08 recurrence/time zones.
+09 reminders/Live Updates.
+10 widgets/directions.
+11 privacy/security.
+12 Rust architecture and contracts.
+13 dependency and platform research.
+14 testing/performance/accessibility.
+15 development and AI policy.
+16 release scope and criteria.
+17 final design freeze.
+
+Technical choices may be made by agents with documented evidence when they do not alter product scope, privacy, cost, major architecture or compatibility. Owner decides material tradeoffs; present plain-language pros/cons and recommended defaults. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.

@@ -1,0 +1,7 @@
+# Almanac agent instructions
+
+Read [RULES.md](RULES.md), [CONTINUE.md](CONTINUE.md), and [docs/PREPLAN.md](docs/PREPLAN.md) first. M0 planning is active; no implementation is authorized. Treat confirmed decisions as binding and proposals as unresolved. Record changes in the decision log. Do not interpret a planning PR merge as permission to begin coding.
+
+During implementation (only after explicit freeze approval), read the assigned task and only its relevant specification sections. Work on a branch, not main. Do not merge without owner authorization. Make coherent commits, test against acceptance criteria, update docs and handoff, disclose unverified behavior. Sign PR descriptions with "Made by ChatGPT" when authored by ChatGPT. Do not claim a test passed unless it ran successfully.
+
+Default coding agent: Claude Sonnet. Opus is optional for difficult second-pass architecture/debugging reviews, never a default prerequisite. Prefer concise handoffs and bounded context. No real calendar data or credentials in agent prompts, logs or fixtures.

@@ -1,0 +1,16 @@
+# Decision log
+
+## 2026-12-04 — accepted
+D001 public open-source; Apache-2.0 licensing direction.
+D002 shared Rust core, native platform UIs, Android first (14+).
+D003 no independently hosted servers; direct Google Calendar API, multiple accounts.
+D004 widgets in 1.0; iOS compatibility without release commitment.
+D005 Schedule one calendar day per vertically paged screen, not multi-day scroll; Month split grid and selected-day list.
+D006 prioritize ongoing-event progress Live Updates subject to platform eligibility; Smartspacer optional and lower priority.
+D007 standard Material 3 Expressive prototype; Motion UI design phase for 1.0; research Haze and Compose, prefer platform/library functionality.
+D008 repository/product working name Almanac; formal clearance pending.
+D009 future optional weather, PSC/Commonplace, other providers and MCP; no in-app generative AI.
+D010 no code until first viable product decisions and design freeze; Sonnet-first, maintainability and cost-aware verification.
+
+## Open
+Calendar capabilities, interaction details, editor, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
