@@ -32,5 +32,17 @@ D024 Expand event cards into detail pages.
 D025 Open today by default; preserve navigation during active session.
 D026 Current-time indicator and ongoing-event highlighting.
 
+## 2026-12-04 — Block 05 accepted
+D027 Full-screen editor, expandable advanced options.
+D028 Configurable 60-minute duration and default writable calendar; contextual time or next convenient slot.
+D029 Recoverable local drafts and discard confirmation.
+D030 Duplicate and move events within provider capabilities; confirm organizer changes.
+D031 Free-text location with optional external map selection.
+D032 Preserve conferencing links; create Meet where supported; preserve/open attachments, defer addition.
+D033 Manual email and optional native contact picker.
+D034 Ask before sending invitations or material-change notices where supported; offline RSVP queue and pending state.
+D035 Personal deletion undo; confirm attendee-affecting cancellations.
+D036 Deterministic English/Spanish parser research; natural-language entry post-1.0.
+
 ## Open
-Remaining design details and gesture validation, editor, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor edge cases, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for unapproved feature candidates. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

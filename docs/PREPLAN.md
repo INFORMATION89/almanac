@@ -11,7 +11,7 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Prototype: standard Material 3 Expressive. Motion UI migration required for 1.0 design phase; prefer native Compose animation and existing libraries. Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
 - Home-screen widgets in 1.0. Prioritize Live Updates for ongoing events (scheduled progress and remaining time, not upcoming event countdown); eligibility must be verified against Android policy. Android 14/15 fallback; no policy workarounds. Smartspacer optional, not a release priority. Apple Live Activities research deferred until iOS planning.
 - Directions actions for events with physical destinations; only installed compatible apps (Google Maps, Transit if supported, OSM-compatible clients). Verify actual handoff contracts.
-- No in-app generative AI. Natural-language input may be considered via deterministic parsers after research; not approved yet.
+- No in-app generative AI. Research deterministic English/Spanish natural-language input; feature deferred until after 1.0.
 - Future optional integrations: Solstice/Meridian weather, Open-Meteo fallback, Commonplace notes/tasks through PSC (interoperability implementation belongs in PSC), MCP, additional calendar providers. Core works without integrations.
 - No generated project artwork; AI-assisted icons/mockups allowed. Use licensed real assets. Desktop UX may learn from Notion Calendar, but native performance is a goal.
 
@@ -35,6 +35,18 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Expand an event card into its detail page; final motion and reduced-motion behavior to be specified during design.
 - Open today by default on a new app session; preserve navigation within the active session.
 - Show a current-time indicator and highlight ongoing events. Final placement in a collapsed-hours timeline remains a design detail.
+
+## Confirmed event editor and attendee behavior (Block 05)
+- Full-screen editor with expandable advanced options; configurable default duration of 60 minutes and configurable default writable calendar.
+- Use contextual event time when available, otherwise next convenient slot; exact rounding and date-boundary behavior to be specified. Recoverable local drafts and discard confirmation.
+- Duplicate events and move between calendars where supported, with confirmation for organizer changes. Never blindly copy conference credentials or trigger attendee notifications.
+- Free-text location, optionally select via external map app where supported. Preserve existing conference links and support Google Meet creation where available.
+- Preserve and open existing attachments; adding files deferred. Manual participant email entry and optional native contact picker.
+- Ask before sending invitations or notifying attendees of material changes, within provider-supported semantics; research notification restrictions and communicate any unavoidable delivery behavior. Accept/decline/tentative offline with pending status and durable queue.
+- Undo personal-event deletions; explicit confirmation before attendee-affecting cancellations. Specify safe undo and delivery ordering in sync block.
+- Research deterministic English/Spanish natural-language parsers; feature deferred until after 1.0.
+
+Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Candidate additions require separate owner approval.
 
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
@@ -60,8 +72,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 02 naming/identity — Almanac selected for repository; legal clearance pending.
 03 calendar functionality — confirmed.
 04 day/month navigation and interactions — confirmed.
-05 event editor and attendee behavior — next.
-06 accounts/provider capabilities.
+05 event editor and attendee behavior — confirmed.
+06 accounts/provider capabilities — next.
 07 offline sync and conflicts.
 08 recurrence/time zones.
 09 reminders/Live Updates.
