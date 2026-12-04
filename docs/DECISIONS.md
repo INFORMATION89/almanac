@@ -51,5 +51,17 @@ D039 Natural-language event creation in 1.0, not MVP; deterministic English/Span
 D040 MVP is a functional calendar with the agreed UI design; additional 1.0 features do not gate MVP. Detailed acceptance criteria still to be frozen.
 D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Default fixed palette with optional wallpaper-derived Material You dynamic colors (clarified by owner). Calendar-specific colors remain visible and should stand out against monochrome surfaces, independent of theme selection; exact visual treatment pending.
 
+## 2026-12-04 — Block 06 accepted
+D042 Multiple Google accounts from MVP; personal and Workspace accounts subject to administrator authorization.
+D043 Combined view and per-calendar visibility toggles; all accessible shared calendars respecting permissions.
+D044 Minimum required OAuth scopes as features need them.
+D045 Preserve eligible cache and pending edits on expired authorization; request reconnection.
+D046 Warn about unsynchronized changes before account disconnect and local removal.
+D047 Create/rename/change settings/unsubscribe within provider capabilities; confirm destructive operations.
+D048 Preserve sharing; delegate sharing permission management to Google Calendar initially.
+D049 Local-only calendar color overrides; cross-account calendar sets.
+D050 Provider-neutral architecture; CalDAV, Outlook and iCloud research post-1.0.
+D051 Investigate supported alternatives to Google Play Services for authentication; not required for MVP.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

@@ -20,7 +20,7 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Select, create, rename and manage calendars within provider permissions.
 - Timed, all-day and multi-day events; full recurrence and individual occurrence editing.
 - Invite participants and respond to invitations; explicitly specify notification and offline side effects in later blocks.
-- Respect Google colors with optional local overrides; define override scope later.
+- Respect Google colors with optional local-only overrides; do not change provider colors.
 - Offline search plus remote results when needed, with clear offline coverage and deduplication; verify provider limits.
 - Preserve existing special Google event types and provider-specific fields; creation of special types is not required. Never silently degrade read-only or unsupported fields.
 - Display calendar-provided events including birthdays where accessible; separate task management and Google Tasks integration deferred.
@@ -48,8 +48,17 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 
 Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approved calendar sets, templates, one-tap meeting join, non-destructive duplicate consolidation, condensed secondary calendars, ICS sharing and optional month heatmap for 1.0. Favorite time zones and daily briefing are deferred.
 
+## Confirmed accounts and provider capabilities (Block 06)
+- MVP supports multiple personal Google and Google Workspace accounts; Workspace administrator restrictions must be respected. Combined view with individual calendar visibility toggles; all accessible shared calendars supported according to effective permissions.
+- Request minimum required OAuth permissions as features need them. Expired authorization retains eligible cached events and pending edits, shows reconnection request; do not treat revocation or confirmed loss of access as simple expiry.
+- Disconnecting warns about unsynchronized changes before removing local account data; safe discard/sync workflow to be specified in Blocks 07 and 11.
+- Create, rename, change settings and unsubscribe where supported and permitted; confirm destructive operations. Preserve existing sharing settings; delegate permission management to Google Calendar initially.
+- Calendar color overrides are local only; do not change provider colors. Calendar sets may span accounts.
+- Provider-neutral architecture; research CalDAV, Outlook and iCloud after 1.0. Investigate supported authorization on devices without Google Play Services; not an MVP requirement.
+- Isolate credentials, identity, access roles, caches, mutations and sync cursors by account; never upload an edit under another account. OAuth verification and on-device token renewal feasibility remain research gates.
+
 ## MVP versus Android 1.0
-MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: sign-in, calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Exact account, recurrence-editing and reminders allocation to be frozen in later blocks.
+MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Exact recurrence-editing and reminders allocation to be frozen in later blocks.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
@@ -80,8 +89,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 03 calendar functionality — confirmed.
 04 day/month navigation and interactions — confirmed.
 05 event editor and attendee behavior — confirmed.
-06 accounts/provider capabilities — next.
-07 offline sync and conflicts.
+06 accounts/provider capabilities — confirmed.
+07 offline sync and conflicts — next.
 08 recurrence/time zones.
 09 reminders/Live Updates.
 10 widgets/directions.
