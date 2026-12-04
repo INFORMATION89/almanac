@@ -7,7 +7,7 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Working product name: Almanac. Public open-source distribution; Apache-2.0 approved (license text and release naming clearance pending).
 - Android first, Android 14+; shared Rust core, native UIs. No Electron or mandatory independently hosted server. Keep iOS compatible without committing to release; Windows/macOS planning follows Android.
 - Direct Google Calendar API; multiple Google accounts; offline read/create/edit/delete with durable local changes uploaded on reconnect. Additional providers optional after first release.
-- Two main destinations: Schedule and Month. Schedule is one day per vertically paged screen, swipe up for next day and down for previous, never a continuous multi-day agenda. Month is a split calendar grid and selected-day events. Return to today and optional week numbers. Event creation placement and overflowing-day gestures remain to be decided.
+- Two main destinations: Schedule and Month. Schedule is one day per vertically paged screen, swipe up for next day and down for previous, never a continuous multi-day agenda. Month is a split calendar grid and selected-day events. Return to today and optional week numbers. See Block 04 below for confirmed interaction behavior.
 - Prototype: standard Material 3 Expressive. Motion UI migration required for 1.0 design phase; prefer native Compose animation and existing libraries. Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
 - Home-screen widgets in 1.0. Prioritize Live Updates for ongoing events (scheduled progress and remaining time, not upcoming event countdown); eligibility must be verified against Android policy. Android 14/15 fallback; no policy workarounds. Smartspacer optional, not a release priority. Apple Live Activities research deferred until iOS planning.
 - Directions actions for events with physical destinations; only installed compatible apps (Google Maps, Transit if supported, OSM-compatible clients). Verify actual handoff contracts.
@@ -25,6 +25,16 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Preserve existing special Google event types and provider-specific fields; creation of special types is not required. Never silently degrade read-only or unsupported fields.
 - Display calendar-provided events including birthdays where accessible; separate task management and Google Tasks integration deferred.
 - English and Spanish for 1.0; localization-ready architecture.
+
+## Confirmed Schedule and Month interactions (Block 04)
+- Schedule is a compact chronological timeline with empty hours collapsed. Overlapping events remain chronological cards with overlap indicators rather than parallel lanes. Empty days have their own page.
+- Scroll overflowing content within a day; swiping beyond the content boundary changes the day. Preserve one-page-per-day snapping; test nested scrolling, accessibility and accidental paging.
+- Month uses vertical swipes between months, colored dots corresponding to calendars and an automatically content-adaptive split between the calendar grid and selected-day events. Keep the event list independently usable on dense days; exact layout and gesture arbitration remain design/test tasks.
+- Schedule and Month share the selected date. Both support return to today and optional week numbers as previously approved. Week start follows system locale with a manual override.
+- Integrate the add-event action into the toolbar, not a separate floating button. Provide contextual long-press creation shortcuts.
+- Expand an event card into its detail page; final motion and reduced-motion behavior to be specified during design.
+- Open today by default on a new app session; preserve navigation within the active session.
+- Show a current-time indicator and highlight ongoing events. Final placement in a collapsed-hours timeline remains a design detail.
 
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
@@ -49,8 +59,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 01 foundations — confirmed.
 02 naming/identity — Almanac selected for repository; legal clearance pending.
 03 calendar functionality — confirmed.
-04 day/month navigation and interactions — next.
-05 event editor and attendee behavior.
+04 day/month navigation and interactions — confirmed.
+05 event editor and attendee behavior — next.
 06 accounts/provider capabilities.
 07 offline sync and conflicts.
 08 recurrence/time zones.

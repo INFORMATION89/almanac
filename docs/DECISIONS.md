@@ -22,5 +22,15 @@ D016 Preserve existing special Google event types; their creation is not require
 D017 Display calendar-provided events; separate task management deferred.
 D018 English and Spanish for 1.0; localization-ready architecture.
 
+## 2026-12-04 — Block 04 accepted
+D019 Compact chronological timeline; collapse empty hours; overlap indicators on chronological cards; keep empty day pages.
+D020 Internal day scrolling; swipe beyond boundary for day paging.
+D021 Vertical month paging; calendar-colored dots; adaptive split view.
+D022 Shared selected date; locale week start with manual override.
+D023 Add-event action integrated into toolbar; contextual long-press shortcuts.
+D024 Expand event cards into detail pages.
+D025 Open today by default; preserve navigation during active session.
+D026 Current-time indicator and ongoing-event highlighting.
+
 ## Open
-Interaction details, editor, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
