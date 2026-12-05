@@ -204,3 +204,5 @@ Session 7 D187–D189: translucent detail sheet expanding to full-page details, 
 Session 8 D190–D191: quick translucent calendar panel grouped by account, immediate local visibility toggles, separate Settings access, calendar-set switcher at M4-09. Categorized settings with Material 3 Expressive tonal containers and subtle monthly tint; system light/dark default and manual override. Independent widget/reminder filters remain; no change to milestone allocation. No implementation.
 
 Session 9 D192–D194: adaptive contextual paragraph and granular local event classification, known holiday subscriptions, named occasions, safe meeting inference and generic fallback, no new scopes. More-detailed preference proposed. Google Tasks research recorded; integration remains deferred. See CONTEXTUAL_SUMMARY.md.
+
+Session 10 D195–D197: expressive editorial widgets with selectable compatible compositions, content/layout/calendar/privacy configuration, creative internal shapes, time-only privacy default; Compact/Adaptive/Detailed summary preference and manual holiday classification. Initial palette/shape study proposed in EDITORIAL_PALETTE_STUDY.md. No implementation.

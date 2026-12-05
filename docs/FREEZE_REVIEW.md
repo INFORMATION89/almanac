@@ -117,3 +117,6 @@ D190–D191: quick translucent calendar panel, account grouping, immediate local
 
 ## 19. Session 9 and holiday follow-up
 D192–D194: adaptive contextual summary, granular occasions/meetings/status and holiday calendar recognition; CONTEXTUAL_SUMMARY.md and C47–C52. Exact detail preference, thresholds and optional calendar classification remain proposals; Tasks integration deferred. Widget review, picker/catalog/token specimens and empirical gates open. No implementation authorized.
+
+## 20. Session 10 confirmation and session 11 proposal
+D195–D196 confirm widgets and time-only default, summary detail preference and manual holiday calendar classification. D197 palette/shape/artwork study is provisional. Actual rights-verified catalog, tokens, exact picker/remaining specimens, copy thresholds and runtime evidence remain open. No implementation authorization.

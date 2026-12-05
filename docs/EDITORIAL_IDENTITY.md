@@ -68,3 +68,5 @@ Month artwork covers the entire Month view, not just grid, and remains consisten
 
 ## P06/P08 session 4 (D174–D177)
 Preserve continuous monthly artwork beneath two Month panel states and shared toolbar; Haze planned for translucent layered surfaces, contrast-safe tint/scrim and opaque fallback. Keep event cards solid and independent of artwork. No change to catalog algorithm; exact glass/tint tokens and artwork renditions pending specimens.
+
+Session 10–11 (D195–D197): widgets use expressive shared identity with selectable compositions, content/layout/calendar filters/privacy and internal decorative shapes; no arbitrary palette/artwork overrides. New widget default time-only. See EDITORIAL_PALETTE_STUDY.md for proposed 13 seed palettes, shape and curation directions; no finalized values, production assets or catalog-lint proof. Preserve established rotation and rights policy, event color independence and maintained-library-first hybrid treatments.
