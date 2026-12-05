@@ -111,3 +111,6 @@ D184–D186: grouped B toolbar and editor confirmed. Event detail sheet preferen
 
 ## 17. Session 7 confirmation
 D187–D189: expandable translucent detail sheet with event-color title/tonal groups; full provider palette, custom RGB creation in M4-02 and separate calendar indicator confirmed. Expanded-swatch print reference recorded as deferred inspiration, not final picker. Settings/account, contextual paragraph, widget and catalog specimens/tokens and real provider proof remain pending. No implementation authorization.
+
+## 18. Session 8 confirmation
+D190–D191: quick translucent calendar panel, account grouping, immediate local visibility, separate Settings, calendar-set switcher at M4-09; categorized tinted Material settings, system appearance default/manual override. Contextual paragraph, widgets, exact picker/catalog/token specimens and empirical gates remain. No implementation authorization.
