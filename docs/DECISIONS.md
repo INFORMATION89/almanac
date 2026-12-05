@@ -110,5 +110,11 @@ D084 Contextual natural-language sentence on the Schedule screen summarizing sel
 D085 Contextual sentence widget and dynamic scheduled event percentage-remaining widget transitioning to end-of-day information requested; exact states, timing and release allocation pending.
 D086 Vibrant varied colors, day/month visual distinction, bold varied typography and non-AI dithered artwork requested. Preserve D041 calendar colors and optional Material You; reconcile expressive palettes with the default monochrome base during moodboard review. Procedural non-ML rendering is a candidate, not a final technique.
 
+## 2026-12-04 — Moodboard and interaction review
+D087 Owner proposed artwork from public sources/museums/galleries, without AI. Candidate policy: verified public-domain/CC0 or compatible licenses, per-item provenance and rights, offline fallback; no blanket fair-use assumption. Final providers/allocation open.
+D088 Owner proposed collapsing past events and revealing them by downward swipe. Interaction design pending, including paging arbitration and accessibility; no claim that time elapsed equals completion.
+D089 Owner reconsidering mandatory Motion UI; proposed supersession of D007 is Compose/Material-first with maintained libraries for verified gaps. Explicit approval pending; no implementation authorized.
+D090 Moodboard reviewed from 12 supplied references; visual proposals in DESIGN_DIRECTION.md, final design tokens and release allocation open.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

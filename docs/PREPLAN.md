@@ -8,12 +8,12 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Android first, Android 14+; shared Rust core, native UIs. No Electron or mandatory independently hosted server. Keep iOS compatible without committing to release; Windows/macOS planning follows Android.
 - Direct Google Calendar API; multiple Google accounts; offline read/create/edit/delete with durable local changes uploaded on reconnect. Additional providers optional after first release.
 - Two main destinations: Schedule and Month. Schedule is one day per vertically paged screen, swipe up for next day and down for previous, never a continuous multi-day agenda. Month is a split calendar grid and selected-day events. Return to today and optional week numbers. See Block 04 below for confirmed interaction behavior.
-- Prototype: standard Material 3 Expressive. Motion UI migration required for 1.0 design phase; prefer native Compose animation and existing libraries. Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
+- Prototype: standard Material 3 Expressive. Motion UI migration was previously required for 1.0; owner is reconsidering it. Proposed replacement is Material/Compose-first animations, maintained libraries for verified gaps, no mandatory Motion UI pending explicit approval. Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
 - Home-screen widgets in 1.0. Prioritize Live Updates for ongoing events (scheduled progress and remaining time, not upcoming event countdown); eligibility must be verified against Android policy. Android 14/15 fallback; no policy workarounds. Smartspacer optional, not a release priority. Apple Live Activities research deferred until iOS planning.
 - Directions actions for events with physical destinations; only installed compatible apps (Google Maps, Transit if supported, OSM-compatible clients). Verify actual handoff contracts.
 - No in-app generative AI. Deterministic English/Spanish natural-language event creation is a 1.0 target, not MVP; research maintained libraries before implementation.
 - Future optional integrations: Solstice/Meridian weather, Open-Meteo fallback, Commonplace notes/tasks through PSC (interoperability implementation belongs in PSC), MCP, additional calendar providers. Core works without integrations.
-- No generated project artwork; AI-assisted icons/mockups allowed. Use licensed real assets. Desktop UX may learn from Notion Calendar, but native performance is a goal.
+- No AI-generated project artwork; conventional procedural graphics and appropriately licensed real artwork are candidate approaches. AI-assisted icons/mockups remain allowed under prior decision, not production artwork. Desktop UX may learn from Notion Calendar, but native performance is a goal.
 
 ## Confirmed calendar functionality (Block 03)
 - Google calendars only for 1.0; no independent local-only calendars. Offline cache and pending mutations remain local.
@@ -102,10 +102,10 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
-1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
+1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, final design (Motion UI requirement under review), plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
-See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation; monochrome + red is the default theme, with optional Material You dynamic colors. Calendar-specific colors must remain prominent and independent of theme selection. Owner also requests vibrant varied colors, visual differentiation between days/months, bold varied typography, and non-AI artwork with dithering. Relationship between the monochrome base and expressive artwork/palettes awaits moodboard review. No final token values or visual assets approved.
+See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation; monochrome + red is the default theme, with optional Material You dynamic colors. Calendar-specific colors must remain prominent and independent of theme selection. Owner also requests vibrant varied colors, visual differentiation between days/months, bold varied typography, and non-AI artwork with dithering. Moodboard reviewed: editorial printed-calendar identity, independent temporal colors, prominent date typography, licensed collection artwork and procedural non-ML print effects. See design direction for detailed findings, proposed past-event collapse and native animation alternatives. No final token values or visual assets approved.
 
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
@@ -118,7 +118,7 @@ M1 — working shared architecture and native interoperability proof with fixtur
 M2 — Google provider, auth, offline sync and correctness tests.
 M3 — functional Android MVP with approved Schedule/Month UI and core event workflows.
 M4 — alpha: complete remaining approved calendar capabilities, reminders, widgets, search/navigation, competitive features and eligible Live Updates; natural-language research and implementation allocation to be frozen.
-M5 — visual design and Motion UI migration.
+M5 — visual design and animation refinement; mandatory Motion UI migration under review.
 M6 — beta: reliability, privacy, accessibility, battery and performance verification.
 M7 — Android 1.0, release and support documentation.
 M8 — separate desktop design freeze and native implementation.
