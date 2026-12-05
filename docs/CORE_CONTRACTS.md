@@ -126,3 +126,36 @@ Keep one serialized writer, max two concurrent account syncs, foreground stale t
 | C32 | Key unavailable during mutation commit | No acknowledged save, no plaintext fallback or destructive reset |
 
 P01/P02/P05 logical documentary baseline prepared; physical migrations, binding names and executable vectors remain M1/M2 evidence gates. Provider notification semantics and supported recurrence corpus require focused verification before affected implementation. No tests ran.
+
+## Revision 2026-12-05 — boundary, projections and added fixtures (P01/P02/P05/P07/P08)
+Follows ARCHITECTURE.md §Boundary execution model, §Time authority and §Recurrence adapter. Logical names; physical signatures frozen at M1-05.
+
+### Sync step operations (sans-I/O)
+| Operation | Guarantee |
+|---|---|
+| NextSyncAction(account) | Returns one of HttpRequest / Wait(until) / NeedsAuthorization / Idle. A returned HttpRequest whose effect is not idempotent (insert, patch, delete, RSVP) has already been persisted as in-flight with its request ID before return. Never returns a request for an account whose access epoch changed. |
+| ApplyResponse(request_id, status, headers subset, body) | One transaction: validates request ID and access epoch (stale → rejected, C27), maps body, advances stream/outbox state, returns a small status summary. Unknown request ID → typed error, no state change. |
+| ApplyTransportFailure(request_id, kind) | kind ∈ timeout, connection, cancelled, tls. Non-idempotent request → verify-required (C08); idempotent read → retryable with persisted backoff. |
+| ReportAuthorization(account, outcome) | granted(scopes, verified subject) / interaction-required / denied / revoked. Subject mismatch → account blocked, no data access (never switch account). |
+Headers passed to Rust are limited to those the contract needs (ETag, Retry-After, Date, Content-Type); response bodies never logged.
+
+### Projections for native OS surfaces
+| Projection | Content | Rules |
+|---|---|---|
+| ReminderSchedule(now, horizon) | Ordered list of (fire instant, reminder key, occurrence key, account, privacy class) for the next window, plus `next_recompute_at` | Deterministic from stored data + settings; reminder key stable across recomputation so native can deduplicate; excludes disconnected/blocked accounts and hidden calendars per per-calendar reminder settings; cancelled/declined occurrences excluded (C37). |
+| NotificationContent(reminder key, redaction level) | Title/time/location/join link or redacted placeholders | Redaction applied in Rust from settings; native never receives hidden fields when redacted. |
+| ProgressState(now, filters) | ongoing event (selected/prioritized), other-ongoing count, start/end instants, next event, end-of-day state, coverage | Overlap priority per Contextual facts; native renders remaining time with system chronometer from end instant, so no per-minute recomputation is required. |
+| WidgetSnapshot(widget config, now) | Day/month/next/progress/summary data limited to the widget's calendars and redaction setting; `valid_until` instant | Next update time = earliest of valid_until, next event boundary, midnight in display zone (C38). |
+| EditorialRecipe(civil date, surface class) | Resolved recipe IDs (EDITORIAL_IDENTITY.md) | Never depends on account data. |
+
+### Added synthetic cases (documentation only, not executed)
+| ID | Scenario | Required result |
+|---|---|---|
+| C33 | Weekly 00:30 event in a zone whose DST transition skips 00:00–01:00 | Affected instance not silently dropped or shifted; date marked partial until provider behaviour fixture decides (ARCHITECTURE.md) |
+| C34 | System tzdata newer than bundled tzdb with a rule change for the event zone | Newer database used; same local times on Schedule, widget and reminder |
+| C35 | Response applied after process restart for a request ID issued before restart | Accepted only if request still in-flight in store and access epoch unchanged |
+| C36 | Two reminders for different events at same minute | One alarm wake, two notifications, stable keys; no duplicates after recompute |
+| C37 | Event declined after reminder scheduled | Reminder removed at next recompute; already shown notification cancelled |
+| C38 | Widget snapshot across midnight in display zone with no events | Widget updates to new date at next allowed update; stale content labeled with its date, never shown as "today" |
+| C39 | Display zone override changed while widget/notification visible | Projections recomputed; local times consistent across surfaces |
+| C40 | Recurrence UNTIL in UTC with zoned DTSTART near DST | Last occurrence included iff its instant ≤ UNTIL |

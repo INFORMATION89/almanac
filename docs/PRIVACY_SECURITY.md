@@ -26,3 +26,24 @@ Status: decisions made under owner-delegated technical planning authority, 2026-
 - Google Workspace quota and usage tiers (review before release; no paid enrollment authorized): https://developers.google.com/workspace/guides/quota-usage-tiers
 
 Exact OAuth flows, provider policy compliance, storage library, key management, lock behavior, deletion semantics, data retention budgets and any costs require research/verification; these are requirements, not claims of completed implementation. Escalate material tradeoffs with a short plain-language explanation.
+
+## Storage key lifecycle (delegated decision, 2026-12-05; empirical proof M1-03)
+- One random 256-bit database key per installation, generated with the platform CSPRNG on first store creation. It is wrapped with an AES-GCM key held in Android Keystore (non-exportable, StrongBox when available, no user-authentication requirement so reminders and sync work while the screen is locked; app lock is UI-only, see above). The wrapped blob and IV live in app-private no-backup storage. Jetpack `security-crypto` is not used (deprecated).
+- Open: native unwraps, passes key bytes once to Rust for `PRAGMA key` (raw-key form), Rust clears its copy; native clears its buffer. No key in logs, exceptions, FFI debug output or diagnostics.
+- Failure: Keystore key missing/invalidated or decryption failure → store reports `key unavailable`; no plaintext fallback, no silent reset. User-facing recovery offers "reset local data and resync" with an explicit warning listing unsynced edits that will be lost (count only). This is the only path that deletes the database and it requires confirmation.
+- Before first unlock after reboot the app is not direct-boot aware: no store access, so reminders resume after unlock (PLATFORM_INTEGRATIONS.md states the user-visible consequence).
+- `PRAGMA temp_store=MEMORY`; WAL and journal are encrypted by SQLCipher (verify at M1-03); no other sensitive files except cached rendered artwork (not personal) and transient share/export files deleted after the share intent completes.
+
+## Backup decision (delegated)
+`android:allowBackup`-style cloud backup and device-to-device transfer exclude everything (data extraction rules exclude all domains). All preferences live in the encrypted store, so no non-sensitive subset is backed up; settings export (M4-07) is the supported transfer path. This satisfies D127 (backup of non-sensitive preferences was permitted, not required).
+
+## Network and data inventory (initial; must match observed traffic at M6-01)
+| Destination | Purpose | Data sent | Trigger | Retention on device |
+|---|---|---|---|---|
+| Google Play services (on-device API) | OAuth authorization, access tokens | Requested scopes, chosen account (by Play services) | Connect account, token renewal | Tokens not persisted by Almanac |
+| `openidconnect.googleapis.com` userinfo (exact endpoint verified at M2-04) | Verify account subject | Bearer token | After each new authorization | Subject ID + email in encrypted store |
+| `www.googleapis.com/calendar/v3` | Calendar list, events, mutations | Bearer token, calendar/event IDs, edited fields, sync tokens | Open, edits, refresh, background sync | Encrypted store until purge/disconnect |
+| `oauth2.googleapis.com/revoke` (or Play services revoke API) | Revoke on disconnect | Token | Explicit disconnect | — |
+| Optional artwork catalog host (TBD at M5-01) | Curated optional downloads | Catalog/asset IDs only; no account, calendar, location or device identifiers beyond what HTTPS inherently exposes | User opts into downloads | Artwork cache with storage controls |
+| Map/meeting/browser apps (local intents, not network) | Directions, join links | Location text or meeting URL | Explicit user tap | — |
+No other destination is permitted without a decision-log entry and an update of this table.
