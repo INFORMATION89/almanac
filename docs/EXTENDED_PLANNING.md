@@ -4,11 +4,11 @@
 ## Planning work packages (documentation only)
 | ID | Scope | Required exit evidence | State |
 |---|---|---|---|
-| P01 | Domain model and API boundary | Logical record definitions, identity, time, coverage, error and command semantics; dependency-independent contract examples | Draft in CORE_CONTRACTS.md; review pending |
-| P02 | Synchronization and durability | Pull/push state tables, commit points, recovery, conflicts, access loss, side effects, concrete fixture catalog | Draft in CORE_CONTRACTS.md; review pending |
-| P03 | Toolchain and licensing | Source-backed compatible candidate set, feature/API availability, license matrix, native packaging plan, list of empirical gates | Native compatibility requirement recorded; exact candidate versions and notices pending |
-| P04 | Google account and provider feasibility | Scope-to-feature table, OAuth project setup checklist, rate/cost model, user-visible auth and revocation states; no real test calls | Pending |
-| P05 | Time and recurrence semantics | RFC/provider behavior matrix; exceptions, DST, unsupported rules, editing and recovery test vectors | Initial cases in CORE_CONTRACTS.md; exhaustive review pending |
+| P01 | Domain model and API boundary | Logical record definitions, identity, time, coverage, error and command semantics; dependency-independent contract examples | Logical baseline and examples recorded; physical proof deferred |
+| P02 | Synchronization and durability | Pull/push state tables, commit points, recovery, conflicts, access loss, side effects, concrete fixture catalog | Logical transition/recovery baseline recorded; operation-specific proof deferred |
+| P03 | Toolchain and licensing | Source-backed compatible candidate set, feature/API availability, license matrix, native packaging plan, list of empirical gates | Partial: TOOLCHAIN_CANDIDATE.md baseline; exact Rust/native releases and Compose/Kotlin review pending |
+| P04 | Google account and provider feasibility | Scope-to-feature table, OAuth project setup checklist, rate/cost model, user-visible auth and revocation states; no real test calls | Candidate scope/account/quota plan recorded in GOOGLE_AUTHORIZATION.md; provider proof deferred |
+| P05 | Time and recurrence semantics | RFC/provider behavior matrix; exceptions, DST, unsupported rules, editing and recovery test vectors | Recurrence/time matrix and expanded fixtures recorded; corpus/provider proof deferred |
 | P06 | MVP design specification | Owner-reviewed Schedule, Month, editor and settings specimens, type/shape/color/motion tokens, initial artwork rights and accessible states | Pending |
 | P07 | Notifications, widgets and directions | API eligibility/fallback matrix, state transitions, permission and privacy behavior, launcher test plan | Pending |
 | P08 | Editorial identity | Catalog schema, stable selection and fallback rules, cache/rights policy and approved initial visual specimens | Pending |

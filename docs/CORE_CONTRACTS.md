@@ -79,3 +79,50 @@ Use narrow field masks to protect unrelated data. Google PATCH replaces provided
 | C18 | Widget and notification after disconnect | No private stale output; redacted/unavailable state. |
 
 Before implementation: finalize record cardinality/indexes, serialization/null/patch semantics, operation-level scope table, side-effect/recovery cases, exact configuration budgets and physical contract names; verify with source docs and later runtime proof. No fixtures executed or schema installed.
+
+## Extended M0 contract review (P01/P02/P05)
+Logical contract baseline, not a physical database or generated binding. Add constraints: internal account/calendar IDs immutable; provider principal unique by provider and subject; event unique by calendar plus remote ID; occurrence exception unique by series plus original start; mutation command ID unique per account; stream unique by account/resource/query fingerprint; conflict references pending mutation; drafts may exist independently of remote event. Enforce composite account-bound foreign references and index calendar/range, recurrence series/original start, pending queue due/dependencies and account access epoch. Persist raw provider JSON and typed projections in same transaction; raw data never a UI contract. Unknown enum values survive round trip. Serialize UTC instants and civil dates distinctly; original timezone and offset retained. Optional/absent/explicit null are distinct. Commands represent field operations (unchanged, set, clear), not whole UI snapshots. A clear operation must map to documented provider semantics; reject unsupported clearing. Arrays use full verified intended replacement or guarded operation-specific merge; no blind partial list writes.
+
+### Contract examples (synthetic, language-neutral)
+- Query day: selected civil date 2026-12-05, display zone America/Mexico_City, account A, calendar C, page limit 100; response includes rows, revision R7, complete/stale/partial coverage dimensions, optional cursor bound to query and revision. If revision changes while paging, restart or explicitly reconcile; never silently skip events.
+- Edit title: command Q1, account A/calendar C/event E, expected revision R7 and access epoch 3, title set to "Studio review"; no other fields changed, no attendee side-effect approval. Return durable pending Q1 only after transaction. Reusing same command ID with same payload returns existing result; different payload rejects. An already committed local command cannot be cancelled by cancelling the FFI request.
+- Error result: validation with field code and safe context; conflict with fresh revision and field groups; auth-required with affected account and user action; storage-unavailable without destructive reset. Do not expose raw exception bodies.
+- Coverage is two dimensions: completeness of selected range (complete/partial/unknown) and freshness (fresh/stale/offline); offline does not imply incomplete, stale does not mean missing. Explicitly combine per-calendar coverage; report no events only if all visible requested calendars have adequate coverage.
+
+### Recurrence/time semantics
+| Case | Required handling |
+|---|---|
+| DTSTART, RRULE, RDATE, EXDATE | Recurrence set in event zone; remove excluded starts, collapse duplicate starts; respect supported RFC 5545 semantics and preserve original rule text |
+| UNTIL and COUNT | Preserve inclusive UNTIL boundary, validate date/time form against DTSTART; count recurrence according to rule before exception suppression; reject unsupported ambiguous definitions rather than normalize destructively |
+| All-day recurrence | Civil dates and exclusive end; no timezone shift |
+| Moved instance | Keep recurringEventId and originalStartTime identity; range selection uses actual interval, including moved into/out of view |
+| Cancelled exception | Retain tombstone while parent exists; suppress occurrence; do not treat minimal cancelled payload as malformed event |
+| DST gap/overlap | For explicit user edits request resolution; RFC-generated recurrence invalid local starts handled according to applicable RFC/provider behavior, compare provider instances rather than force shift |
+| Series edit | Preserve unsupported attributes; individual instance update only for this occurrence; entire series updates master; this-and-following requires documented multi-step split |
+| Split | Preview affected occurrences, permissions, exception handling and approval; preserve master/exception references, persist step journal; if exception mapping unsupported block operation rather than lose exceptions. No remote atomicity or auto rollback that sends duplicate notices |
+| Provider projection | When unsupported local rule, fetch permitted instances for bounded range, indicate offline coverage; no fabricated expansion |
+
+References: https://developers.google.com/workspace/calendar/api/guides/recurringevents ; https://developers.google.com/workspace/calendar/api/v3/reference/events ; https://developers.google.com/workspace/calendar/api/v3/reference/events/instances ; https://www.rfc-editor.org/rfc/rfc5545 .
+
+### Initial configuration candidates (not measured)
+Keep one serialized writer, max two concurrent account syncs, foreground stale threshold 5 min, opportunistic background 60 min (OS may delay), exponential jittered retry starting 2 s capped 1 h except longer server delay, personal delete undo 10 s persisted before dispatch. Query page 100 rows, recurrence generation bounded by requested window plus explicit limit 10,000 candidates/query; limit hit returns incomplete coverage and no silent truncation. Calendar cache retains authorized history with user-controlled cleanup; pending mutation and draft never evicted by ordinary cache pressure. Artwork cache initial 64 MiB separate. These values are proposed configuration tokens, not UI literals; validate against fixture stress and device measurements before production freeze.
+
+### Additional synthetic cases (no execution)
+| ID | Scenario | Required result |
+|---|---|---|
+| C19 | Same command submitted twice with different payload | Reject second; no duplicate mutation |
+| C20 | Remote event field absent versus explicit clear | Preserve unchanged fields; clear only through verified operation |
+| C21 | Query pagination while new sync revision commits | Invalidate or reconcile cursor, no missing/duplicated rows |
+| C22 | DST gap explicit 02:30 edit in America/New_York on 2027-03-14 | No silent correction; request valid time or disclosed adjustment |
+| C23 | Ambiguous 01:30 on 2027-11-07 in America/New_York | Choose offset explicitly; preserve chosen instant |
+| C24 | RDATE duplicate and EXDATE exclusion | No duplicate occurrence; excluded occurrence suppressed |
+| C25 | Cancelled minimal exception with no title/end | Preserve cancellation identity and suppress original |
+| C26 | Exception moved from outside date range into it | Show at actual time with original occurrence ID |
+| C27 | Access epoch changes after token verified before response | Reject stale write/read commit; reconcile safely under new authorization |
+| C28 | Undo delete after process restart before deadline | Cancel pending command; no remote request |
+| C29 | Split series with unsupported exception mapping | Block before any remote side effect |
+| C30 | All visible calendars cached complete but offline | Preserve coverage, show stale/offline separately |
+| C31 | Recurrence budget exhausted | Explicit partial result, no false empty or endless expansion |
+| C32 | Key unavailable during mutation commit | No acknowledged save, no plaintext fallback or destructive reset |
+
+P01/P02/P05 logical documentary baseline prepared; physical migrations, binding names and executable vectors remain M1/M2 evidence gates. Provider notification semantics and supported recurrence corpus require focused verification before affected implementation. No tests ran.
