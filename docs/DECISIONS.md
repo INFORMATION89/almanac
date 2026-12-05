@@ -166,5 +166,12 @@ D122 Shared-element detail expansion and interruptible predictive back where sup
 D123 Subtle native haptics for meaningful interactions/page selection; respect system preferences and reduced-motion alternatives.
 D124 Centralized Compose/Material motion tokens; device-refresh-aware motion and physical-device frame-pacing verification. Exact parameters and performance budgets pending.
 
+## 2026-12-05 — Owner delegation and Block 11
+D125 Owner delegates routine logical technical choices with evidence/rationale; owner retains design/UI/UX collaboration, material tradeoffs and explicit freeze authorization. No implementation authority.
+D126 Delegated: no telemetry/analytics or automatic crash reporting; local redacted diagnostics with manual sharing; external connection transparency, least privilege and policy compliance.
+D127 Delegated: app-private storage with additional sensitive-data encryption; native protected credentials/keys, no sensitive backups, explicitly non-sensitive preferences only. Optional application lock and sensitive previews.
+D128 Delegated: authorized history with storage controls, separate calendar/artwork caches, protect pending changes; safe disconnect and revocation cleanup, permitted event/non-sensitive preferences export.
+D129 Delegated: responsible vulnerability disclosure, dependency audits and verified patches. Detailed privacy/storage/OAuth/backup requirements and verification gates in PRIVACY_SECURITY.md.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

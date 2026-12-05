@@ -133,6 +133,12 @@ MVP: a working Google Calendar client implementing the approved core UI and basi
 ## Visual direction
 See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation; single coherent expressive visual identity built on monochrome/red functional surfaces, temporal palettes and calendar data colors. No alternate minimal or Material You appearance under Block 10A (interpretation of single appearance; normal light/dark and accessibility behavior retained). Calendar-specific colors must remain prominent and independent of theme selection. Owner also requests vibrant varied colors, visual differentiation between days/months, bold varied typography, and non-AI artwork with dithering. Moodboard reviewed: editorial printed-calendar identity, independent temporal colors, prominent date typography, licensed collection artwork and procedural non-ML print effects. See design direction for detailed findings, proposed past-event collapse and native animation alternatives. Owner requires interruptible interactive motion approaching iOS fluidity without copying, and a simple deterministic date-based algorithm for cohesive palette/artwork/treatment variation; see DESIGN_DIRECTION.md. No final token values or visual assets approved.
 
+## Block 11 — Privacy/security (delegated decisions)
+- No telemetry/analytics or automatic crash reports. Local redacted diagnostics and user-initiated sharing. No separate account/server; document external data flows, least privilege and Google Limited Use compliance.
+- App-private storage plus established encryption at rest for sensitive data; native protected credentials/keys; exclude sensitive data from backup/transfer, allow explicitly non-sensitive preferences. Optional app lock and preview redaction. Exact implementation and allocation pending.
+- Configurable authorized history, separate artwork/calendar storage, preserve unsynced edits during cache cleanup; safe disconnect, explicit pending-change resolution, revoke where appropriate and purge confirmed inaccessible data/derived outputs. Permitted event and non-sensitive settings exports. Responsible security disclosure and dependency audits.
+- See [PRIVACY_SECURITY.md](PRIVACY_SECURITY.md) for requirements, policy references and verification gates.
+
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
 
@@ -169,12 +175,12 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 10D Schedule and Month layouts — confirmed.
 10E widget layouts and dynamic states — confirmed.
 10F motion and gesture specifications — confirmed.
-11 privacy/security — next.
-12 Rust architecture and contracts.
+11 privacy/security — delegated decisions recorded; implementation gates pending.
+12 Rust architecture and contracts — next (delegated technical planning).
 13 dependency and platform research.
 14 testing/performance/accessibility.
 15 development and AI policy.
 16 release scope and criteria.
 17 final design freeze.
 
-Technical choices may be made by agents with documented evidence when they do not alter product scope, privacy, cost, major architecture or compatibility. Owner decides material tradeoffs; present plain-language pros/cons and recommended defaults. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.
+Owner delegates routine technical planning choices to agents with documented rationale/evidence. Collaborate on design/UI/UX and user-visible behavior; escalate material scope, privacy, cost, major architecture or compatibility tradeoffs in plain language. No repeated approval forms for routine technical decisions. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.
