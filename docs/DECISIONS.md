@@ -116,5 +116,10 @@ D088 Owner proposed collapsing past events and revealing them by downward swipe.
 D089 Owner reconsidering mandatory Motion UI; proposed supersession of D007 is Compose/Material-first with maintained libraries for verified gaps. Explicit approval pending; no implementation authorized.
 D090 Moodboard reviewed from 12 supplied references; visual proposals in DESIGN_DIRECTION.md, final design tokens and release allocation open.
 
+## 2026-12-04 — Additional motion and artwork requirements
+D091 All interactive animations interruptible, responsive and reversible where applicable; preserve position/velocity where meaningful, target iOS-quality fluidity without copying. Native Compose-first approach, reduced-motion support and device verification required.
+D092 Simple deterministic non-ML algorithm to select compatible colors, artwork and processing for varied yet cohesive temporal identities. Curated compatibility catalog, stable date seeds and rights/contrast/fallback safeguards proposed; exact parameters pending.
+D093 Pretty Progress reviewed as a reference for separable progress data and reusable rendering styles; not a mandate to reproduce its features or designs.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
