@@ -152,5 +152,11 @@ D112 Month artwork behind grid; filled selected-date indicator, calendar-colored
 D113 Shared bottom toolbar Schedule/Month/Today/Add; contextual artwork information action; existing Material Symbols/native icons, no bespoke collection.
 D114 Artwork-derived Schedule surface tint allowed (refines D105); month-specific curated shapes, including selected-date shapes, and creative dynamic shape usage where appropriate. Preserve accessibility, independent calendar colors and interruptible motion; Material/Compose-first implementation. Exact shape and tint tokens pending.
 
+## 2026-12-04 — Block 10E accepted
+D115 Widgets share monthly/daily palettes, artwork and shapes; reusable typography/artwork/bar/matrix layouts; adapt date composition to size; editorial date includes artwork and shape.
+D116 Configure content, layout and calendar filters within shared identity. Automatically transition ongoing/next/end-of-day states, emphasize remaining time/percentage; prioritized overlapping event with additional-event indicator.
+D117 End of scheduled day: show finished-day message, collapse finished day and show tomorrow's schedule in same page/surface. Interpreted as labeled inline next-day preview on Schedule (no change to selected day or one-day navigation); widget representation size-adaptive. Exact extent/gestures pending.
+D118 Adapt widget refresh to supported Android mechanisms, no guaranteed live custom percentage refresh.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

@@ -86,7 +86,7 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Android reference: https://developer.android.com/develop/ui/views/notifications/live-update (ongoing, user-initiated and time-sensitive activities; upcoming calendar events explicitly inappropriate). Automatic promotion of ordinary ongoing calendar events is not established; do not promise universal promotion.
 
 ## Confirmed widgets and directions (Block 10)
-- Widgets after MVP, before 1.0: next event, daily schedule and month; responsive sizing; follow app theme by default with per-widget appearance controls. Choose individual calendars or a calendar set per widget.
+- Widgets after MVP, before 1.0: next event, daily schedule and month; responsive sizing; share app editorial identity; per-widget content/layout controls (Block 10E refines appearance controls). Choose individual calendars or a calendar set per widget.
 - Daily widget: previous/next day and return to today. Month widget: navigate months and open selected dates in Almanac. Open events, create events and expose contextual actions where supported.
 - Update from local data on edits, sync and relevant time boundaries, respecting OS limits. Optional hiding of sensitive event titles/details; respect account access and invalidate removed data. Evaluate Jetpack Glance and launcher capabilities before implementation.
 - Directions via installed Google Maps, Transit and compatible map apps where supported. Remember preferred app, allow manual selection; support walking/driving/cycling/public transit when the receiving app supports them. Pass destination only on explicit user action; no background location access. Unrecognized locations may be opened as text or copied. Defer integrated travel estimates; receiving navigation app calculates routes. Transit handoff contract remains unverified.
@@ -117,6 +117,10 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Small Schedule date above artwork, collapsing editorial header, fully colored calendar-specific event cards, separate compact all-day section, ongoing scheduled progress and artwork/contextual empty-day state.
 - Artwork behind Month grid, filled selected-date indicator (month-varying shape allowed), calendar-colored dots, adaptive selected-day event panel. Shared bottom toolbar for Schedule, Month, Today and Add; contextual artwork information action; existing Material Symbols/native icons.
 - Artwork-derived tints may integrate into Schedule surfaces. Curated month-specific shapes and dynamic creative shape use where appropriate; extend editorial identity recipe with shape/tint roles. Keep calendar colors, semantics, legibility, touch targets and motion requirements independent. Material/Compose shapes first, no custom framework. See DESIGN_DIRECTION.md; exact tokens and shape assignments pending.
+
+## Block 10E confirmed widgets and end-of-day behavior
+- Shared monthly/daily identity, reusable typography/artwork/bar/matrix layouts, responsive date/artwork/shape compositions; content/layout/calendar filter settings. Automatic ongoing/next/end-of-day progress with remaining percentage/time, prioritized overlapping event plus additional-event indicator. Respect Android refresh limitations.
+- At end of scheduled day show completion message, collapse finished day and show tomorrow's schedule in the same surface. For Schedule interpret as a labeled next-day preview within the selected-day page, retaining one-day navigation; compact widgets adapt to space. Exact preview density, overlap priority and time-boundary states pending; see DESIGN_DIRECTION.md.
 
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation, contextual Schedule sentence and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
@@ -159,7 +163,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 10B color and editorial identity — confirmed.
 10C artwork selection and processing — confirmed.
 10D Schedule and Month layouts — confirmed.
-10E widget layouts and dynamic states — next (visual planning sub-block).
+10E widget layouts and dynamic states — confirmed.
+10F motion and gesture specifications — next (visual planning sub-block).
 11 privacy/security — next (after contextual summary and moodboard review if owner prefers).
 12 Rust architecture and contracts.
 13 dependency and platform research.
