@@ -108,3 +108,6 @@ D181–D183 recorded. Icon-only persistent toolbar, top-corner settings/search, 
 
 ## 16. Session 6 and event color follow-up
 D184–D186: grouped B toolbar and editor confirmed. Event detail sheet preference tentative; no final transition approval. Google modern event labels documented (EVENT_COLORS.md), narrow metadata read scope and bounded extra calls, unknown preservation and color fixtures C41–C46. Existing label display/assignment in MVP, custom definition management proposed in M4-02 pending UX approval. Real provider migration/role/conditional-write proof, design tokens/specimens and freeze open. No implementation authorized.
+
+## 17. Session 7 confirmation
+D187–D189: expandable translucent detail sheet with event-color title/tonal groups; full provider palette, custom RGB creation in M4-02 and separate calendar indicator confirmed. Expanded-swatch print reference recorded as deferred inspiration, not final picker. Settings/account, contextual paragraph, widget and catalog specimens/tokens and real provider proof remain pending. No implementation authorization.
