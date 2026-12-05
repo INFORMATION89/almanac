@@ -146,5 +146,11 @@ D108 One primary artwork per month, related daily compositions; vary crop, scale
 D109 Accessible artwork information page for source, creator and rights.
 D110 Preserve date compositions after catalog updates; cache and reuse processed renditions across surfaces. Exact cache/recipe mechanics pending; rights and lawful removal take precedence.
 
+## 2026-12-04 — Block 10D accepted
+D111 Small Schedule date above artwork; collapse header to compact date; fully colored calendar-specific event cards; separate compact all-day section; ongoing scheduled progress; artwork/contextual empty days.
+D112 Month artwork behind grid; filled selected-date indicator, calendar-colored dots, adaptive event panel.
+D113 Shared bottom toolbar Schedule/Month/Today/Add; contextual artwork information action; existing Material Symbols/native icons, no bespoke collection.
+D114 Artwork-derived Schedule surface tint allowed (refines D105); month-specific curated shapes, including selected-date shapes, and creative dynamic shape usage where appropriate. Preserve accessibility, independent calendar colors and interruptible motion; Material/Compose-first implementation. Exact shape and tint tokens pending.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
