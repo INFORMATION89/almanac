@@ -86,5 +86,15 @@ D068 All-day dates independent of device zone; multi-day events on every relevan
 D069 Preserve intended local recurrence time through DST; explain ambiguous/nonexistent editing times.
 D070 System time format with manual 12/24-hour override; ISO week numbers default, optional locale numbering.
 
+## 2026-12-04 — Block 09 accepted
+D071 Basic reminders from MVP; Google calendar defaults and event overrides; local offline scheduling.
+D072 Explain duplicate notifications; per-calendar controls; snooze/open/directions/join actions where applicable; selectable snooze with configurable default.
+D073 Relevant recent missed reminders without flooding; optional newly detected invitation/cancellation/significant-change notifications.
+D074 Owner desires automatic tracking of every timed event. Separately approved eligibility: finite timed, meaningful user-initiated tracking, no all-day events. Actual automatic promotion subject to platform policy validation; no bypass; use compliant fallback if ineligible.
+D075 Scheduled event name/progress/elapsed/remaining; one selected event by default, switchable.
+D076 Auto-dismiss at end, allow early dismissal; optional standard ongoing timer fallback.
+D077 Respect lock-screen privacy and offer additional content hiding.
+D078 Smartspacer optional after 1.0; system timers and scheduled updates, no continuous background execution.
+
 ## Open
-Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

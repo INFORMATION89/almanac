@@ -76,8 +76,17 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Follow system 12/24-hour preference with manual override. ISO week numbering default, optional locale-specific numbering; week start remains independently configurable per Block 04.
 - Mandatory fixtures: leap years, month boundaries, DST gaps/overlaps, time-zone changes and travel, recurrence exceptions and cancellations, all-day boundaries, series edits and offline expansion. Library choice, supported custom rule UI, split-series transaction/recovery semantics and timezone data update policy remain to be specified before freeze.
 
+## Confirmed reminders and Live Updates (Block 09)
+- Basic reminders in MVP. Respect Google calendar defaults and event overrides; schedule locally from cached events including offline. Explain possible duplicates with Google Calendar and offer per-calendar reminder controls.
+- Notifications support snooze with selectable durations/configurable default, open event, directions and meeting join where applicable. Show relevant recent missed reminders without flooding. Optional alerts for newly detected invitations, cancellations and significant changes; delivery is limited by synchronization availability.
+- Owner prefers automatic tracking of every timed event, not manual per-event activation. Simultaneously approved eligibility constraint: only timed, finite events with meaningful user-initiated tracking; exclude all-day events. Interpret automatic tracking as the desired product behavior, not blanket permission to promote all timed events. Track one selected event by default, allow switching. Automatic promoted Live Updates require documented policy and platform validation; if not eligible, use an opt-in standard notification or in-app progress instead, not a policy workaround. Exact opt-in, automatic selection and overlap priority remain to be specified; escalate if policy prevents desired behavior.
+- Display event name, scheduled elapsed and remaining time and progress (not actual attendance/completion). Automatically dismiss at scheduled end, permit early dismissal, respect suppression and update/cancel on event changes. Optional standard ongoing timer notification on older Android or unsupported promotion.
+- Respect system lock-screen privacy with additional sensitive-content hiding. Smartspacer optional post-1.0.
+- Use system timers and scheduled updates, no continuous background service solely for progress. Validate permission denial, exact-alarm restrictions, reboot recovery, timezone/clock changes, force-stop/platform limits, notification deduplication, rescheduling and battery use.
+- Android reference: https://developer.android.com/develop/ui/views/notifications/live-update (ongoing, user-initiated and time-sensitive activities; upcoming calendar events explicitly inappropriate). Automatic promotion of ordinary ongoing calendar events is not established; do not promise universal promotion.
+
 ## MVP versus Android 1.0
-MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; reminders allocation remains to be frozen.
+MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
@@ -111,8 +120,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 06 accounts/provider capabilities — confirmed.
 07 offline sync and conflicts — confirmed.
 08 recurrence/time zones — confirmed.
-09 reminders/Live Updates — next.
-10 widgets/directions.
+09 reminders/Live Updates — confirmed (automatic promotion eligibility pending).
+10 widgets/directions — next.
 11 privacy/security.
 12 Rust architecture and contracts.
 13 dependency and platform research.
