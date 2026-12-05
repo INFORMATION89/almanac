@@ -63,3 +63,5 @@ Verified (Android Live Update guide, 2026-12-05): promotion requires an ongoing 
 | Widget fonts, chronometer interop, bitmap limits, launcher matrix, battery | M4-05 |
 | `geo:` handling of installed map apps; Google Maps URL travel modes | M4-04 |
 | Navigation 3 shared element + predictive back | M3-02/M3-04 |
+
+Session 10 review brief (proposed): six existing widget types, shared monthly/daily identity and responsive layouts, compact granular summary using CONTEXTUAL_SUMMARY.md; progress remaining time/percentage with honest OS refresh, text/bar/matrix editorial variants. Per-widget filters and redaction, time-only default still owner review. Launcher widgets are not in-app Haze layers; no live backdrop blur or unsupported font/shape guarantee. Exact sizes and layout choices pending owner specimens.

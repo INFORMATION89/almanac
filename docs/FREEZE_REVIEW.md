@@ -114,3 +114,6 @@ D187–D189: expandable translucent detail sheet with event-color title/tonal gr
 
 ## 18. Session 8 confirmation
 D190–D191: quick translucent calendar panel, account grouping, immediate local visibility, separate Settings, calendar-set switcher at M4-09; categorized tinted Material settings, system appearance default/manual override. Contextual paragraph, widgets, exact picker/catalog/token specimens and empirical gates remain. No implementation authorization.
+
+## 19. Session 9 and holiday follow-up
+D192–D194: adaptive contextual summary, granular occasions/meetings/status and holiday calendar recognition; CONTEXTUAL_SUMMARY.md and C47–C52. Exact detail preference, thresholds and optional calendar classification remain proposals; Tasks integration deferred. Widget review, picker/catalog/token specimens and empirical gates open. No implementation authorized.
