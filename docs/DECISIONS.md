@@ -75,5 +75,16 @@ D059 Queue approved offline invitations and RSVPs; display pending delivery.
 D060 Undo personal deletion before remote commit.
 D061 Isolate account failures; manual refresh action compatible with paging gestures.
 
+## 2026-12-04 — Block 08 accepted
+D062 Correct existing recurrence display in MVP; advanced editing before 1.0.
+D063 Daily/weekly/monthly/yearly/custom intervals; end never/by date/by count.
+D064 Edit single occurrence, this and following, or whole series; preserve unsupported rules without destructive conversion.
+D065 Local offline recurrence calculation using established library.
+D066 Device display zone by default; optional fixed override.
+D067 Independent event start/end zones; preserve wall-clock time or absolute instant on zone change.
+D068 All-day dates independent of device zone; multi-day events on every relevant day with continuation.
+D069 Preserve intended local recurrence time through DST; explain ambiguous/nonexistent editing times.
+D070 System time format with manual 12/24-hour override; ISO week numbers default, optional locale numbering.
+
 ## Open
-Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

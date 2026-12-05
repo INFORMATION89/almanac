@@ -66,8 +66,18 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Queue approved invitations and responses offline; distinguish queued, remotely accepted and unknown delivery. For personal deletion provide undo before sending remote deletion; confirm attendee-affecting cancellation per Block 05.
 - Detailed sync contract and test fixtures required before freeze: conditional writes, pagination/checkpoints, full resync, revocation/access loss, retries/rate limits, crash recovery, conflict resolution and preservation of provider fields. No promise of instant background synchronization. Exact cache limits, backoff, API budgets and undo window remain open.
 
+## Confirmed recurrence, dates and time zones (Block 08)
+- MVP displays existing recurring events correctly, including modified and cancelled occurrences; advanced recurrence editing is required before 1.0, not an MVP gate. Guard unsupported edits rather than silently changing series.
+- 1.0 supports daily, weekly, monthly, yearly and custom intervals; endings by never, date or occurrence count; edit this occurrence, this and following, or entire series. Preserve unsupported complex rules without destructive conversion.
+- Expand recurrence locally offline using an established, validated library with bounded date ranges; preserve provider recurrence definitions, original occurrence identities, exceptions and cancellations. Follow RFC 5545 and provider-specific semantics; verify equivalence with Google fixtures.
+- Display follows device time zone by default, with a fixed-zone override in settings. Support independent event start/end zones where provider permits; offer preserving local clock time or absolute instant when changing an event zone.
+- All-day events retain calendar dates independent of display zone; use exclusive end dates. Multi-day events appear on every relevant day with continuation indicators.
+- Preserve intended recurrence wall-clock time across daylight saving changes; explain ambiguous or nonexistent local times during editing rather than silently guessing. Use IANA time-zone data, not fixed offsets.
+- Follow system 12/24-hour preference with manual override. ISO week numbering default, optional locale-specific numbering; week start remains independently configurable per Block 04.
+- Mandatory fixtures: leap years, month boundaries, DST gaps/overlaps, time-zone changes and travel, recurrence exceptions and cancellations, all-day boundaries, series edits and offline expansion. Library choice, supported custom rule UI, split-series transaction/recovery semantics and timezone data update policy remain to be specified before freeze.
+
 ## MVP versus Android 1.0
-MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Exact recurrence-editing and reminders allocation to be frozen in later blocks.
+MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; reminders allocation remains to be frozen.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
@@ -100,8 +110,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 05 event editor and attendee behavior — confirmed.
 06 accounts/provider capabilities — confirmed.
 07 offline sync and conflicts — confirmed.
-08 recurrence/time zones — next.
-09 reminders/Live Updates.
+08 recurrence/time zones — confirmed.
+09 reminders/Live Updates — next.
 10 widgets/directions.
 11 privacy/security.
 12 Rust architecture and contracts.
