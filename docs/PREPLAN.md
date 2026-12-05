@@ -57,6 +57,15 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Provider-neutral architecture; research CalDAV, Outlook and iCloud after 1.0. Investigate supported authorization on devices without Google Play Services; not an MVP requirement.
 - Isolate credentials, identity, access roles, caches, mutations and sync cursors by account; never upload an edit under another account. OAuth verification and on-device token renewal feasibility remain research gates.
 
+## Confirmed offline synchronization (Block 07)
+- Full offline reading of cached data and event editing. Prioritize nearby events during initial sync, then remaining accessible history; retain downloaded history with storage controls. Show coverage and partial-sync states; provider cursor/query constraints must be respected.
+- Synchronize on app opening, event changes, reconnection, manual refresh and permitted background execution. Adaptive background scheduling respects OS, quota and battery constraints. Explicit refresh or compatible pull gesture must not conflict with vertical pagination.
+- Automatically merge independent fields only when demonstrably safe; otherwise user chooses version or field. Treat coupled fields (start/end/timezone, recurrence, attendee side effects) atomically where required. On remote deletion versus local edit, preserve authorized local changes and ask to recreate or accept deletion.
+- Persist pending mutations across restarts, atomically with local edits; retry transient failures with backoff and expose permanent errors. Rebuild remote cache on expired sync tokens without losing drafts or pending changes. Account isolation includes failures, queues and cursors.
+- Discreet global status plus event-level pending/error indicators. Stable identifiers and verify ambiguous write outcomes before retrying; avoid duplicate creation or attendee notifications.
+- Queue approved invitations and responses offline; distinguish queued, remotely accepted and unknown delivery. For personal deletion provide undo before sending remote deletion; confirm attendee-affecting cancellation per Block 05.
+- Detailed sync contract and test fixtures required before freeze: conditional writes, pagination/checkpoints, full resync, revocation/access loss, retries/rate limits, crash recovery, conflict resolution and preservation of provider fields. No promise of instant background synchronization. Exact cache limits, backoff, API budgets and undo window remain open.
+
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Exact recurrence-editing and reminders allocation to be frozen in later blocks.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
@@ -90,8 +99,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 04 day/month navigation and interactions — confirmed.
 05 event editor and attendee behavior — confirmed.
 06 accounts/provider capabilities — confirmed.
-07 offline sync and conflicts — next.
-08 recurrence/time zones.
+07 offline sync and conflicts — confirmed.
+08 recurrence/time zones — next.
 09 reminders/Live Updates.
 10 widgets/directions.
 11 privacy/security.

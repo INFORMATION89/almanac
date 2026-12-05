@@ -63,5 +63,17 @@ D049 Local-only calendar color overrides; cross-account calendar sets.
 D050 Provider-neutral architecture; CalDAV, Outlook and iCloud research post-1.0.
 D051 Investigate supported alternatives to Google Play Services for authentication; not required for MVP.
 
+## 2026-12-04 — Block 07 accepted
+D052 Full offline reading/editing; prioritize nearby events then remaining accessible history; retain downloaded history with storage controls.
+D053 Sync on open, changes, reconnect, manual refresh and permitted background execution; adaptive scheduling.
+D054 Safe independent-field auto-merge; incompatible changes resolved by user at version/field level.
+D055 Remote deletion versus local edit: preserve authorized local changes and ask whether to recreate or accept deletion.
+D056 Durable pending changes across restarts; transient retries/backoff, visible permanent errors; expired cursor rebuild preserves drafts and pending edits.
+D057 Discreet global status plus event-level pending/error indications.
+D058 Stable identifiers and verification before retrying ambiguous writes.
+D059 Queue approved offline invitations and RSVPs; display pending delivery.
+D060 Undo personal deletion before remote commit.
+D061 Isolate account failures; manual refresh action compatible with paging gestures.
+
 ## Open
-Remaining design details and gesture validation, editor edge cases, provider limits, sync/conflicts, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, date semantics, notification permissions, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
