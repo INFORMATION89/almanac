@@ -107,7 +107,11 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 
 ## Block 10B confirmed color direction
 - Human-curated palette combinations selected deterministically; new compatible monthly palettes each year and related daily variations, without fixed seasonal rules. Select compatible artwork after palette selection; avoid nearby repetition and allow longer-term reuse.
-- Vary Archivo editorial width and weight within design tokens; retain Roboto Flex for functional UI. Neutral functional surfaces, colorful editorial areas; preserve artwork identity across light/dark modes. See DESIGN_DIRECTION.md for details. Exact palette and artwork processing specification pending.
+- Vary Archivo editorial width and weight within design tokens; retain Roboto Flex for functional UI. Neutral functional surfaces, colorful editorial areas; preserve artwork identity across light/dark modes. See DESIGN_DIRECTION.md for details. Exact palette and processing parameters pending. Artwork catalog and treatment policy confirmed in Block 10C.
+
+## Block 10C confirmed artwork policy
+- Small human-curated catalog with compatibility and rights metadata, expanded through updates/optional curated downloads with storage controls. Original, duotone, dithering, halftone and procedural treatments selected for artwork/palette suitability and rights.
+- One primary monthly artwork with related daily compositions; vary crop, scale, placement and typography within approved templates. Accessible artwork information page; preserve date compositions across catalog updates, subject to lawful asset availability. Process once per required rendition, cache and reuse. See DESIGN_DIRECTION.md; exact assets and parameters remain pending.
 
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation, contextual Schedule sentence and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
@@ -148,7 +152,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 10 widgets/directions — confirmed.
 10A visual design foundations — confirmed.
 10B color and editorial identity — confirmed.
-10C artwork selection and processing — next (visual planning sub-block).
+10C artwork selection and processing — confirmed.
+10D Schedule and Month layouts — next (visual planning sub-block).
 11 privacy/security — next (after contextual summary and moodboard review if owner prefers).
 12 Rust architecture and contracts.
 13 dependency and platform research.

@@ -139,5 +139,12 @@ D103 Select artwork for visual compatibility with palette; avoid nearby repetiti
 D104 Vary Archivo weight/width for editorial elements within design tokens; preserve consistent Roboto Flex interface.
 D105 Neutral functional surfaces with colorful editorial areas; preserve artwork identity across light/dark, adapt functional surfaces. Calendar data colors independent.
 
+## 2026-12-04 — Block 10C accepted
+D106 Small human-curated artwork catalog with compatibility metadata; expand through updates and optional curated downloads with storage controls.
+D107 Original, duotone, dithering, halftone and procedural graphics; choose compatible treatments by artwork/palette and rights.
+D108 One primary artwork per month, related daily compositions; vary crop, scale, placement and typography within approved templates.
+D109 Accessible artwork information page for source, creator and rights.
+D110 Preserve date compositions after catalog updates; cache and reuse processed renditions across surfaces. Exact cache/recipe mechanics pending; rights and lawful removal take precedence.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
