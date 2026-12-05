@@ -32,7 +32,7 @@ Purpose: produce a comprehensive specification and ordered, testable implementat
 - Month uses vertical swipes between months, colored dots corresponding to calendars and an automatically content-adaptive split between the calendar grid and selected-day events. Keep the event list independently usable on dense days; exact layout and gesture arbitration remain design/test tasks.
 - Schedule and Month share the selected date. Both support return to today and optional week numbers as previously approved. Week start follows system locale with a manual override.
 - Integrate the add-event action into the toolbar, not a separate floating button. Provide contextual long-press creation shortcuts.
-- Expand an event card into its detail page; final motion and reduced-motion behavior to be specified during design.
+- Expand an event card into its detail page; motion behavior confirmed in Block 10F; exact tokens and platform compatibility pending.
 - Open today by default on a new app session; preserve navigation within the active session.
 - Show a current-time indicator and highlight ongoing events. Final placement in a collapsed-hours timeline remains a design detail.
 
@@ -122,6 +122,10 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Shared monthly/daily identity, reusable typography/artwork/bar/matrix layouts, responsive date/artwork/shape compositions; content/layout/calendar filter settings. Automatic ongoing/next/end-of-day progress with remaining percentage/time, prioritized overlapping event plus additional-event indicator. Respect Android refresh limitations.
 - At end of scheduled day show completion message, collapse finished day and show tomorrow's schedule in the same surface. For Schedule interpret as a labeled next-day preview within the selected-day page, retaining one-day navigation; compact widgets adapt to space. Exact preview density, overlap priority and time-boundary states pending; see DESIGN_DIRECTION.md.
 
+## Block 10F confirmed motion and gestures
+- Interruptible spring-based motion, velocity continuity where applicable, gesture-driven vertical paging, scroll-linked header, gesture/tap reveal of past events, gradual collapse preserving reading position and non-abrupt tomorrow preview.
+- Artwork, palette and shape follow navigation; shared-element detail expansion and predictive back where supported; Material Expressive toolbar transitions; subtle native haptics and system reduced motion. Central motion tokens, existing Compose/Material APIs first. Verify frame pacing against device refresh on physical devices; thresholds, compatibility and performance budgets pending. See DESIGN_DIRECTION.md.
+
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation, contextual Schedule sentence and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
@@ -164,8 +168,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 10C artwork selection and processing — confirmed.
 10D Schedule and Month layouts — confirmed.
 10E widget layouts and dynamic states — confirmed.
-10F motion and gesture specifications — next (visual planning sub-block).
-11 privacy/security — next (after contextual summary and moodboard review if owner prefers).
+10F motion and gesture specifications — confirmed.
+11 privacy/security — next.
 12 Rust architecture and contracts.
 13 dependency and platform research.
 14 testing/performance/accessibility.

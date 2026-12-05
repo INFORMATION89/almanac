@@ -158,5 +158,13 @@ D116 Configure content, layout and calendar filters within shared identity. Auto
 D117 End of scheduled day: show finished-day message, collapse finished day and show tomorrow's schedule in same page/surface. Interpreted as labeled inline next-day preview on Schedule (no change to selected day or one-day navigation); widget representation size-adaptive. Exact extent/gestures pending.
 D118 Adapt widget refresh to supported Android mechanisms, no guaranteed live custom percentage refresh.
 
+## 2026-12-05 — Block 10F accepted
+D119 Interruptible spring motion with velocity continuity where applicable; gesture-driven vertical paging, natural resistance and settling.
+D120 Artwork/palette/shapes transition with navigation; reversible scroll-linked header; gesture/tap past-event reveal.
+D121 Gradual past-event collapse preserving reading position; end-of-day collapse and tomorrow preview without abrupt page change.
+D122 Shared-element detail expansion and interruptible predictive back where supported; Material Expressive toolbar selection/shape transitions.
+D123 Subtle native haptics for meaningful interactions/page selection; respect system preferences and reduced-motion alternatives.
+D124 Centralized Compose/Material motion tokens; device-refresh-aware motion and physical-device frame-pacing verification. Exact parameters and performance budgets pending.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
