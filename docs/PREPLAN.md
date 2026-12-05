@@ -4,7 +4,7 @@ Status: planning, not frozen. Updated 2026-12-05.
 Purpose: produce a comprehensive specification and ordered, testable implementation plan before coding. Confirmed requirements below are distinct from proposals and research questions.
 
 ## Confirmed product decisions (Block 1 and subsequent corrections)
-- Working product name: Almanac. Public open-source distribution; Apache-2.0 approved (license text and release naming clearance pending).
+- Working product name: Almanac. Public open-source distribution; Apache-2.0 approved; LICENSE/NOTICE added on planning branch with Marco García attribution; release naming clearance pending.
 - Android first, Android 14+; shared Rust core, native UIs. No Electron or mandatory independently hosted server. Keep iOS compatible without committing to release; Windows/macOS research/design planning may overlap Android coding; implementation follows Android 1.0.
 - Direct Google Calendar API; multiple Google accounts; offline read/create/edit/delete with durable local changes uploaded on reconnect. Additional providers optional after first release.
 - Two main destinations: Schedule and Month. Schedule is one day per vertically paged screen, swipe up for next day and down for previous, never a continuous multi-day agenda. Month is a split calendar grid and selected-day events. Return to today and optional week numbers. See Block 04 below for confirmed interaction behavior.
@@ -181,6 +181,6 @@ Block 16 confirms private alpha and beta, Android-only first release via GitHub,
 14 testing/performance/accessibility — verification plan and provisional budgets recorded.
 15 development and AI policy — operational rules recorded.
 16 release scope and criteria — confirmed; task graph recorded.
-17 final design freeze — owner chose continued planning; no implementation authorization. See [EXTENDED_PLANNING.md](EXTENDED_PLANNING.md), [CORE_CONTRACTS.md](CORE_CONTRACTS.md) and revised [FREEZE_REVIEW.md](FREEZE_REVIEW.md) (P01–P05, P07, P09, P10 documentary complete; P06/P08 visuals and OD-02/03/04/07 open; OD-01/05/06 confirmed, setup gates remain).
+17 final design freeze — owner chose continued planning; no implementation authorization. See [EXTENDED_PLANNING.md](EXTENDED_PLANNING.md), [CORE_CONTRACTS.md](CORE_CONTRACTS.md) and revised [FREEZE_REVIEW.md](FREEZE_REVIEW.md) (P01–P05, P07, P09, P10 documentary complete; P06/P08 visuals and OD-03 app ID/signing open; OD-01/02/04/05/06/07 confirmed, setup gates remain).
 
 Owner delegates routine technical planning choices to agents with documented rationale/evidence. Collaborate on design/UI/UX and user-visible behavior; escalate material scope, privacy, cost, major architecture or compatibility tradeoffs in plain language. No repeated approval forms for routine technical decisions. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.
