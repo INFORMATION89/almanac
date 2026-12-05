@@ -5,3 +5,5 @@ Read [RULES.md](RULES.md), [CONTINUE.md](CONTINUE.md), and [docs/PREPLAN.md](doc
 During implementation (only after explicit freeze approval), read the assigned task and only its relevant specification sections. Work on a branch, not main. Do not merge without owner authorization. Make coherent commits, test against acceptance criteria, update docs and handoff, disclose unverified behavior. Sign PR descriptions with "Made by ChatGPT" when authored by ChatGPT. Do not claim a test passed unless it ran successfully.
 
 Default coding agent: Claude Sonnet. Opus is optional for difficult second-pass architecture/debugging reviews, never a default prerequisite. Prefer concise handoffs and bounded context. No real calendar data or credentials in agent prompts, logs or fixtures.
+
+The mandatory anti-vibe-coding policy and task/PR gates in RULES.md are binding. Before implementation verify approved testable acceptance criteria, task scope, reuse opportunities and relevant contracts. Stop on missing authorization or material architectural changes. Include compliance evidence in PRs; do not bypass tests or CI requirements. These rules apply to every agent.

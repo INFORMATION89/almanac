@@ -7,7 +7,7 @@ D003 no independently hosted servers; direct Google Calendar API, multiple accou
 D004 widgets in 1.0; iOS compatibility without release commitment.
 D005 Schedule one calendar day per vertically paged screen, not multi-day scroll; Month split grid and selected-day list.
 D006 prioritize ongoing-event progress Live Updates subject to platform eligibility; Smartspacer optional and lower priority.
-D007 standard Material 3 Expressive prototype; Motion UI design phase for 1.0; research Haze and Compose, prefer platform/library functionality.
+D007 standard Material 3 Expressive prototype; original Motion UI requirement superseded by D094; research Haze and Compose, prefer platform/library functionality.
 D008 repository/product working name Almanac; formal clearance pending.
 D009 future optional weather, PSC/Commonplace, other providers and MCP; no in-app generative AI.
 D010 no code until first viable product decisions and design freeze; Sonnet-first, maintainability and cost-aware verification.
@@ -113,13 +113,22 @@ D086 Vibrant varied colors, day/month visual distinction, bold varied typography
 ## 2026-12-04 — Moodboard and interaction review
 D087 Owner proposed artwork from public sources/museums/galleries, without AI. Candidate policy: verified public-domain/CC0 or compatible licenses, per-item provenance and rights, offline fallback; no blanket fair-use assumption. Final providers/allocation open.
 D088 Owner proposed collapsing past events and revealing them by downward swipe. Interaction design pending, including paging arbitration and accessibility; no claim that time elapsed equals completion.
-D089 Owner reconsidering mandatory Motion UI; proposed supersession of D007 is Compose/Material-first with maintained libraries for verified gaps. Explicit approval pending; no implementation authorized.
+D089 Owner reconsidering mandatory Motion UI; proposed supersession of D007 is Compose/Material-first with maintained libraries for verified gaps. Superseded by D094; no implementation authorized.
 D090 Moodboard reviewed from 12 supplied references; visual proposals in DESIGN_DIRECTION.md, final design tokens and release allocation open.
 
 ## 2026-12-04 — Additional motion and artwork requirements
 D091 All interactive animations interruptible, responsive and reversible where applicable; preserve position/velocity where meaningful, target iOS-quality fluidity without copying. Native Compose-first approach, reduced-motion support and device verification required.
 D092 Simple deterministic non-ML algorithm to select compatible colors, artwork and processing for varied yet cohesive temporal identities. Curated compatibility catalog, stable date seeds and rights/contrast/fallback safeguards proposed; exact parameters pending.
 D093 Pretty Progress reviewed as a reference for separable progress data and reusable rendering styles; not a mandate to reproduce its features or designs.
+
+## 2026-12-04 — Block 10A accepted
+D094 Compose and Material first; remove mandatory Motion UI; maintained libraries only for verified gaps.
+D095 Distinct curated monthly palette/artwork; daily variants derived from month; expressive display and consistent UI typography.
+D096 Curated museum and procedural non-AI artwork; compatible automatic processing, sometimes original; Schedule/Month headers and selected widgets; bundled offline collection plus optional downloads.
+D097 Single visual appearance (interpreted as superseding alternate minimal and optional Material You theme choices; normal light/dark and accessibility retained; owner can clarify).
+D098 Automatically collapse past events; swipe/tap expansion; gesture details pending.
+D099 Contextual Schedule sentence from MVP; contextual sentence, dynamic event/day progress and editorial date widgets in 1.0.
+D100 Mandatory anti-vibe-coding rules and task/PR gates in RULES.md; owner requested eight explicit prohibitions, additional safeguards documented. No implementation until freeze.
 
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

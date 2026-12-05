@@ -1,0 +1,17 @@
+# Visual design research — Block 10A
+Status: research candidates, not frozen dependencies/assets. Reviewed 2026-12-04.
+
+## Fonts
+- [Archivo](https://github.com/Omnibus-Type/Archivo) — variable weight and width, SIL OFL 1.1 ([license](https://github.com/Omnibus-Type/Archivo/blob/master/OFL.txt)); strong editorial dates/month titles and compact layouts. First candidate.
+- [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) — variable width, weight, optical size; OFL 1.1; more expressive alternate for display comparison, not a second mandatory bundled font.
+- [Roboto Flex](https://github.com/googlefonts/roboto-flex) — variable typography, OFL 1.1 ([license](https://github.com/googlefonts/roboto-flex/blob/main/OFL.txt)); compare with native system typography for stable UI body. Prefer system body font if sufficient.
+Verify exact release files, notices, Spanish glyphs, numerals/tabular digits, large text and narrow layouts, size and offline loading before selecting. No fonts downloaded, bundled or pinned.
+
+## Native graphics and animation
+[Compose graphics](https://developer.android.com/develop/ui/compose/graphics/draw/overview), [Android Canvas](https://developer.android.com/reference/android/graphics/Canvas), [Compose value-based animation](https://developer.android.com/develop/ui/compose/animation/value-based), [animation guide](https://developer.android.com/develop/ui/compose/animation/quick-guide), [Material MotionScheme](https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme). Standard Canvas/DrawScope and bitmap APIs sufficient candidates for modest static geometric graphics and halftone/dither preprocessing; use established image loading/caching only if needed, no custom rendering framework. Simple conventional ordered-dither or halftone operation may be implemented as a bounded pure transform if no appropriate maintained dependency is justified; precompute/cache off UI thread, avoid continuous rendering. No implementation or performance proof yet. Use Material motion tokens, native springs/Animatable, validate retargeting/gesture takeover. Glance renderer limitations must be tested; share data and tokens, not assume composables can be reused unchanged.
+
+## Collection candidates
+[Met Open Access](https://www.metmuseum.org/hubs/open-access) provides CC0 public-domain images/data; [AIC API](https://api.artic.edu/docs/) supports item metadata and IIIF image access, but not all images are public domain. Start with curated rights-verified items from these collections. Store credit/rights/original URL/transform permission per asset; verify API terms, no calendar data in requests; no blanket fair-use claim. Bundled offline collection, optional additional downloads. No specific assets selected or downloaded.
+
+## Proposed design specification work
+Create representative Schedule, Month, compact/expanded widget compositions, light/dark system compatibility and large-text versions; evaluate an annual sequence of monthly color pairs and daily variations, date-seeded catalog and eligible original/duotone/dither/halftone treatments. Keep one visual identity; separate calendar data colors from temporal palette and functional surface tokens. Exact palette, typeface, art catalog, size budgets, gesture behavior, API versions and rendering pipeline not frozen. Review visual specimens before selecting.
