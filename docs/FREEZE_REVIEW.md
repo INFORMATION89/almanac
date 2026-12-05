@@ -120,3 +120,6 @@ D192–D194: adaptive contextual summary, granular occasions/meetings/status and
 
 ## 20. Session 10 confirmation and session 11 proposal
 D195–D196 confirm widgets and time-only default, summary detail preference and manual holiday calendar classification. D197 palette/shape/artwork study is provisional. Actual rights-verified catalog, tokens, exact picker/remaining specimens, copy thresholds and runtime evidence remain open. No implementation authorization.
+
+## 21. Session 11 confirmation and initial curation
+D198–D200: actual Wada combinations and approved editorial direction; WADA_PALETTE_REVIEW.md source/license and 13 sample combinations, ARTWORK_CANDIDATES.md four museum objects marked Public Domain. No final palette order, asset acquisition, comprehensive rights clearance, contrast tests or catalog approval. Remaining P06/P08 specimens/tokens and explicit freeze open.

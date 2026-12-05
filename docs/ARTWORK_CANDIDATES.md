@@ -1,0 +1,11 @@
+# First artwork shortlist — D200 (session 12 review)
+2026-12-05. Owner approved mixed natural history, abstract/printmaking, architecture/maps, landscapes/photography and procedural directions, 13–20 initial works with later expansion, hybrid original/duotone/dither/halftone treatments. Four museum records below explicitly marked Public Domain in Met collection results; Met open access permits unrestricted use of designated public-domain images (https://www.metmuseum.org/hubs/open-access). Preliminary item-level rights evidence, not asset acquisition or worldwide legal clearance. Exact image download, Open Access designation, credit, asset hash/resolution, rendition permissions and final review still gated; no assets downloaded.
+ 
+| Candidate | Museum object / rights evidence | Suggested visual direction (not approved) |
+|---|---|---|
+| Pierre Joseph Redouté — Erica Fulgida | https://www.metmuseum.org/art/collection/search/697702 ; Public Domain | Botanical silhouette, olive/pink tones, duotone or original |
+| Anonymous — Sheet with overall geometric pattern with striped circles and squares (19th century) | https://www.metmuseum.org/art/collection/search/823652 ; Public Domain | Abstract historical print, bold complementary palette, crop or halftone |
+| Giovanni Battista Piranesi — The Gothic Arch, from Imaginary Prisons | https://www.metmuseum.org/art/collection/search/362798 ; Public Domain | Architectural engraving, dark editorial ink, duotone/dither |
+| Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave) | https://www.metmuseum.org/art/collection/search/36491 ; Public Domain | Landscape woodblock, teal/indigo and paper tones, original or duotone |
+ 
+Add candidates from multiple institutions and include photography/cartography before final 13–20 selection. Avoid making famous works the only focus; check suitability for subtle Schedule texture and full Month art, flexible crops and widgets. Original procedural graphics may serve as distinct editorial compositions or fallback without AI; keep existing algorithm and hybrid processing gates. No art source runtime dependency, no new permissions. Owner review required before final catalog.
