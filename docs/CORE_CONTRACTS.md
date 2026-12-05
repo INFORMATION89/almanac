@@ -165,3 +165,6 @@ Schedule contextual copy is a compact localized paragraph, not restricted to one
 
 ## P06/P08 session 3 — temporal projection requirements (D169–D173)
 Presentation retains stable occurrence IDs for collapsed past-event dots, count and reversible expand state; no domain deletion or actual-completion inference. Ongoing marker and metadata use same scheduled start/end/now projection; elapsed fraction is complement of remaining fraction for positive duration, clamp and define rounding together; no progress for unsupported/zero-duration interval. Expanded Month panel does not change selected date or query scope. Tomorrow preview uses up to 2–3 next eligible visible events and a separate tomorrow coverage/result; paragraph fact selection remains owner review, not additional collection. Keep widget semantics separate.
+
+## Session 4 presentation projection (D174–D176)
+Positive-duration ongoing occurrence ending-time emphasis iff scheduled elapsed fraction >0.5, computed before rounding and from same clock/interval as remaining duration. Stable occurrence IDs for aligned dots/pill. Auto-collapse is local presentation preference default true; Month panel state presentation-only, no date or sync mutation.

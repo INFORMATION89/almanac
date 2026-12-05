@@ -30,7 +30,7 @@ Revised 2026-12-05 (supersedes the earlier AGP 9.1.1 baseline in this file). Doc
 | HTTP | OkHttp 5.5.1 (Apache-2.0) | Maven Central metadata 2026-10-22 | See ARCHITECTURE.md §Boundary execution model |
 | Coroutines | kotlinx-coroutines 1.11.0 | Maven Central | Match Kotlin 2.5 requirement at M1 |
 
-Removed from the candidate set (reasons in DECISIONS D146): Credential Manager / googleid (not needed: AuthorizationClient performs account choice and authorization; identity is verified with the token, GOOGLE_AUTHORIZATION.md), `androidx.security:security-crypto` (all APIs deprecated since 1.1.0-alpha07/beta01 "in favour of existing platform APIs and direct use of Android Keystore"), DataStore (one encrypted settings store in the Rust database; nothing is backed up), Haze (optional visual effect; reconsider only with an approved design gap).
+Removed from the candidate set (reasons in DECISIONS D146): Credential Manager / googleid (not needed: AuthorizationClient performs account choice and authorization; identity is verified with the token, GOOGLE_AUTHORIZATION.md), `androidx.security:security-crypto` (all APIs deprecated since 1.1.0-alpha07/beta01 "in favour of existing platform APIs and direct use of Android Keystore"), DataStore (one encrypted settings store in the Rust database; nothing is backed up). Haze removed at D146 but restored as planned UI dependency by owner D177; see follow-up below.
 
 ## Rust set (candidate)
 | Crate | Candidate | License (registry, verified) | Purpose / notes |
@@ -72,3 +72,6 @@ Sources: https://developer.android.com/build/releases/gradle-plugin ; https://de
 P03 documentary state: complete as a candidate set. Remaining items are the empirical gates above plus the unverified play-services-auth version.
 
 Follow-up references: https://developers.google.com/android/guides/setup ; https://developers.google.com/android/guides/releases . 22.0.0 documented, not resolved/downloaded. Artwork alternative review separate; no new dependencies approved.
+
+## Haze follow-up (D177)
+Haze is a planned UI dependency, not an installed/pinned library. Apache-2.0 per official repository. Select compatible stable haze-blur module at M3-01/M3-02 under existing dependency policy; optional Material 3 integration or glass module only when justified and reviewed. No reliance on Android 37.2-only native backdrop; validate Android 14+ source capture/quality/fallback, performance and license graph. See DEPENDENCY_RESEARCH.md.

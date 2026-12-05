@@ -96,3 +96,6 @@ D165–D168 recorded: all three integrated art placements, subtle decorative tex
 
 ## 12. P06/P08 session 3 — owner confirmation
 D169–D173 recorded: connected external-time timeline, minimized past dots/count reveal, expanded ongoing progress marker with concise metadata, tomorrow 2–3-event preview plus richer paragraph, adaptive Month handle/panel expansion and full-view art, stable functional card shape. Optional collapse setting considered, not finalized. Exact progress geometry, gesture arbitration, panel anchors, editor/toolbar, paragraph copy, palette/asset/token specimens and explicit freeze remain open. No implementation authorization.
+
+## 13. P06/P08 session 4 and Haze — owner confirmation
+D174–D177 recorded: aligned timeline, ongoing vertical pill/end-time emphasis strictly after halfway; auto-collapse default on/disable setting, downward reveal before paging; Month two anchors, persistent toolbar and continuous art. Haze restored as planned UI dependency for translucent overlapping surfaces, minimal stable blur preferred and accessibility/performance fallback mandatory. Exact effect tokens, version/modules, empirical compatibility, toolbar/editor specimens, paragraph copy and catalog remain open. No freeze or code authorization.
