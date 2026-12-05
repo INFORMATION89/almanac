@@ -75,3 +75,5 @@ Follow-up references: https://developers.google.com/android/guides/setup ; https
 
 ## Haze follow-up (D177)
 Haze is a planned UI dependency, not an installed/pinned library. Apache-2.0 per official repository. Select compatible stable haze-blur module at M3-01/M3-02 under existing dependency policy; optional Material 3 integration or glass module only when justified and reviewed. No reliance on Android 37.2-only native backdrop; validate Android 14+ source capture/quality/fallback, performance and license graph. See DEPENDENCY_RESEARCH.md.
+
+D179 follow-up: Haze 2.2.0 current documented stable candidate (2026-12-02), less than 14 days old at review; recheck latest stable, maturity, compatible resolved graph and license at adoption. Core + haze-blur same version; optional Material 3/presets only justified; no dynamic versions or forced dependency overrides. Native Android 37.2 experimental route off by default. See TRANSLUCENT_MATERIAL.md.

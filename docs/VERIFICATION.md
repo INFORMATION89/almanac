@@ -31,3 +31,5 @@ Test collapsed past dots/count identity, swipe/tap/accessibility reveal vs day p
 
 ## Session 4 acceptance additions (not executed)
 Fake clock at exactly 50% and just above, resume/time correction, coherent remaining label/end emphasis; aligned continuous timeline dots/pill, no duplicate bar. Auto-collapse default on/off persistence and reveal-first gesture without unintended day change/focus loss. Month two anchors, toolbar visible, same selected date and continuous art. Haze dependency compatibility, contrast and opaque fallback; physical Android 14+ device GPU/frame/memory tests under scroll/drag/interruption, no foreground blur, respect reduced motion. No test results claimed.
+
+D178–D179: verify one common Haze style across app-owned layers, no per-component optical overrides, same identity in both Month anchors and light/dark, clear private source retention and opaque fallback; measure first appearance, scroll/drag and frame overrun on physical floor/reference devices. If available, separately compare captured source and experimental SDK_FULL 37.2 native backdrop; no requirement for native backend. See TRANSLUCENT_MATERIAL.md. No tests run.
