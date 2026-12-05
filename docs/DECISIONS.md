@@ -96,5 +96,15 @@ D076 Auto-dismiss at end, allow early dismissal; optional standard ongoing timer
 D077 Respect lock-screen privacy and offer additional content hiding.
 D078 Smartspacer optional after 1.0; system timers and scheduled updates, no continuous background execution.
 
+## 2026-12-04 — Block 10 accepted
+D079 Next event, daily schedule and month widgets after MVP, before 1.0; responsive sizing, app theme default and per-widget appearance.
+D080 Individual calendars/calendar sets per widget; daily previous/next/today, month navigation and date opening; event/create/contextual actions.
+D081 Local data updates after changes/sync/time boundaries; optional sensitive-content hiding.
+D082 Google Maps, Transit and compatible map apps where supported; remember preferred app and permit manual selection; travel modes where supported.
+D083 Explicit destination handoff only, no background location; open or copy unrecognized location text; defer integrated travel estimates.
+
+## 2026-12-04 — Additional Schedule requirement
+D084 Contextual natural-language sentence on the Schedule screen summarizing selected day's events, remaining events and scheduled start/end times. No in-app generative AI (D009); deterministic localized text. Proposed MVP placement/allocation and detailed semantics remain open pending design review.
+
 ## Open
-Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget scope, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
+Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

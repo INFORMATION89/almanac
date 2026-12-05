@@ -8,4 +8,5 @@ Owner direction, 2026-12-04: Material You-inspired, using existing components; p
 - Retain one-day Schedule pages, compact timeline, vertically paged Month with adaptive split, and shared toolbar including creation action.
 - MVP should be a functional calendar with agreed UI structure and initial visual direction. Motion UI migration/final visual refinement before 1.0; no need to block MVP on Haze or advanced visual effects.
 - Define red usage, error-state distinction, contrast, non-color indicators, dark/light behavior, typography, density, and component examples after owner supplies moodboard. No hardcoded colors in components; use theme tokens. No generated artwork.
-- Moodboard: not yet supplied/reviewed. No final designs or dependency versions selected.
+- Schedule contextual sentence (owner requirement): summarize selected day's events, time remaining and scheduled start/end in natural language. Proposed placement below date and MVP allocation; typography, hierarchy, localization and exact wording pending design review. Deterministic on-device templates, not generative AI.
+- Moodboard supplied: https://www.pinterest.com/?tabId=867154171942330560 — inaccessible in current review; no visual findings inferred. Obtain public board permalink or screenshots before reviewing. No final designs or dependency versions selected.

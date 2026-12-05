@@ -85,6 +85,17 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Use system timers and scheduled updates, no continuous background service solely for progress. Validate permission denial, exact-alarm restrictions, reboot recovery, timezone/clock changes, force-stop/platform limits, notification deduplication, rescheduling and battery use.
 - Android reference: https://developer.android.com/develop/ui/views/notifications/live-update (ongoing, user-initiated and time-sensitive activities; upcoming calendar events explicitly inappropriate). Automatic promotion of ordinary ongoing calendar events is not established; do not promise universal promotion.
 
+## Confirmed widgets and directions (Block 10)
+- Widgets after MVP, before 1.0: next event, daily schedule and month; responsive sizing; follow app theme by default with per-widget appearance controls. Choose individual calendars or a calendar set per widget.
+- Daily widget: previous/next day and return to today. Month widget: navigate months and open selected dates in Almanac. Open events, create events and expose contextual actions where supported.
+- Update from local data on edits, sync and relevant time boundaries, respecting OS limits. Optional hiding of sensitive event titles/details; respect account access and invalidate removed data. Evaluate Jetpack Glance and launcher capabilities before implementation.
+- Directions via installed Google Maps, Transit and compatible map apps where supported. Remember preferred app, allow manual selection; support walking/driving/cycling/public transit when the receiving app supports them. Pass destination only on explicit user action; no background location access. Unrecognized locations may be opened as text or copied. Defer integrated travel estimates; receiving navigation app calculates routes. Transit handoff contract remains unverified.
+
+## Confirmed Schedule contextual summary (additional owner requirement)
+- Display a short natural-language contextual sentence on the Schedule screen for its selected day, reflecting current time when viewing today. Examples from owner: “You have 3 events left, your day ends at 8pm”; “You have one event today”; “Your day starts at 7am, you'll be free by 7pm”; “Tomorrow your day starts at 10am and finishes at 5pm”; “You have one meeting scheduled at 1pm”.
+- Use deterministic local computation and localized sentence templates (English and Spanish), no generative AI or external service. This is distinct from natural-language event input and the deferred daily briefing notification.
+- Proposed defaults for owner review: place below date, include in MVP as part of Schedule identity, refresh on date/time boundary, calendar filters, edits and sync; count displayed distinct occurrences, handle ongoing, all-day, past/empty and partial-data days. Avoid counting cancelled/declined items as commitments; define handling of tentative/free events, multi-day intervals, duplicates and calendar visibility at freeze. Only describe meetings when classification is supported by event metadata; otherwise say event. Describe scheduled end/availability rather than promise actual free time; qualify incomplete/stale coverage when relevant. Use locale-aware pluralization and 12/24h preferences; avoid showing sensitive titles in summary. Exact wording, layout, controls and MVP allocation remain to be confirmed during moodboard/design review.
+
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
@@ -121,8 +132,8 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 07 offline sync and conflicts — confirmed.
 08 recurrence/time zones — confirmed.
 09 reminders/Live Updates — confirmed (automatic promotion eligibility pending).
-10 widgets/directions — next.
-11 privacy/security.
+10 widgets/directions — confirmed.
+11 privacy/security — next (after contextual summary and moodboard review if owner prefers).
 12 Rust architecture and contracts.
 13 dependency and platform research.
 14 testing/performance/accessibility.
