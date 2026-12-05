@@ -106,5 +106,9 @@ D083 Explicit destination handoff only, no background location; open or copy unr
 ## 2026-12-04 — Additional Schedule requirement
 D084 Contextual natural-language sentence on the Schedule screen summarizing selected day's events, remaining events and scheduled start/end times. No in-app generative AI (D009); deterministic localized text. Proposed MVP placement/allocation and detailed semantics remain open pending design review.
 
+## Additional widget and visual direction (owner input)
+D085 Contextual sentence widget and dynamic scheduled event percentage-remaining widget transitioning to end-of-day information requested; exact states, timing and release allocation pending.
+D086 Vibrant varied colors, day/month visual distinction, bold varied typography and non-AI dithered artwork requested. Preserve D041 calendar colors and optional Material You; reconcile expressive palettes with the default monochrome base during moodboard review. Procedural non-ML rendering is a candidate, not a final technique.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

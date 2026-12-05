@@ -91,6 +91,10 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Update from local data on edits, sync and relevant time boundaries, respecting OS limits. Optional hiding of sensitive event titles/details; respect account access and invalidate removed data. Evaluate Jetpack Glance and launcher capabilities before implementation.
 - Directions via installed Google Maps, Transit and compatible map apps where supported. Remember preferred app, allow manual selection; support walking/driving/cycling/public transit when the receiving app supports them. Pass destination only on explicit user action; no background location access. Unrecognized locations may be opened as text or copied. Defer integrated travel estimates; receiving navigation app calculates routes. Transit handoff contract remains unverified.
 
+### Additional widget concepts requested by owner
+- Dynamic contextual sentence widget, sharing the Schedule summary's deterministic local facts and localization.
+- Dynamic event/day progress widget: show percentage remaining for the ongoing event, then transition to end-of-day schedule information. Distinguish elapsed versus remaining percentage, scheduled time versus actual completion; define overlapping events, next-event/empty-day states and refresh precision at design freeze. No continuous execution or remote AI. Respect widget privacy, calendar filters and OS refresh limits. Additional widget allocation/design pending moodboard review; existing post-MVP widget timing unchanged.
+
 ## Confirmed Schedule contextual summary (additional owner requirement)
 - Display a short natural-language contextual sentence on the Schedule screen for its selected day, reflecting current time when viewing today. Examples from owner: “You have 3 events left, your day ends at 8pm”; “You have one event today”; “Your day starts at 7am, you'll be free by 7pm”; “Tomorrow your day starts at 10am and finishes at 5pm”; “You have one meeting scheduled at 1pm”.
 - Use deterministic local computation and localized sentence templates (English and Spanish), no generative AI or external service. This is distinct from natural-language event input and the deferred daily briefing notification.
@@ -101,7 +105,7 @@ MVP: a working Google Calendar client implementing the approved core UI and basi
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, Motion UI and final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
-See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation; monochrome + red is the default theme, with optional Material You dynamic colors. Calendar-specific colors must remain prominent and independent of theme selection. Moodboard review and exact treatment pending. No final token values or visual assets approved.
+See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component foundation; monochrome + red is the default theme, with optional Material You dynamic colors. Calendar-specific colors must remain prominent and independent of theme selection. Owner also requests vibrant varied colors, visual differentiation between days/months, bold varied typography, and non-AI artwork with dithering. Relationship between the monochrome base and expressive artwork/palettes awaits moodboard review. No final token values or visual assets approved.
 
 ## Proposed architecture (not frozen)
 Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
