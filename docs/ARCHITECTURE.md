@@ -46,3 +46,5 @@ Rust core is **sans-I/O** for the network: it never opens sockets, holds tokens 
 - `UNTIL` (UTC when DTSTART has a zone) is applied by the adapter after instant conversion, not passed to rrule as a zoned bound; `COUNT` is passed through (RFC forbids both together). EXDATE/RDATE are converted to the same floating/instant forms; duplicate starts collapse.
 - Expansion is bounded by requested window and the occurrence budget; budget exhaustion returns partial coverage (C31).
 - Containment: only the recurrence module imports rrule/chrono. Replacing rrule (dormant upstream) touches that module and its corpus only.
+
+D186: independent authorized palette/label metadata cache and bounded refresh stream per EVENT_COLORS.md; CalendarList token changes alone cannot establish label freshness. Raw event color fields round-trip and conditional writes, account isolation, access purge, no per-event fetch, no server. Separate palette revision invalidates projections without changing event identity or cursor. Existing local calendar override presentation only.

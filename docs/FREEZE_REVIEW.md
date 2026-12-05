@@ -105,3 +105,6 @@ D178–D179 confirmed owner direction. TRANSLUCENT_MATERIAL.md evaluates Haze 2.
 
 ## 15. P06/P08 session 5
 D181–D183 recorded. Icon-only persistent toolbar, top-corner settings/search, restrained tinted editor with clearer containment and inline advanced options confirmed. Group B recommended, owner preference tentative; C optional effect only. Official Material 3 Expressive research documented, proposed grouped editor awaits owner review. Exact components/geometry, remaining design specimens, copy/catalog and empirical gates open. No implementation authorization.
+
+## 16. Session 6 and event color follow-up
+D184–D186: grouped B toolbar and editor confirmed. Event detail sheet preference tentative; no final transition approval. Google modern event labels documented (EVENT_COLORS.md), narrow metadata read scope and bounded extra calls, unknown preservation and color fixtures C41–C46. Existing label display/assignment in MVP, custom definition management proposed in M4-02 pending UX approval. Real provider migration/role/conditional-write proof, design tokens/specimens and freeze open. No implementation authorized.

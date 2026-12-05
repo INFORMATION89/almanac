@@ -168,3 +168,6 @@ Presentation retains stable occurrence IDs for collapsed past-event dots, count 
 
 ## Session 4 presentation projection (D174–D176)
 Positive-duration ongoing occurrence ending-time emphasis iff scheduled elapsed fraction >0.5, computed before rounding and from same clock/interval as remaining duration. Stable occurrence IDs for aligned dots/pill. Auto-collapse is local presentation preference default true; Month panel state presentation-only, no date or sync mutation.
+
+## D186 provider event color contract extension
+EVENT_COLORS.md governs account+calendar scoped label definitions, raw colorId/eventLabelId presence and unknown preservation, separate palette coverage/revision, read-only metadata capability, color precedence and explicit field mutations. Add C41–C46 fixtures from that document to existing 40-case catalog; none executed. No new domain identity for event solely due to label change; invalidate derived presentations on palette revision. Preserve labels through recurrence exceptions, pending commands, safe conflict merge, reconnect and cache rebuild; cross-calendar destination label identity cannot be assumed equivalent.

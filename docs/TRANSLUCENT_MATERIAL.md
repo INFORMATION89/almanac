@@ -34,3 +34,5 @@ Use reusable style and Material integration for common material; evaluate gradie
 
 ## Session 5 toolbar follow-up
 Grouped B recommended baseline, owner preference tentative. Connected C offers optional merging only during meaningful contextual transitions; fixed navigation does not require it. No mandatory Haze Glass module. Shared blur material stays identical across both groups; foreground selection and primary-action emphasis via native Material components. Editor form containers are ordinary tonal surfaces; only overlapping layers use Haze. Exact group selection, effect/contrast/performance validation remain pending.
+
+D184 confirms grouped B baseline; C optional animation research only. D185 detail sheet tentative; if selected use same shared translucent material with contrast/privacy fallback, not separate optics. No dependency change.

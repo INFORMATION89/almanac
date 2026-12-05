@@ -36,3 +36,5 @@ D178–D179: verify one common Haze style across app-owned layers, no per-compon
 
 ## Session 5 acceptance additions (not executed)
 Persistent toolbar on both calendar screens/Month expanded; icon-only actions have distinct accessible names and selection semantics; top-corner actions available at intended milestones. Editor uses contrast-safe contained Material fields/groups, focus/error semantics, large text and keyboard navigation; native date/time controls preserve multi-day/all-day semantics; inline advanced disclosure retains draft and does not expose unsupported edits. Shared translucent style only on layered surfaces. Exact toolbar grouping and editor specimen approval pending; no tests run.
+
+Session 6: grouped B toolbar and editor hierarchy approved; detail transition pending. Color fixtures C41–C46 in EVENT_COLORS.md, dynamic full palette, unknown ID preservation on unrelated edits, new/legacy API version, explicit reset, permission and metadata-only changes, contrast, cache/revocation and request budgets. Actual migration/role/conditional writes require authorized M2-09 proof. No tests run.
