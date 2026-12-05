@@ -139,8 +139,8 @@ See [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Material 3 Expressive component 
 - Configurable authorized history, separate artwork/calendar storage, preserve unsynced edits during cache cleanup; safe disconnect, explicit pending-change resolution, revoke where appropriate and purge confirmed inaccessible data/derived outputs. Permitted event and non-sensitive settings exports. Responsible security disclosure and dependency audits.
 - See [PRIVACY_SECURITY.md](PRIVACY_SECURITY.md) for requirements, policy references and verification gates.
 
-## Proposed architecture (not frozen)
-Rust owns provider-neutral calendar domain, data validation, local storage and synchronization; native layers own UI, authentication, secure storage, OS scheduling, notifications and widgets. Evaluate SQLite, UniFFI Kotlin/Swift, C ABI or supported C# bindings for Windows. No duplicate business logic. Validate interoperability before committing to a full core implementation.
+## Block 12–15 — Delegated technical planning (requirements recorded; freeze pending)
+Rust shared library, native Android UI/OS adapters, typed UniFFI candidate and encrypted SQLite candidate. Account-bound credential broker, atomic local edits/outbox, paginated token sync and ETag conflict handling. See [ARCHITECTURE.md](ARCHITECTURE.md), [DEPENDENCY_RESEARCH.md](DEPENDENCY_RESEARCH.md), [VERIFICATION.md](VERIFICATION.md), [DEVELOPMENT_POLICY.md](DEVELOPMENT_POLICY.md). Candidate dependencies/toolchain, concrete contracts and test baselines require validation; no dependency pins or implementation yet.
 
 Google sync: research incremental tokens, conditional writes/ETags, durable mutation queue, idempotent creates, retries, token invalidation and conflict handling. No webhook-dependent promise of immediate synchronization. Establish account isolation and safe disconnect behavior. Recurrence, time zones, all-day dates, invitation side effects and lossless provider round-tripping require dedicated specifications. Google OAuth verification and distribution feasibility are early gates.
 
@@ -176,11 +176,11 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 10E widget layouts and dynamic states — confirmed.
 10F motion and gesture specifications — confirmed.
 11 privacy/security — delegated decisions recorded; implementation gates pending.
-12 Rust architecture and contracts — next (delegated technical planning).
-13 dependency and platform research.
-14 testing/performance/accessibility.
-15 development and AI policy.
-16 release scope and criteria.
+12 Rust architecture and contracts — delegated planning recorded; concrete contracts pending freeze.
+13 dependency and platform research — candidates and gates recorded; pin/audit pending.
+14 testing/performance/accessibility — verification plan and provisional budgets recorded.
+15 development and AI policy — operational rules recorded.
+16 release scope and criteria — next, collaborative.
 17 final design freeze.
 
 Owner delegates routine technical planning choices to agents with documented rationale/evidence. Collaborate on design/UI/UX and user-visible behavior; escalate material scope, privacy, cost, major architecture or compatibility tradeoffs in plain language. No repeated approval forms for routine technical decisions. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.

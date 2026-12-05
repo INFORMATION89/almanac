@@ -173,5 +173,12 @@ D127 Delegated: app-private storage with additional sensitive-data encryption; n
 D128 Delegated: authorized history with storage controls, separate calendar/artwork caches, protect pending changes; safe disconnect and revocation cleanup, permitted event/non-sensitive preferences export.
 D129 Delegated: responsible vulnerability disclosure, dependency audits and verified patches. Detailed privacy/storage/OAuth/backup requirements and verification gates in PRIVACY_SECURITY.md.
 
+## 2026-12-05 — Blocks 12–15 delegated planning
+D130 Minimal Rust library with native OS adapters/typed UniFFI candidate; encrypted SQLite candidate, atomic local overlay/outbox, account-bound provider streams, structured error/coverage semantics. ARCHITECTURE.md defines invariants; concrete schemas and signatures pending freeze.
+D131 Google native authorization and REST Standard Tier; no backend token exchange or paid enrollment. Verify account binding, background renewal, scope/verification and quota at early gates. Supported live notification/widget/reminder mechanisms only; promotion eligibility conditional.
+D132 Candidate maintained libraries and platform verification gates in DEPENDENCY_RESEARCH.md; exact versions, native builds and license/security audits pending.
+D133 VERIFICATION.md defines synthetic correctness, fault injection, privacy/accessibility, device testing, provisional performance/storage/battery budgets and bounded CI. Targets not measured.
+D134 DEVELOPMENT_POLICY.md operationalizes delegated decisions, task/PR gates, model use and anti-vibe-coding enforcement; no implementation authority.
+ 
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
