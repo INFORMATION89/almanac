@@ -133,5 +133,11 @@ D100 Mandatory anti-vibe-coding rules and task/PR gates in RULES.md; owner reque
 ## Typography direction — owner preference
 D101 Archivo for headers and bold editorial/display elements; Roboto Flex for functional interface typography. Preferred pairing, pending specimen review and exact font file/license, variable axes, type scale and widget compatibility validation. No assets selected or bundled.
 
+## 2026-12-04 — Block 10B accepted
+D102 Human-curated palette combinations, algorithmic selection; each month receives new compatible palette annually, related daily variations, no fixed seasonal rules.
+D103 Select artwork for visual compatibility with palette; avoid nearby repetitions, permit longer-term reuse.
+D104 Vary Archivo weight/width for editorial elements within design tokens; preserve consistent Roboto Flex interface.
+D105 Neutral functional surfaces with colorful editorial areas; preserve artwork identity across light/dark, adapt functional surfaces. Calendar data colors independent.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

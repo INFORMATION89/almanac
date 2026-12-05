@@ -105,6 +105,10 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Automatically collapse past timed events, reveal by swipe or tap; detailed gesture arbitration remains open. Contextual Schedule sentence in MVP. Contextual sentence, dynamic event/day progress and editorial date widgets in 1.0.
 - Compose and Material first; no mandatory Motion UI. Strict anti-vibe-coding policy in RULES.md; research candidates in [VISUAL_RESEARCH.md](VISUAL_RESEARCH.md). No final assets/dependencies selected.
 
+## Block 10B confirmed color direction
+- Human-curated palette combinations selected deterministically; new compatible monthly palettes each year and related daily variations, without fixed seasonal rules. Select compatible artwork after palette selection; avoid nearby repetition and allow longer-term reuse.
+- Vary Archivo editorial width and weight within design tokens; retain Roboto Flex for functional UI. Neutral functional surfaces, colorful editorial areas; preserve artwork identity across light/dark modes. See DESIGN_DIRECTION.md for details. Exact palette and artwork processing specification pending.
+
 ## MVP versus Android 1.0
 MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation, contextual Schedule sentence and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
@@ -142,7 +146,9 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 08 recurrence/time zones — confirmed.
 09 reminders/Live Updates — confirmed (automatic promotion eligibility pending).
 10 widgets/directions — confirmed.
-10A visual design foundations — confirmed; detailed visual research in progress.
+10A visual design foundations — confirmed.
+10B color and editorial identity — confirmed.
+10C artwork selection and processing — next (visual planning sub-block).
 11 privacy/security — next (after contextual summary and moodboard review if owner prefers).
 12 Rust architecture and contracts.
 13 dependency and platform research.

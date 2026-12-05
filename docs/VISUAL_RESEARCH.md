@@ -15,3 +15,5 @@ Verify exact release files, notices, Spanish glyphs, numerals/tabular digits, la
 
 ## Proposed design specification work
 Create representative Schedule, Month, compact/expanded widget compositions, light/dark system compatibility and large-text versions; evaluate an annual sequence of monthly color pairs and daily variations, date-seeded catalog and eligible original/duotone/dither/halftone treatments. Keep one visual identity; separate calendar data colors from temporal palette and functional surface tokens. Preferred typeface pairing is Archivo + Roboto Flex; exact type scale, font files, palette, art catalog, size budgets, gesture behavior, API versions and rendering pipeline not frozen. Review visual specimens before freezing tokens.
+
+Block 10B confirms human-curated palette combinations, annual monthly changes, related daily variants, no fixed seasonal rules, palette-first artwork matching, nearby repetition avoidance, token-controlled Archivo axis variation and stable artwork across light/dark. Research next: a bounded artwork catalog and processing compatibility rules; no specific palette values or artwork assets approved.
