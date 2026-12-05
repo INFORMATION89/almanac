@@ -28,3 +28,6 @@ Sources:
 - https://chrisbanes.github.io/haze/2.2.0/blur/platforms/
 - https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp
 - https://github.com/chrisbanes/haze
+
+## Additional effect exploration (D180)
+Use reusable style and Material integration for common material; evaluate gradient masks for opacity transitions and progressive blur for genuine radius changes (collapsing header, content passing toolbar, Month panel), animate shared tint/blur parameters where useful and performant. Evaluate content-side color filters/grain only for editorial composition; preserve deterministic offline artwork recipes and rights. Explore Glass surface merging, touch/focus lighting and continuous corners for meaningful contextual-toolbar interactions only, not persistent optical variation, extra chrome or duplicate native interaction systems. Glass module remains a candidate pending owner specimen choice, compatibility, licensing and measured device cost. Do not use refraction/dispersion by default. Keep ordinary event cards solid and all overlapping surfaces visually consistent. No new dependency or implementation authorized. Versioned upstream references: https://chrisbanes.github.io/haze/2.2.0/ (blur and effects documentation).
