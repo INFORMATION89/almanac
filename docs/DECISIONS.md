@@ -186,5 +186,9 @@ D136 Android exclusively first; desktop research/design planning may overlap And
 D137 GitHub Releases first; evaluate Google Play separately; delay rather than compromise reliability or approved design.
 D138 Delegated milestone allocation and task graph prepared in RELEASE_PLAN.md and IMPLEMENTATION_PLAN.md; staged freeze recommendation in FREEZE_REVIEW.md remains pending owner approval.
 
+## 2026-12-05 — Block 17 owner decision
+D139 Owner explicitly chooses continued M0 planning rather than staged freeze. All implementation packages remain blocked; extended document-level planning P01–P10 in EXTENDED_PLANNING.md. Core contract draft and synthetic fixture matrix in CORE_CONTRACTS.md; candidate details remain subject to review. No code or tests.
+D140 Delegated native compatibility requirement: verify 16 KiB Android page support for all bundled native libraries and APK alignment/runtime before foundation gate; use NDK r28+ candidate, compatible AGP and verified native dependencies. No version pin or compatibility claim yet.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

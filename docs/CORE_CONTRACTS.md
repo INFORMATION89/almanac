@@ -1,0 +1,81 @@
+# Core contracts — extended M0 draft
+Status: document-level logical specification, not generated Rust/Kotlin source, migration or tested API. Names are proposed contract names; physical encodings and library versions require review and later proof. References: ARCHITECTURE.md, PRIVACY_SECURITY.md, VERIFICATION.md.
+
+## Record model and invariants
+| Record | Required fields / meaning |
+|---|---|
+| Account | Internal opaque ID, provider kind, verified provider principal, authorization state, granted capabilities, access epoch. No tokens in domain snapshots. |
+| Calendar | Internal ID, account ID, remote ID, access role, display zone, visibility, provider color, local color override, remote revision. Unique account+remote ID. |
+| RemoteEvent | Calendar ID, provider event ID, raw authorized provider payload, ETag, event type, status, typed time interval, recurrence data, access epoch. Unique account/calendar/remote event identity. |
+| Occurrence | Stable series/instance identity, original recurrence start (civil date or zoned instant as appropriate), actual start/end, cancellation/exception, source and coverage. Moving instance cannot change original identity. |
+| Draft | Local draft ID, target account/calendar, base revision when editing, editable fields, validation state. Not remotely visible until explicit save. |
+| Mutation | Opaque command ID, account/calendar/event identity, expected access epoch/base ETag, operation, field mask plus base and desired values, approval metadata, dependency IDs, stable remote insert ID if applicable, status and retry deadline. |
+| SyncStream | Account/calendar resource stream, canonical query fingerprint, committed token, staging generation, page cursor, coverage/status and last successful sync. |
+| Conflict | Mutation ID, current base/local/remote comparison, conflicting groups, permitted resolutions and fresh revision. |
+| Editorial recipe | Separate date/catalog/algorithm version and asset/palette/shape/template/treatment IDs; no account IDs or personal content. |
+
+All sensitive records and staging/derived material remain in encrypted private storage. Credentials and key operations stay native and account-bound. Foreign keys/queries enforce account scope, not merely UI filters; stale callbacks rejected by access epoch. Maintain one serialized write owner; transaction commits precede successful UI acknowledgements. No remote data needed for local time calculation.
+
+## Time and query contracts
+- Timed interval: start and end absolute instants, start/end IANA zones, original provider representation; require end after start for ordinary event creation. Existing provider zero-duration/unsupported records preserved and displayed safely, not silently modified. All-day interval: start date inclusive, end date exclusive, never converted to UTC midnight. Occurrences overlap selected date if start < day end and end > day start; zero-duration records use point-in-day rule. Multi-day continuation markers derive from interval; date zone affects timed view only. DST ambiguous editing requires explicit earlier/later offset; nonexistent local time must be corrected or confirmed with disclosed adjustment. Recurrence expands in recurrence zone, not display zone.
+- Query request: account/calendar scope, range, display zone, bounded page/continuation, current instant from injectable clock. Query result: stable typed rows, data revision, coverage (complete/partial/stale/unavailable for requested window), pending/conflict state and safe error. Cached empty with partial coverage is not proof of no events. Never discard master or exception because one query window excludes it.
+- Contextual facts: count distinct visible non-cancelled/declined occurrences according to approved filters. All-day separate; ongoing timed event iff start <= now < end. Remaining events count includes ongoing and future timed events (label explicitly); last scheduled timed end is maximum applicable end; never infer free time or attendance. All-day-only or empty days have separate messages. End-of-day collapse only for today with adequate coverage and no remaining timed commitments; tomorrow preview explicitly labeled, does not change selected day. Overlap priority initial proposal: retain user-selected eligible event if still ongoing; otherwise earliest end, then stable identity; show count of other ongoing events. Progress remaining = clamp((end-now)/(end-start), 0,1) for positive duration. Localized text rendered by native layer. Review user-visible wording and overlap rules in P06/P07.
+
+## Boundary shape
+| Operation | Outcome / guarantee |
+|---|---|
+| OpenStore / CloseStore | Version, key status, migration readiness; explicit unavailable/wrong-key result; no plaintext or destructive recovery fallback. |
+| QueryDay / QueryMonth / Search | Account-scoped immutable snapshot with coverage/revision and bounded page; no UI-thread I/O. |
+| SaveDraft / DiscardDraft | Durable local result; explicit discard of unsaved user input; no remote side effect. |
+| SubmitCommand | Validated durable queued/pending result or typed rejection; includes command ID and expected revision. Cancellation after commit cannot undo mutation. |
+| SyncAccount | Account-scoped status, committed coverage and typed failure; cancellation stops future work, not already committed changes. |
+| ResolveConflict | Recheck current authorization/revision; explicit local/remote/field decision; stale decision rejected. |
+| PrepareDisconnect / CommitDisconnect | Preview pending edits, explicit sync/retry/discard or cancel, then purge/revoke as appropriate; invalidate notifications/widgets. |
+| Projection / Export | Minimal authorized data only, no credential, redaction and visibility applied, coverage included. |
+
+Error families: validation, auth required, permission/revoked, retryable, conflict, unsupported, incomplete coverage, storage/key/migration, cancelled. Error payload includes safe code, retryability, affected local IDs only where necessary, no secret or raw provider response; user-facing strings localized natively.
+
+## Pull contract
+Canonical Google event stream uses non-expanded recurring masters and exceptions (singleEvents=false); consistent query parameters and deletion handling. Near-term window requests are separate projections, never used to advance canonical cursor. A new sync generation stages authorized changes; last page and new token must commit atomically with reconciled remote data. Interrupted page replays idempotently or restarts staging; old committed token remains until completion. 410 invalidates remote snapshot/token; mark coverage incomplete and remove invalidated provider snapshot from active views; retain independent authorized local outbox/drafts, rebuild and rebase after permission confirmation. Confirmed access loss overrides preservation of inaccessible provider data. Purge or block stale staging and callbacks via access epoch.
+
+## Push transition table
+| Current | Trigger | Next / invariant |
+|---|---|---|
+| draft | explicit save, validation and local transaction | queued; overlay+outbox committed atomically |
+| queued | authorized, dependencies satisfied, retry due | in-flight persisted before network |
+| in-flight | confirmed success and resource reconciliation | applied; update remote snapshot and clear only acknowledged overlay fields |
+| in-flight | timeout, process death, ambiguous response | verify-required; no blind resend |
+| verify-required | matching stable insert ID or verified intended remote state | applied, or side-effect-uncertain review if delivery cannot be proved |
+| verify-required | proven no effect and still authorized | queued/retryable; side-effectful retry requires explicit appropriate handling |
+| in-flight | transient rate/network/server failure with proven safe retry | retryable; persisted backoff, respect Retry-After |
+| in-flight | 412 or remote incompatible change | reconcile base/local/remote; disjoint safe merge or conflict |
+| any pending | confirmed auth loss or changed access epoch | blocked; no network replay; apply provider deletion/purge rules |
+| conflict | explicit resolution against fresh revision | queued new command or accept remote; no last-write-wins |
+| queued personal delete | undo within configured window | cancel command/restore overlay before remote request |
+| permanent error | user action/correction | blocked or corrected new command, never infinite retry |
+
+Use narrow field masks to protect unrelated data. Google PATCH replaces provided arrays in entirety and consumes three quota units; choose PATCH for safe narrow updates or GET+conditional UPDATE only after complete writable-field preservation is demonstrated. Never blindly PUT a partial response. Explicitly handle conferenceDataVersion and attachments support when necessary; preserve unsupported fields or guard edit. Never guess sendUpdates defaults: review operation-specific behavior, persist approval, disclose provider-side unavoidable notifications, do not promise delivery or exact-once email. Do not coalesce attendee-affecting commands. Multi-step recurrence split/move uses explicit steps, recorded completion and repair, never an assumed atomic server transaction. Sources: https://developers.google.com/workspace/calendar/api/v3/reference/events/patch ; https://developers.google.com/workspace/calendar/api/v3/reference/events/update ; https://developers.google.com/workspace/calendar/api/v3/reference/events/list ; https://developers.google.com/workspace/calendar/api/guides/sync ; https://developers.google.com/workspace/calendar/api/guides/version-resources .
+
+## Initial fixture matrix (synthetic, documentation only)
+| ID | Scenario | Required result |
+|---|---|---|
+| C01 | Same remote event ID in two accounts | Independent events and commands; no cross-account read/write. |
+| C02 | All-day Dec 4 to Dec 5 viewed in another zone | Only Dec 4, unchanged civil dates. |
+| C03 | Timed event ends exactly at selected day start | No overlap; multi-day continuing event remains visible. |
+| C04 | Weekly 09:00 event crosses DST | 09:00 recurrence wall time maintained. |
+| C05 | Moved occurrence and cancelled exception | Original occurrence identity preserved; cancelled occurrence suppressed. |
+| C06 | Unsupported recurrence or incomplete cache | Explicit partial coverage/read-only guard; no invented events. |
+| C07 | Crash after local commit before push | Pending overlay and same mutation ID recovered. |
+| C08 | Create succeeds remotely but response lost | Verify stable ID and desired resource; no duplicate insertion. |
+| C09 | Remote changes description, local changes title | Merge only independent fields against current ETag. |
+| C10 | Remote changes end time, local changes start | Treat coupled time fields as conflict. |
+| C11 | Revoked access during in-flight request | Reject stale result; stop replay and purge inaccessible data. |
+| C12 | Page 2 fails, last token not committed | Restart or resume idempotently, old token stays committed. |
+| C13 | 410 with pending local edit | Rebuild authorized remote snapshot; preserve permitted outbox, reconcile. |
+| C14 | PATCH attendee list with partial response | Prevent destructive array replacement or require complete authorized data and approval. |
+| C15 | Split-series step 1 succeeds and step 2 fails | Persist partial state and repair path; no silent success. |
+| C16 | Last timed event ends, another ongoing overlap | Not end-of-day until all applicable timed events ended. |
+| C17 | No remaining events but partial data | Qualify summary, do not confidently claim day finished. |
+| C18 | Widget and notification after disconnect | No private stale output; redacted/unavailable state. |
+
+Before implementation: finalize record cardinality/indexes, serialization/null/patch semantics, operation-level scope table, side-effect/recovery cases, exact configuration budgets and physical contract names; verify with source docs and later runtime proof. No fixtures executed or schema installed.

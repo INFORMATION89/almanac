@@ -156,7 +156,7 @@ M7 — Android 1.0, release and support documentation.
 M8 — separate desktop design freeze and native implementation.
 M9 — optional ecosystem integrations.
 
-Block 16 confirms private alpha and beta, Android-only first release via GitHub, Play evaluation separate, functional MVP with basic editorial identity and progressive polish, no release-date compromise. See [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) and [FREEZE_REVIEW.md](FREEZE_REVIEW.md). Prototype, alpha and 1.0 scope remain subject to explicit freeze approval; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search is confirmed; reminders and milestone allocation remain to be specified. Name availability is not formally cleared; review before public release.
+Block 16 confirms private alpha and beta, Android-only first release via GitHub, Play evaluation separate, functional MVP with basic editorial identity and progressive polish, no release-date compromise. See [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) and [FREEZE_REVIEW.md](FREEZE_REVIEW.md). Prototype, alpha and 1.0 scope remain subject to explicit freeze approval; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search and reminders are confirmed; milestone allocation is recorded in RELEASE_PLAN.md. Name availability is not formally cleared; review before public release.
 
 ## Decision blocks
 01 foundations — confirmed.
@@ -181,6 +181,6 @@ Block 16 confirms private alpha and beta, Android-only first release via GitHub,
 14 testing/performance/accessibility — verification plan and provisional budgets recorded.
 15 development and AI policy — operational rules recorded.
 16 release scope and criteria — confirmed; task graph recorded.
-17 final design freeze — review prepared; explicit owner approval pending.
+17 final design freeze — owner chose continued planning; no implementation authorization. See [EXTENDED_PLANNING.md](EXTENDED_PLANNING.md) and [CORE_CONTRACTS.md](CORE_CONTRACTS.md).
 
 Owner delegates routine technical planning choices to agents with documented rationale/evidence. Collaborate on design/UI/UX and user-visible behavior; escalate material scope, privacy, cost, major architecture or compatibility tradeoffs in plain language. No repeated approval forms for routine technical decisions. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.

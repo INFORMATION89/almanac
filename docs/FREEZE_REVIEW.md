@@ -1,5 +1,5 @@
 # Block 17 — Final freeze review
-Status: prepared for owner review, NOT APPROVED. Product decisions through Block 16 are recorded. This review distinguishes requirements ready for approval from unproven implementation assumptions. No code, dependency install, CI or provider calls authorized.
+Status: owner chose CONTINUE PLANNING on 2026-12-05; NOT APPROVED. See EXTENDED_PLANNING.md for documentary gates. Product decisions through Block 16 are recorded. This review distinguishes requirements ready for approval from unproven implementation assumptions. No code, dependency install, CI or provider calls authorized.
 
 ## Ready to freeze as product requirements
 - Android 14+ native first; Rust shared core; direct Google Calendar multi-account, offline durable edits, native UI, no independently hosted server or telemetry. Desktop planning concurrent, implementation after Android 1.0.
@@ -23,4 +23,7 @@ Status: prepared for owner review, NOT APPROVED. Product decisions through Block
 | Desktop | Separate platform order and UX freeze; no code in Android milestones | D-01–03, M8-01 |
 
 ## Owner review decision
-Recommend **staged freeze**: approve the product requirements and milestone/task graph; authorize only M1 foundation/proof after planning PR merge and repository license clarification. This is not a claim that all exact technical or visual contracts are frozen. M1-05 is a mandatory review of concrete M2 contracts; no production integration until proof passes, and no UI implementation without M3-01 design review. Alternative: retain M0 and resolve all document-level issues before granting any coding authority. Neither route permits bypassing a gate, direct main pushes, unapproved costs, merges, production credentials or publishing. A material change returns for owner decision. Owner must explicitly authorize; merge of planning PR alone does not count.
+Prior recommendation (not selected): **staged freeze**: approve the product requirements and milestone/task graph; authorize only M1 foundation/proof after planning PR merge and repository license clarification. This is not a claim that all exact technical or visual contracts are frozen. M1-05 is a mandatory review of concrete M2 contracts; no production integration until proof passes, and no UI implementation without M3-01 design review. Alternative: retain M0 and resolve all document-level issues before granting any coding authority. Neither route permits bypassing a gate, direct main pushes, unapproved costs, merges, production credentials or publishing. A material change returns for owner decision. Owner must explicitly authorize; merge of planning PR alone does not count.
+
+## Current owner decision
+Remain in M0. Complete document-level planning P01–P10 and prepare a revised freeze review. No proof/build or coding authorization. Empirical gates remain untested and require later explicit permission.
