@@ -1,29 +1,83 @@
-# Block 17 — Final freeze review
-Status: owner chose CONTINUE PLANNING on 2026-12-05; NOT APPROVED. See EXTENDED_PLANNING.md for documentary gates. Product decisions through Block 16 are recorded. This review distinguishes requirements ready for approval from unproven implementation assumptions. No code, dependency install, CI or provider calls authorized.
+# Block 17 — Freeze review (revision 2, 2026-12-05)
+Status: **NOT APPROVED.** M0 continues by owner decision (D139). This revision reports the P01–P10 documentary work, the consistency audit, what still blocks a freeze, and the owner decisions needed. It does not authorize implementation, dependency installation, CI, provider calls or publication. Approving a freeze — staged or full — remains an explicit owner act; merging the planning PR does not count.
 
-## Ready to freeze as product requirements
-- Android 14+ native first; Rust shared core; direct Google Calendar multi-account, offline durable edits, native UI, no independently hosted server or telemetry. Desktop planning concurrent, implementation after Android 1.0.
-- Schedule one-day vertical paging, Month adaptive split, shared date, approved card/toolbar/editor interactions, contextual sentence, collapse past and inline tomorrow preview. Calendar data colors independent of artwork.
-- Approved editorial identity: Archivo/Roboto Flex, curated month/daily palettes and shape families, non-AI licensed art, coherent tints, supported processing, interruptible motion, reduced motion and accessible controls. Basic identity MVP, progressive refinement before release.
-- MVP vs 1.0 allocation in RELEASE_PLAN; private alpha and beta; first public GitHub release at 1.0, Play evaluation separate. No reliability/scope compromise to meet arbitrary date.
-- Privacy, security, provider-policy, dependency review, anti-vibe-coding and bounded CI gates. No automatic universal promoted Live Updates promise; supported fallback mandatory.
-- Task graph and separate acceptance gates documented.
-
-## Not yet validated or frozen as exact implementation
-| Item | Required resolution | Gate |
+## 1. Planning package state
+| ID | State after this revision | Remaining before freeze |
 |---|---|---|
-| Exact toolchain/library versions and license notices | Compatible pins; actual transitive/native/font rights audit; Apache-2.0 repository license text and copyright holder confirmation | Before dependency adoption/M1-01; license text before code distribution |
-| Encrypted Rust/Android storage and FFI | Build proof, key lifecycle, no plaintext fallback, versioned schema/signatures | M1-05 |
-| Serverless Google auth | Owner-controlled project/signing/test accounts, verify account identity, renewal, scopes, consent and access loss | M2-04/M2-09; production verification M6-03 |
-| Sync/recurrence detailed contracts | Schema/command/retry and conflict fixtures, provider semantics, side-effect recovery, cache/undo budgets | M1-05 and relevant M2 tasks before implementation |
-| Visual specifics | Owner-approved specimens/tokens, initial rights-cleared art, editor controls, shape/gesture decisions | M3-01 before UI coding, final M5-03 |
-| Reminders/Live Updates/widgets | Actual permission/policy, refresh and launcher constraints; safe fallback | M3-06/M4-04/M4-05 |
-| Performance targets | Measure on named hardware, confirm/refine budgets without relaxing correctness | M3-07/M6-01 |
-| Release readiness | Private distribution, signing, name clearance, notices, OAuth production consent, data policy and quota | Before tester sharing / M6-03 / M7 |
-| Desktop | Separate platform order and UX freeze; no code in Android milestones | D-01–03, M8-01 |
+| P01 Domain/API boundary | Documentary complete: logical records, sans-I/O boundary, projections, error families (ARCHITECTURE.md, CORE_CONTRACTS.md) | Physical signatures/schema at M1-05 (empirical) |
+| P02 Sync/durability | Documentary complete: transition table, recovery, sync step ops, 40 synthetic cases | Executable fixtures M2 |
+| P03 Toolchain/licensing | Documentary complete as candidate set with verified versions/licenses (TOOLCHAIN_CANDIDATE.md) | play-services-auth version unread (registry host unreachable here); all build/alignment gates M1 |
+| P04 Google provider | Documentary complete; policy facts verified (GOOGLE_AUTHORIZATION.md) | O-03 setup; OD-05; device proof M2 |
+| P05 Time/recurrence | Documentary complete: jiff time authority, tzdb policy, floating rrule adapter, DST/UNTIL cases | Provider DST-gap behaviour and corpus M2-02/M2-09 |
+| P06 MVP design specification | **Open — needs owner.** Specimen brief prepared (DESIGN_DIRECTION.md §P06) | Owner specimen sessions; tokens |
+| P07 Notifications/widgets/directions/navigation | Documentary complete (PLATFORM_INTEGRATIONS.md) | OD-01; device gates M3-06/M4-04/M4-05 |
+| P08 Editorial identity | Technical spec and algorithm review complete (EDITORIAL_IDENTITY.md) | **Owner**: palettes, catalog, shapes, templates, specimens; OD-07 |
+| P09 Release preflight | Documentary complete (RELEASE_PREFLIGHT.md) | OD-02…OD-06 and O-items (owner actions) |
+| P10 Consistency review | Complete (§3); this document is the revised freeze review | Owner review |
 
-## Owner review decision
-Prior recommendation (not selected): **staged freeze**: approve the product requirements and milestone/task graph; authorize only M1 foundation/proof after planning PR merge and repository license clarification. This is not a claim that all exact technical or visual contracts are frozen. M1-05 is a mandatory review of concrete M2 contracts; no production integration until proof passes, and no UI implementation without M3-01 design review. Alternative: retain M0 and resolve all document-level issues before granting any coding authority. Neither route permits bypassing a gate, direct main pushes, unapproved costs, merges, production credentials or publishing. A material change returns for owner decision. Owner must explicitly authorize; merge of planning PR alone does not count.
+## 2. Ready to freeze as product requirements (unchanged in substance)
+Android 14+ native first; independent Rust core; direct Google Calendar multi-account; offline durable edits; no independently hosted server, telemetry or in-app generative AI; Schedule/Month interactions; contextual sentence; editorial identity direction; MVP vs 1.0 allocation; private alpha/beta, GitHub 1.0, Play separate; privacy/security/anti-vibe-coding gates; desktop planning only until after Android 1.0. Task graph revised to 42 packages (IMPLEMENTATION_PLAN.md).
 
-## Current owner decision
-Remain in M0. Complete document-level planning P01–P10 and prepare a revised freeze review. No proof/build or coding authorization. Empirical gates remain untested and require later explicit permission.
+## 3. Consistency audit findings (P10)
+| # | Finding | Resolution |
+|---|---|---|
+| F01 | Live Update fallback described as "Android 14/15 fallback"; promotion actually depends on platform support, user setting and eligibility | Corrected in PREPLAN.md; PLATFORM_INTEGRATIONS.md §3 |
+| F02 | D041/D086 optional Material You conflicts with D097 single appearance | Annotated as superseded (DECISIONS.md) |
+| F03 | D079 "per-widget appearance" conflicts with D116 shared identity | Annotated |
+| F04 | AGP 9.1.1 baseline stale; AGP 9.5 outside Kotlin's tested range | Revised coherent set AGP 9.4/Gradle 9.6/Kotlin 2.5 |
+| F05 | chrono-tz bundles tzdb 2025b; Kotlin and Rust could disagree on zone rules | jiff single time authority; tzdb policy (D145) |
+| F06 | Where HTTP/TLS runs and how tokens reach Rust was unresolved | Sans-I/O core, native OkHttp, tokens never in Rust (D144) |
+| F07 | `HttpURLConnection` cannot send PATCH | OkHttp |
+| F08 | UniFFI Kotlin needs JNA (dual LGPL/Apache, native lib) — unrecorded license and 16 KB item | Recorded; Apache-2.0 option; M1-02 alignment check |
+| F09 | Bundled SQLCipher assumed OpenSSL; current crate uses libtomcrypt | Recorded notices; OpenSSL path as fallback |
+| F10 | security-crypto deprecated; Credential Manager and DataStore unnecessary | Removed (D146) |
+| F11 | Authorization bound to a chosen account via `setAccount` not documented for authorize | Design relies on post-hoc subject verification; M2-04 proof |
+| F12 | Testing-mode 7-day grant expiry affects private alpha | Recorded; RELEASE_PREFLIGHT.md §5 |
+| F13 | OAuth brand verification needs a verified owned domain | OD-05 |
+| F14 | Editorial "stable seed" unspecified; repetition avoidance history-dependent; annual change not guaranteed | Hash-free rotation, chain, p ≥ 13 coprime to 12, persistence (D148) |
+| F15 | No task implemented basic editorial identity required by MVP | M3-08 |
+| F16 | M4-03 bundled eight features | Split M4-03/M4-09 |
+| F17 | All UI blocked on live provider proof | M3-02/M3-06 depend on synthetic engine M2-08 |
+| F18 | Exact-alarm permission strategy open | USE_EXACT_ALARM + checked inexact fallback, single next-due alarm |
+| F19 | Widgets assumed custom fonts/shapes | Glance limits and fallbacks documented; M4-05 gate |
+| F20 | "Automatic tracking of every timed event" vs user-initiated promotion policy; "upcoming calendar events" explicitly inappropriate | OD-01 |
+| F21 | RFC 5545 nonexistent-local-time tension for recurrence | No silent drop/shift; C33; provider fixture at M2 |
+| F22 | Backup of "non-sensitive preferences" ambiguous | Back up nothing; export instead (D147) |
+| F23 | Network inventory required but missing | Initial table in PRIVACY_SECURITY.md |
+| F24 | Owner prerequisites absent from task graph | O-01…O-07 as dependencies |
+| F25 | No maintained bilingual NL date parser found | M4-06 requires rule-1 exception decision before coding |
+| F26 | Reminders before first unlock after reboot not addressed | Disclosed limitation; not direct-boot aware |
+| F27 | Planning text said 40 packages | Updated to 42 |
+| F28 | Transit app handoff assumed | Only via `geo:`; travel modes only for Google Maps URLs |
+
+## 4. Empirical gates that documentation cannot close
+| Gate | Earliest task |
+|---|---|
+| Toolchain resolves and builds; JNA/Rust 16 KB alignment and runtime; R8 | M1-01/M1-02 |
+| SQLCipher(libtomcrypt) encryption of DB/WAL/temp; key loss behaviour | M1-03 |
+| jiff system tzdata on API 34–37 | M1-02 |
+| Multi-account authorization, subject verification, renewal, Testing-mode expiry | M2-04/M2-09 |
+| Provider recurrence/DST behaviour vs adapter | M2-02/M2-09 |
+| Exact alarm delivery under Doze; reboot/time changes | M3-06 |
+| Navigation 3 shared element + predictive back | M3-02/M3-04 |
+| Promotion API level/behaviour; widget fonts/chronometer/launchers | M4-04/M4-05 |
+| Performance, memory, battery budgets on named devices | M3-07/M6-01 |
+
+## 5. Decisions requiring owner input
+Plain-language summaries; each has a recommendation. Optional comments welcome.
+- **OD-01 Ongoing-event notification.** Android allows the prominent "Live Update" only for activities the user starts, and lists upcoming calendar events as inappropriate. *Recommendation:* progress inside the app always automatic; an optional automatic ordinary notification for the current event (default off, to avoid a persistent notification in every meeting); a "Track" button on reminders and event details that starts a Live Update for that event. *Alternative:* turn the automatic ordinary notification on by default.
+- **OD-02 License holder.** Who is named as copyright holder in NOTICE (your name, a pseudonym, or "The Almanac Authors")? *Recommendation:* "The Almanac Authors" plus your name in an AUTHORS file; then add Apache-2.0 LICENSE and NOTICE in one commit.
+- **OD-03 App ID and signing key.** The app ID is permanent. *Recommendation:* use a domain you own if you will buy one (see OD-05), else `io.github.information89.almanac`; you keep one release key offline with two backups; the same key signs alpha, beta and 1.0.
+- **OD-04 Tester distribution.** *Recommendation:* Firebase App Distribution without any SDK (free, update notifications for testers; Google sees tester emails). *Alternative:* private GitHub repository releases.
+- **OD-05 Domain for Google verification (recurring cost).** Google requires the homepage and privacy policy on a verified domain you own; it is unclear whether a free GitHub Pages address qualifies. *Recommendation:* buy a domain (small yearly fee) before submitting verification; *alternative:* try GitHub Pages first and accept possible delay.
+- **OD-06 Name clearance.** Two iPhone apps already use "Almanac" in the calendar/events space. *Recommendation:* free desk search now (plan in RELEASE_PREFLIGHT.md §3), decide before 1.0; professional search only if you plan store distribution or trademark registration.
+- **OD-07 Small custom image treatments.** Duotone/dither/halftone are a few small integer functions; no maintained library provides exactly these. RULES.md rule 1 requires your approval for the exception. *Recommendation:* approve.
+- **Design collaboration (P06/P08).** Specimen sessions per DESIGN_DIRECTION.md §P06, including: contextual sentence wording, collapsed past-events row, tomorrow preview density, default widget redaction (proposed: time only), and palette/artwork/shape catalog counts (≥13 palettes, 13–20 bundled artworks).
+
+## 6. Freeze options for the owner (unchanged in principle)
+1. **Staged freeze** after P06 specimens are approved and OD-02/OD-03 are answered: authorize M1 only (foundation proof), plus M3-01 design tokens; everything else stays gated by its dependencies and evidence.
+2. **Remain in M0** until P06/P08 visuals are fully approved and all OD items are answered.
+Recommendation: option 1 once P06 is approved — every remaining non-visual blocker is empirical and can only be resolved by the M1 proof. Neither option allows bypassing a gate, merging without owner approval, paid services or publication.
+
+## 7. Current owner decision
+Remain in M0 (D139). Agents have completed all independently resolvable documentation; the remaining blockers are owner decisions (§5), P06/P08 design collaboration, and empirical gates (§4) that require later explicit authorization.

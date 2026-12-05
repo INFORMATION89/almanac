@@ -49,7 +49,7 @@ D037 Android 1.0 includes calendar sets, event templates, one-tap video meeting 
 D038 Favorite time zones and optional daily briefing deferred.
 D039 Natural-language event creation in 1.0, not MVP; deterministic English/Spanish approach and research requirement retained. Supersedes D036's original timing.
 D040 MVP is a functional calendar with the agreed UI design; additional 1.0 features do not gate MVP. Detailed acceptance criteria still to be frozen.
-D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Default fixed palette with optional wallpaper-derived Material You dynamic colors (clarified by owner). Calendar-specific colors remain visible and should stand out against monochrome surfaces, independent of theme selection; exact visual treatment pending.
+D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Default fixed palette with optional wallpaper-derived Material You dynamic colors (clarified by owner). Calendar-specific colors remain visible and should stand out against monochrome surfaces, independent of theme selection; exact visual treatment pending. [Optional Material You dynamic colors superseded by D097.]
 
 ## 2026-12-04 — Block 06 accepted
 D042 Multiple Google accounts from MVP; personal and Workspace accounts subject to administrator authorization.
@@ -97,7 +97,7 @@ D077 Respect lock-screen privacy and offer additional content hiding.
 D078 Smartspacer optional after 1.0; system timers and scheduled updates, no continuous background execution.
 
 ## 2026-12-04 — Block 10 accepted
-D079 Next event, daily schedule and month widgets after MVP, before 1.0; responsive sizing, app theme default and per-widget appearance.
+D079 Next event, daily schedule and month widgets after MVP, before 1.0; responsive sizing, app theme default and per-widget appearance. [Per-widget appearance narrowed by D116: content/layout/filters within the shared identity.]
 D080 Individual calendars/calendar sets per widget; daily previous/next/today, month navigation and date opening; event/create/contextual actions.
 D081 Local data updates after changes/sync/time boundaries; optional sensitive-content hiding.
 D082 Google Maps, Transit and compatible map apps where supported; remember preferred app and permit manual selection; travel modes where supported.
@@ -108,7 +108,7 @@ D084 Contextual natural-language sentence on the Schedule screen summarizing sel
 
 ## Additional widget and visual direction (owner input)
 D085 Contextual sentence widget and dynamic scheduled event percentage-remaining widget transitioning to end-of-day information requested; exact states, timing and release allocation pending.
-D086 Vibrant varied colors, day/month visual distinction, bold varied typography and non-AI dithered artwork requested. Preserve D041 calendar colors and optional Material You; reconcile expressive palettes with the default monochrome base during moodboard review. Procedural non-ML rendering is a candidate, not a final technique.
+D086 Vibrant varied colors, day/month visual distinction, bold varied typography and non-AI dithered artwork requested. Preserve D041 calendar colors and optional Material You [Material You part superseded by D097]; reconcile expressive palettes with the default monochrome base during moodboard review. Procedural non-ML rendering is a candidate, not a final technique.
 
 ## 2026-12-04 — Moodboard and interaction review
 D087 Owner proposed artwork from public sources/museums/galleries, without AI. Candidate policy: verified public-domain/CC0 or compatible licenses, per-item provenance and rights, offline fallback; no blanket fair-use assumption. Final providers/allocation open.
@@ -195,5 +195,16 @@ D141 Delegated logical record constraints, explicit patch operations, separate c
 D142 P04 candidate: narrow incremental Google scopes, explicit account and verified subject association, native on-device token reacquisition, separate environment/signing setup and free-tier quota model. GOOGLE_AUTHORIZATION.md; actual registration/verification/device proof not performed.
 D143 P03 partial: documented AGP 9.1.1 candidate defaults and separate stable Compose BOM candidate, preliminary license/necessity matrix in TOOLCHAIN_CANDIDATE.md. Full stack compatibility, exact Rust/native releases, security and transitive license audit remain open; not a lockfile.
 
+## 2026-12-05 — Final M0 technical planning audit (delegated; no implementation authority)
+D144 Sans-I/O Rust core: Rust builds provider requests and applies responses transactionally; native code acquires tokens and executes HTTP with OkHttp over the platform trust store. Tokens never enter Rust/FFI. FFI calls are synchronous on background dispatchers; no Rust async runtime or HTTP/TLS stack. Supersedes the open "native HTTPS or Rust HTTP client" choice and token handoff options in ARCHITECTURE.md/GOOGLE_AUTHORIZATION.md.
+D145 jiff 1.x is the single core date/time/zone library and the only converter of event times (native formats components). tzdb: newer of bundled jiff-tzdb and readable Android system tzdata; bundled data updated every release. rrule used only in floating mode behind one adapter; nonexistent recurrence local times never silently dropped or shifted until provider fixtures decide. chrono-tz rejected for zone math (bundles tzdb 2025b).
+D146 P03 candidate set revised from primary sources: AGP 9.4.x, Gradle 9.6.0, JDK 17, Kotlin 2.5.0 (fallback 2.4.21/AGP 9.3), NDK 28.2, Compose BOM 2026.12.00 / material3 1.5.0, Navigation 3 1.2.x, Glance 1.2.0, WorkManager 2.12.0, Rust 1.100.1, UniFFI 0.32.2 (JNA ≥5.17 transitively), rusqlite 0.43 + bundled SQLCipher 4.21 (libtomcrypt), OkHttp 5.5.x. Removed Credential Manager, security-crypto (deprecated), DataStore and Haze. Candidates only; exact pins at M1-01.
+D147 Storage key: random DB key wrapped by a non-exportable Keystore AES-GCM key without user-auth requirement; fail closed; confirmed reset is the only destructive path. Back up nothing; settings travel by export. Not direct-boot aware (disclosed). Initial network inventory recorded.
+D148 Editorial identity algorithm: hash-free modular rotation over curated order, forward chain repetition window, palette count ≥13 and coprime with 12, per-month persisted recipes, integer-only treatments in Rust with native decode/encode and LRU rendition cache; bundled art CC0/public domain only; downloads only from an Almanac-controlled static host. Visual values remain owner work (P06/P08). Small treatment functions need rule-1 exception approval (OD-07).
+D149 Platform integrations per PLATFORM_INTEGRATIONS.md: single next-due exact alarm with USE_EXACT_ALARM and checked inexact fallback; system chronometer for remaining time; promotion only when eligible and per OD-01; widgets via Glance with snapshot validity and inexact scheduling; directions via `geo:` chooser with remembered app and Google Maps URL travel modes; https meeting links only; Navigation 3 and internal immutable PendingIntent deep links.
+D150 Task graph revised to 42 packages (M3-08 basic editorial identity, M4-09 split from M4-03), dependency corrections and owner prerequisites O-01…O-07 (IMPLEMENTATION_PLAN.md).
+D151 Release preflight (RELEASE_PREFLIGHT.md): SPDX headers, generated third-party notices, one owner-held release key for alpha/beta/1.0 (recommendation pending OD-03), OAuth Testing for development/alpha and verification before 1.0, evidence record templates.
+
 ## Open
+Owner decisions OD-01…OD-07 and P06/P08 design collaboration (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

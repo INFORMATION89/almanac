@@ -18,3 +18,10 @@ Delegated planning, 2026-12-05. All criteria are proposed engineering gates to b
 
 ## CI and verification order
 Local format/lint/unit and targeted integration first. One full CI per coherent batch when needed; no CI for every file. Required checks may not be skipped/weakened. Rust fmt/clippy/test, dependency/license audit, Android lint/unit/build, selected emulator integration; full device and benchmark suites at milestone/release gates, not every documentation commit. Record command, fixture, build SHA, toolchain, device/API/refresh, result and limits. No fabricated pass; if not runnable mark blocked. Test tiers and exact commands pinned in M1. Sources: [Macrobenchmark](https://developer.android.com/topic/performance/benchmarking/macrobenchmark-metrics), [accessibility tests](https://developer.android.com/develop/ui/compose/accessibility/testing).
+
+## Additions from the 2026-12-05 audit
+- Sans-I/O protocol tests: every sync/mutation path driven in Rust by recorded synthetic responses, including restart between `NextSyncAction` and `ApplyResponse` (C35), stale access epoch (C27) and transport failure kinds.
+- Time authority: same local times across Schedule, widget, reminder and notification for C34/C39; tzdb version reported in diagnostics; bundled vs system tzdb selection test.
+- Editorial identity: catalog lint, golden checksums per treatment, determinism across processes (EDITORIAL_IDENTITY.md §7).
+- Platform: reminder scheduling model (C36–C38), launcher matrix and Live Update checks per PLATFORM_INTEGRATIONS.md §7.
+- Evidence format: RELEASE_PREFLIGHT.md §9.

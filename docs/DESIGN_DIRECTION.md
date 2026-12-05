@@ -1,5 +1,7 @@
 # Almanac — Visual direction (M0)
 
+Reading note (2026-12-05): sections are chronological; where they conflict, later confirmed blocks (10A–10F) supersede earlier text, e.g. the single expressive appearance replaces optional Material You.
+
 Owner direction, 2026-12-04: Material You-inspired, using existing components; plain white/black and red. Moodboard reviewed from supplied screenshots; final design remains open. This is a visual direction, not final design approval.
 
 - Use Material 3 Expressive components and standard shape, spacing, accessibility and interaction behavior. Default theme uses a fixed monochrome/red palette. Block 10A single visual appearance supersedes optional Material You/alternate minimal appearance as working interpretation; retain light/dark and accessibility settings. Theme choice must not replace calendar-specific colors.

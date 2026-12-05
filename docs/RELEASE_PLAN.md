@@ -21,3 +21,5 @@
 | M9 optional ecosystem | Provider expansion, PSC/Commonplace, Solstice/Meridian/weather, MCP/Smartspacer and other deferred integrations | Separate scope, privacy and feasibility decisions |
 
 Basic editorial identity at MVP means a versioned bounded offline palette/art recipe and approved typography/shape foundations, not a complete curated catalog or final animation polish. Basic visual motion must still remain interruptible/accessibility-safe. Exact MVP art assets, dimensions and type tokens require design specimens before UI coding. Core privacy requirements apply from first storage/auth implementation; optional app lock and settings export scheduled before 1.0. English/Spanish strings from the first UI slice; complete localization before 1.0. No feature counts as complete from mockups alone.
+
+Preflight items, owner prerequisites (O-01…O-07), OAuth publishing path, private distribution options and evidence templates: see [RELEASE_PREFLIGHT.md](RELEASE_PREFLIGHT.md) (2026-12-05).
