@@ -93,3 +93,6 @@ All seven OD decisions recorded. OD-03 confirmed app.almanac.calendar and one ow
 
 ## 11. P06/P08 session 2 — owner confirmation
 D165–D168 recorded: all three integrated art placements, subtle decorative texture, bold Archivo date/compact month/year, compact fully colored event cards, Month art behind full grid with contrast protection, curated creative variation. Contextual Schedule paragraph supersedes single sentence (D163), exact copy deferred. Existing widget summary treatment unchanged. Detailed UI specimens, shape/palette/artwork catalog, type/spacing tokens and explicit freeze remain open. No implementation authorization.
+
+## 12. P06/P08 session 3 — owner confirmation
+D169–D173 recorded: connected external-time timeline, minimized past dots/count reveal, expanded ongoing progress marker with concise metadata, tomorrow 2–3-event preview plus richer paragraph, adaptive Month handle/panel expansion and full-view art, stable functional card shape. Optional collapse setting considered, not finalized. Exact progress geometry, gesture arbitration, panel anchors, editor/toolbar, paragraph copy, palette/asset/token specimens and explicit freeze remain open. No implementation authorization.

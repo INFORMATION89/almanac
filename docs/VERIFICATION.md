@@ -25,3 +25,6 @@ Local format/lint/unit and targeted integration first. One full CI per coherent 
 - Editorial identity: catalog lint, golden checksums per treatment, determinism across processes (EDITORIAL_IDENTITY.md §7).
 - Platform: reminder scheduling model (C36–C38), launcher matrix and Live Update checks per PLATFORM_INTEGRATIONS.md §7.
 - Evidence format: RELEASE_PREFLIGHT.md §9.
+
+## P06/P08 session 3 UI acceptance additions (planning, not executed)
+Test collapsed past dots/count identity, swipe/tap/accessibility reveal vs day paging, user inspection/focus preservation, optional collapse setting only if approved; progress marker and text agree at event boundaries/overlap/clock change; no redundant eyebrow/incorrect duration. Month handle expands/collapses panel without date change, nested scroll vs month paging, full-view artwork continuity and contrast across anchors, large text, reduced motion and interruption. End-of-day preview remains labeled, 2–3 events where space permits and accurate tomorrow coverage in paragraph. Final exact interaction tests follow owner specimens; no tests run.

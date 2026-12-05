@@ -162,3 +162,6 @@ Headers passed to Rust are limited to those the contract needs (ETag, Retry-Afte
 
 ## P06/P08 session 2 summary presentation (D168)
 Schedule contextual copy is a compact localized paragraph, not restricted to one sentence. Existing deterministic summary facts and projections are unchanged; native localized rendering may combine sentences, with exact content/wording and layout deferred to owner review. Keep widget projection and size-adaptive compact text independent. No generative AI or additional data collection.
+
+## P06/P08 session 3 — temporal projection requirements (D169–D173)
+Presentation retains stable occurrence IDs for collapsed past-event dots, count and reversible expand state; no domain deletion or actual-completion inference. Ongoing marker and metadata use same scheduled start/end/now projection; elapsed fraction is complement of remaining fraction for positive duration, clamp and define rounding together; no progress for unsupported/zero-duration interval. Expanded Month panel does not change selected date or query scope. Tomorrow preview uses up to 2–3 next eligible visible events and a separate tomorrow coverage/result; paragraph fact selection remains owner review, not additional collection. Keep widget semantics separate.
