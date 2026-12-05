@@ -180,5 +180,11 @@ D132 Candidate maintained libraries and platform verification gates in DEPENDENC
 D133 VERIFICATION.md defines synthetic correctness, fault injection, privacy/accessibility, device testing, provisional performance/storage/battery budgets and bounded CI. Targets not measured.
 D134 DEVELOPMENT_POLICY.md operationalizes delegated decisions, task/PR gates, model use and anti-vibe-coding enforcement; no implementation authority.
  
+## 2026-12-05 — Block 16 accepted
+D135 Functional MVP with approved layouts/basic editorial identity; progressive polish; private alpha and private beta, selected testers, first public release at 1.0.
+D136 Android exclusively first; desktop research/design planning may overlap Android development; native desktop implementation afterward. No Android milestone dependency on desktop implementation.
+D137 GitHub Releases first; evaluate Google Play separately; delay rather than compromise reliability or approved design.
+D138 Delegated milestone allocation and task graph prepared in RELEASE_PLAN.md and IMPLEMENTATION_PLAN.md; staged freeze recommendation in FREEZE_REVIEW.md remains pending owner approval.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

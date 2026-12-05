@@ -9,3 +9,5 @@ Default coding agent: Claude Sonnet. Opus is optional for difficult second-pass 
 The mandatory anti-vibe-coding policy and task/PR gates in RULES.md are binding. Before implementation verify approved testable acceptance criteria, task scope, reuse opportunities and relevant contracts. Stop on missing authorization or material architectural changes. Include compliance evidence in PRs; do not bypass tests or CI requirements. These rules apply to every agent.
 
 Owner delegates routine technical planning decisions as defined in RULES.md; record rationale and evidence, escalate material product/design/UX/privacy/cost/architecture/compatibility tradeoffs only. No implementation authorization before explicit freeze.
+
+Read docs/IMPLEMENTATION_PLAN.md, docs/RELEASE_PLAN.md and docs/FREEZE_REVIEW.md for the task graph and gates. All implementation tasks remain blocked until explicit owner authorization and merged approved baseline; no task may bypass its dependencies or evidence gates. Desktop planning only during Android development.

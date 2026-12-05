@@ -1,11 +1,11 @@
 # Almanac — M0 pre-plan
 
-Status: planning, not frozen. Updated 2026-12-04.
+Status: planning, not frozen. Updated 2026-12-05.
 Purpose: produce a comprehensive specification and ordered, testable implementation plan before coding. Confirmed requirements below are distinct from proposals and research questions.
 
 ## Confirmed product decisions (Block 1 and subsequent corrections)
 - Working product name: Almanac. Public open-source distribution; Apache-2.0 approved (license text and release naming clearance pending).
-- Android first, Android 14+; shared Rust core, native UIs. No Electron or mandatory independently hosted server. Keep iOS compatible without committing to release; Windows/macOS planning follows Android.
+- Android first, Android 14+; shared Rust core, native UIs. No Electron or mandatory independently hosted server. Keep iOS compatible without committing to release; Windows/macOS research/design planning may overlap Android coding; implementation follows Android 1.0.
 - Direct Google Calendar API; multiple Google accounts; offline read/create/edit/delete with durable local changes uploaded on reconnect. Additional providers optional after first release.
 - Two main destinations: Schedule and Month. Schedule is one day per vertically paged screen, swipe up for next day and down for previous, never a continuous multi-day agenda. Month is a split calendar grid and selected-day events. Return to today and optional week numbers. See Block 04 below for confirmed interaction behavior.
 - Prototype: standard Material 3 Expressive. Material/Compose-first animations, maintained libraries for verified gaps; no mandatory Motion UI (Block 10A supersedes prior requirement). Evaluate Haze in design phase; verify latest compatible versions rather than pinning research notes.
@@ -127,7 +127,7 @@ Competitive research: [CALENDAR_RESEARCH.md](CALENDAR_RESEARCH.md). Owner approv
 - Artwork, palette and shape follow navigation; shared-element detail expansion and predictive back where supported; Material Expressive toolbar transitions; subtle native haptics and system reduced motion. Central motion tokens, existing Compose/Material APIs first. Verify frame pacing against device refresh on physical devices; thresholds, compatibility and performance budgets pending. See DESIGN_DIRECTION.md.
 
 ## MVP versus Android 1.0
-MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation, contextual Schedule sentence and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
+See [RELEASE_PLAN.md](RELEASE_PLAN.md) for confirmed release decisions and acceptance allocation. MVP: a working Google Calendar client implementing the approved core UI and basic calendar workflows, not every 1.0 feature. Proposed minimum acceptance scope: multi-account Google sign-in (personal and Workspace where permitted), calendar selection, correct event display (including all-day, multi-day and existing recurrence), basic event CRUD, durable offline edits/sync, Schedule day pages, Month split view, shared date, toolbar creation, contextual Schedule sentence and event details. Unsupported advanced edits must be guarded; preserve provider data. Advanced recurrence editing belongs before 1.0, not MVP; basic local reminders are required from MVP.
 1.0: complete approved calendar capabilities, widgets, eligible Live Updates, navigation, final design, plus approved competitive features and natural-language creation. No requirement to implement these extras before the MVP. Detailed milestone allocation remains open.
 
 ## Visual direction
@@ -156,7 +156,7 @@ M7 — Android 1.0, release and support documentation.
 M8 — separate desktop design freeze and native implementation.
 M9 — optional ecosystem integrations.
 
-Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search is confirmed; reminders and milestone allocation remain to be specified. Name availability is not formally cleared; review before public release.
+Block 16 confirms private alpha and beta, Android-only first release via GitHub, Play evaluation separate, functional MVP with basic editorial identity and progressive polish, no release-date compromise. See [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) and [FREEZE_REVIEW.md](FREEZE_REVIEW.md). Prototype, alpha and 1.0 scope remain subject to explicit freeze approval; recurrence belongs in domain/sync design early, not tacked on after synchronization. Search is confirmed; reminders and milestone allocation remain to be specified. Name availability is not formally cleared; review before public release.
 
 ## Decision blocks
 01 foundations — confirmed.
@@ -180,7 +180,7 @@ Prototype scope, alpha scope and 1.0 scope must be explicitly frozen; recurrence
 13 dependency and platform research — candidates and gates recorded; pin/audit pending.
 14 testing/performance/accessibility — verification plan and provisional budgets recorded.
 15 development and AI policy — operational rules recorded.
-16 release scope and criteria — next, collaborative.
-17 final design freeze.
+16 release scope and criteria — confirmed; task graph recorded.
+17 final design freeze — review prepared; explicit owner approval pending.
 
 Owner delegates routine technical planning choices to agents with documented rationale/evidence. Collaborate on design/UI/UX and user-visible behavior; escalate material scope, privacy, cost, major architecture or compatibility tradeoffs in plain language. No repeated approval forms for routine technical decisions. No coding, spikes, dependencies or CI scaffolding before freeze approval. Research and specifications only.
