@@ -13,11 +13,11 @@
 - Task graph revised to 42 packages with owner prerequisites O-01…O-07 (IMPLEMENTATION_PLAN.md).
 - Revised freeze review with 28 audit findings, empirical gates and owner decisions (FREEZE_REVIEW.md revision 2).
 
-**Waiting on owner (FREEZE_REVIEW.md §5):** OD-01 ongoing notification/Live Update behaviour; OD-02 license holder; OD-03 app ID and signing key; OD-04 tester distribution; OD-05 domain for OAuth verification (recurring cost); OD-06 name clearance; OD-07 rule-1 exception for small image treatments; P06/P08 specimen sessions.
+**Owner follow-up:** OD-01 approved automatic in-app progress/optional ordinary notification off/eligible Track; OD-05 free Pages first; OD-06 working name/free desk search approved; clearance remains. OD-02/03 explanations requested; OD-04 friends testing, channel open; OD-07 alternatives requested, ARTWORK_TREATMENT_REVIEW.md identifies ditherlib and hybrid recommendation; no exception approved. P06/P08 specimens pending; Schedule session 1 brief added. D152–D156.
 
-**Not verifiable in this environment:** play-services-auth current version (Google Maven host unreachable); UniFFI documentation site (unreachable; facts taken from crate source). Recheck at M1-01.
+**Not verifiable in this environment:** Google Maven artifact resolution and UniFFI documentation/runtime proof still pending; official Google docs list play-services-auth 22.0.0, setAccount authorization and Android API 36 promotion confirmed. Recheck actual builds at M1-01.
 
-**Next:** owner answers OD items and runs P06/P08 specimen sessions with an agent (DESIGN_DIRECTION.md §P06, EDITORIAL_IDENTITY.md §8). Then owner chooses staged freeze (recommended: authorize M1 + M3-01 only) or continued M0. No empirical work until explicit authorization.
+**Next:** owner resolves OD-02/03/04/07 and runs P06/P08 specimen sessions with an agent (DESIGN_DIRECTION.md §P06, EDITORIAL_IDENTITY.md §8). Then owner chooses staged freeze (recommended: authorize M1 + M3-01 only) or continued M0. No empirical work until explicit authorization.
 
 ## Source of truth by topic
 Product: PREPLAN.md, DECISIONS.md · Design: DESIGN_DIRECTION.md, EDITORIAL_IDENTITY.md · Architecture/contracts: ARCHITECTURE.md, CORE_CONTRACTS.md · Provider auth: GOOGLE_AUTHORIZATION.md · Privacy: PRIVACY_SECURITY.md · Versions/licenses: TOOLCHAIN_CANDIDATE.md · OS integrations: PLATFORM_INTEGRATIONS.md · Tests/budgets: VERIFICATION.md · Tasks: IMPLEMENTATION_PLAN.md · Release: RELEASE_PLAN.md, RELEASE_PREFLIGHT.md · Gates/status: EXTENDED_PLANNING.md, FREEZE_REVIEW.md · Process: RULES.md, AGENTS.md, DEVELOPMENT_POLICY.md.

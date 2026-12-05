@@ -53,3 +53,6 @@ Determinism across restarts and processes; golden checksums for each treatment; 
 
 ## 8. What needs the owner (P06/P08)
 Palette values and count (≥13), daily variant sets, initial artwork list (proposal: 13–20 bundled items so every palette has a compatible bundled artwork), shape families, templates and type roles, approval of representative specimens (DESIGN_DIRECTION.md §P06 specimen brief). The algorithm above does not constrain visual taste beyond the counts it needs.
+
+## OD-07 follow-up — treatment backend unresolved
+See ARTWORK_TREATMENT_REVIEW.md. Proposed pure integer effects are reference semantics, not an approved custom implementation. ditherlib 1.0.0 provides ordered dithering and halftone with custom palettes; assess maintained-library fit first, preserve approved visual intent and native decoding/encoding. Exact integer determinism/duotone compatibility and dependency graph must be verified. No exception approved, no package installed. M3-08 requires OD-07 decision and approved specimens before implementation.

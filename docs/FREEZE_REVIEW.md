@@ -81,3 +81,6 @@ Recommendation: option 1 once P06 is approved — every remaining non-visual blo
 
 ## 7. Current owner decision
 Remain in M0 (D139). Agents have completed all independently resolvable documentation; the remaining blockers are owner decisions (§5), P06/P08 design collaboration, and empirical gates (§4) that require later explicit authorization.
+
+## 8. Owner follow-up (2026-12-05)
+OD-01, OD-05 and OD-06 confirmed as D152–D154. OD-02/03 requested explanation; OD-04 intended testers are friends, channel still open; OD-07 requested comparison, see ARTWORK_TREATMENT_REVIEW.md (library-first hybrid recommended; no exception). Google auth 22.0.0 and explicit setAccount API documented, Android API 36 promotion confirmed; artifact and device tests remain. F11 account API uncertainty narrowed, F20 behavior decision closed, F13/F28 release/empirical gates remain. P06/P08 visual sessions remain pending; no freeze authorization. Earlier §5 recommendations for confirmed items are superseded by these decisions.

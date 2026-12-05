@@ -26,7 +26,7 @@ Revised 2026-12-05 (supersedes the earlier AGP 9.1.1 baseline in this file). Doc
 | Glance (widgets) | 1.2.0 | release page (2026-08-26) | Font/shape/chronometer limits, see PLATFORM_INTEGRATIONS.md |
 | Biometric (app lock, 1.0) | 1.4.0 | release page | M4-07 |
 | Macrobenchmark | 1.5.0 | release page | M3-07/M6-01 |
-| Google authorization | `play-services-auth` AuthorizationClient, current stable at M1 | Artifact metadata host was unreachable from this environment; version NOT verified | M1-01 must read the version from Google Maven |
+| Google authorization | `play-services-auth` 22.0.0 candidate, AuthorizationClient | Official Google setup table and Aug 26 2026 release notes list 22.0.0; legacy Google Sign-In removed | M1-01 verify Maven artifact and actual authorization API/build |
 | HTTP | OkHttp 5.5.1 (Apache-2.0) | Maven Central metadata 2026-10-22 | See ARCHITECTURE.md §Boundary execution model |
 | Coroutines | kotlinx-coroutines 1.11.0 | Maven Central | Match Kotlin 2.5 requirement at M1 |
 
@@ -70,3 +70,5 @@ All candidates above are permissive (MIT, Apache-2.0, BSD-3-Clause, public domai
 Sources: https://developer.android.com/build/releases/gradle-plugin ; https://developer.android.com/build/releases/about-agp ; https://kotlinlang.org/docs/gradle-configure-project.html ; https://kotlinlang.org/docs/releases.html ; https://developer.android.com/develop/ui/compose/bom/bom-mapping ; https://developer.android.com/jetpack/androidx/releases/compose-material3 ; https://developer.android.com/jetpack/androidx/releases/navigation3 ; https://developer.android.com/jetpack/androidx/releases/glance ; https://developer.android.com/jetpack/androidx/releases/security ; https://developer.android.com/guide/practices/page-sizes ; https://github.com/java-native-access/jna/blob/master/CHANGES.md ; crates.io registry API and crate archives for uniffi, uniffi_bindgen, rusqlite, libsqlite3-sys, sqlcipher-src, jiff, jiff-tzdb, rrule, chrono-tz, icalendar, zeroize ; Maven Central metadata for OkHttp, JNA, kotlinx-coroutines ; https://static.rust-lang.org/dist/channel-rust-stable.toml .
 
 P03 documentary state: complete as a candidate set. Remaining items are the empirical gates above plus the unverified play-services-auth version.
+
+Follow-up references: https://developers.google.com/android/guides/setup ; https://developers.google.com/android/guides/releases . 22.0.0 documented, not resolved/downloaded. Artwork alternative review separate; no new dependencies approved.
