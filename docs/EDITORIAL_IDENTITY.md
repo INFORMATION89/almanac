@@ -1,0 +1,55 @@
+# Editorial identity — P08 technical specification and algorithm review
+2026-12-05. Implements approved D092, D095–D096, D102–D110, D114–D115 without changing them. Visual values (palettes, artworks, shapes, templates, type tokens) are owner-collaborative P06/P08 work and are **not** defined here. No assets selected, downloaded or generated.
+
+## 1. Review of the earlier proposed algorithm (DESIGN_DIRECTION.md)
+| Concern | Finding | Resolution |
+|---|---|---|
+| Determinism | "Stable seed" was unspecified; language hash functions (Rust `DefaultHasher`, Kotlin `hashCode`) are not stable across versions/platforms; floating-point colour math can differ across devices. | No hashing or RNG at all: selection uses modular rotation over curated order fields and integer arithmetic only (§3). Pixel treatments use integer math so output is byte-identical (golden checksums). |
+| Repetition avoidance | "Avoid nearby repetition" needs history; using whatever the user viewed makes results depend on viewing order. | Pure forward chain from a fixed epoch with a bounded exclusion window (§3.2); cost is linear in months and trivial. |
+| Stability across catalog updates | Recomputing from the latest catalog changes past dates (violates D110). | Persist each resolved month recipe on first use; recompute only on legal withdrawal of a referenced asset (§4). |
+| Annual change of the same month (D102) | Not guaranteed by naive `month mod palettes`. | Require palette count p ≥ 13 and coprime with 12: the same calendar month then gets a different palette for p consecutive years. |
+| Performance | Runtime image processing per open would be wasteful. | Process once per rendition, LRU cache, size buckets (§5). |
+| Maintainability | Risk of a custom rendering framework. | Four fixed treatments as small pure functions; everything else is curated data validated by a catalog lint test. No shader pipeline, no runtime ML, no generic plugin system. |
+| Licensing | Algorithm original; no third-party code needed. Ordered dithering (Bayer matrices) and halftone screens are public mathematical techniques. A maintained crate offering only error-diffusion dithering exists, but ordered/halftone two-tone output is ~tens of lines; documented as a justified gap under RULES.md rule 1 (owner approval at freeze). Assets: CC0/public domain only for bundled items; fonts OFL 1.1. |
+
+## 2. Catalog (versioned data file in the repository; schema frozen at M3-08)
+- `catalog_version` (monotonic int), `algorithm_version`, `epoch` (fixed year-month, proposed 2000-01).
+- **Palette**: stable `id`; `rotation_order`; month colours as named design tokens (values chosen in P08 with owner); `daily_variants` (≥2 curated related accents); `treatment_suitability` (subset of treatments); verified contrast pairs for editorial text roles; `status`.
+- **Artwork**: stable `id`; source (institution, object ID, page URL); title, creator, date; rights (`CC0` or `public-domain`, evidence URL, date checked, transformation allowed, credit line); asset (bundled|optional, SHA-256, pixel size); focal box; orientation; tonal range; `palette_compat` (palette IDs); `allowed_treatments`; `templates` (≥2 template IDs); `status` active|withdrawn. IDs are never reused.
+- **ShapeFamily**: `id`, `rotation_order`, references to Material 3 shape presets / `RoundedPolygon` definitions (no custom shape framework); roles where used (selected date indicator, artwork mask, badges).
+- **Template**: `id`, crop/scale/placement and editorial-type role tokens.
+- **Treatments** (fixed enum, not data): original, duotone, ordered dither, halftone, procedural-fallback.
+- Catalog lint (unit test at M3-08): unique IDs; p ≥ 13 and gcd(p,12)=1; each palette has ≥1 compatible bundled artwork; each artwork has rights evidence and ≥2 templates; daily variants ≥2; contrast pairs meet VERIFICATION.md thresholds; withdrawn IDs still present.
+
+## 3. Selection algorithm (pure function, Rust core)
+Input: civil date (in the display zone), catalog, set of locally available artwork IDs. Output: recipe. Month index k = 12·(year − epoch_year) + (month − epoch_month).
+1. **Palette**: palettes sorted by `rotation_order`, active only; `palette(k) = P[k mod p]` (Euclidean modulo so k < 0 works). Consecutive months differ; the same month differs for p consecutive years.
+2. **Artwork** (chain): for months i from 0 (epoch) to k: candidates = active, available artworks compatible with `palette(i)` and with an allowed treatment suitable for it, excluding artworks chosen for months i−R … i−1 (R = repetition window token, initial 6). If candidates exist choose `C[(i div p) mod |C|]` with C sorted by `rotation_order`; else choose the least recently used compatible artwork (tie → lowest rotation order); else procedural fallback. For k < 0 (before epoch) skip the exclusion step. Complexity O(k·|artworks|): ~1,200 months × tens of artworks for 2000–2100; result cached.
+3. **Treatment**: `T = allowed(artwork) ∩ suitability(palette)` in enum order; `treatment = T[k mod |T|]`; fixed for the month.
+4. **Shape family**: `S[k mod s]`, s ≥ 2.
+5. **Daily composition** (day-of-month d from 0): `variant = d mod v`; `template = artwork.templates[(d + k) mod t]`. Adjacent days differ because v ≥ 2.
+Recipe = {algorithm_version, catalog_version, year, month, day, palette, variant, artwork|procedural, treatment, template, shape family}. No account, calendar, location or device data is an input (D092).
+
+## 4. Persistence and stability
+- On first resolution of a month the month part of the recipe is stored in the encrypted store (tiny row); later reads use it, so catalog growth does not reshuffle viewed months. Day parts are recomputed from the stored month part (pure).
+- Recompute a stored month only when a referenced asset is withdrawn (legal removal wins, D110) or the algorithm version's migration says so; the info page then shows the new credit.
+- An optional asset that is temporarily missing (cache cleared) is re-downloaded when downloads are enabled; meanwhile the stored recipe is kept and a procedural rendering in the same palette is shown — the identity is not silently changed (D110).
+- Accepted limitation: a reinstall or a second device may resolve not-yet-viewed or past months differently if catalogs or downloaded sets differ. Within one installation results are stable.
+
+## 5. Rendition pipeline
+1. Native decodes the bundled/downloaded file with platform decoders at the target bucket size (no Rust image crate), crops by template focal box.
+2. Rust applies the treatment to an RGBA8 buffer: duotone (integer BT.709 luminance → interpolate between the two palette colours), ordered dither (8×8 Bayer threshold, two colours), halftone (fixed cell size token, integer dot radius from cell luminance), original (no-op). Integer-only → golden checksums in tests and identical output on desktop later.
+3. Native encodes lossless and stores in the artwork cache keyed by (recipe pixel fields, size bucket, density). Size buckets are tokens (e.g. a few widths) to bound variants. Cache is separate from calendar data, LRU, initial budget 64 MiB, user-clearable; renditions are recomputable so eviction never loses identity.
+4. Work runs off the UI thread; UI shows the palette-only surface until the rendition is ready, with an interruptible crossfade (reduced motion: instant). Widgets use the same cache.
+Performance targets (to measure at M3-08 on the reference device): one rendition ≤ 100 ms at the largest bucket, no frame overrun during paging caused by rendition work.
+
+## 6. Rights, sources and downloads
+- Bundled set: only items whose institution marks them CC0/public domain (e.g. Met Open Access CC0; Art Institute of Chicago items explicitly public domain). Record evidence URL and check date per item; AIC images that are not public domain are excluded. No keyed APIs (Smithsonian requires a key) and no runtime calls to museum APIs: the app downloads only from an Almanac-controlled static host chosen at M5-01 (no server, no tracking; inventory in PRIVACY_SECURITY.md).
+- Attribution/info page from catalog fields, including treatment applied.
+- Legal removal: catalog update marks `withdrawn`; app deletes the file and re-resolves affected months.
+
+## 7. Verification (M3-08, M5-01)
+Determinism across restarts and processes; golden checksums for each treatment; adjacent-day/month difference where catalog allows; annual difference for each month over p years; catalog lint; fallback when no compatible artwork; withdrawal re-resolution; cache eviction and re-render equality; contrast checks per palette/role in light and dark; reduced-motion transitions; rendition timing on reference device.
+
+## 8. What needs the owner (P06/P08)
+Palette values and count (≥13), daily variant sets, initial artwork list (proposal: 13–20 bundled items so every palette has a compatible bundled artwork), shape families, templates and type roles, approval of representative specimens (DESIGN_DIRECTION.md §P06 specimen brief). The algorithm above does not constrain visual taste beyond the counts it needs.
