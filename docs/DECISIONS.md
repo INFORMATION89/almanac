@@ -130,5 +130,8 @@ D098 Automatically collapse past events; swipe/tap expansion; gesture details pe
 D099 Contextual Schedule sentence from MVP; contextual sentence, dynamic event/day progress and editorial date widgets in 1.0.
 D100 Mandatory anti-vibe-coding rules and task/PR gates in RULES.md; owner requested eight explicit prohibitions, additional safeguards documented. No implementation until freeze.
 
+## Typography direction — owner preference
+D101 Archivo for headers and bold editorial/display elements; Roboto Flex for functional interface typography. Preferred pairing, pending specimen review and exact font file/license, variable axes, type scale and widget compatibility validation. No assets selected or bundled.
+
 ## Open
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
