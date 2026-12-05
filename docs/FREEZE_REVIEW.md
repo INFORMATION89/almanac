@@ -90,3 +90,6 @@ OD-02 confirmed Marco García; LICENSE and NOTICE added (O-01 satisfied on plann
 
 ## 10. P06/P08 session 1 — owner confirmation
 All seven OD decisions recorded. OD-03 confirmed app.almanac.calendar and one owner-held securely backed-up release key; O-02 setup/registration remains unperformed. D162–D164 supersede earlier Schedule art-header and expanded summary proposals: integrate art into page, subtle tint, single compact sentence, four palette families. Month/widget art unchanged. Exact placement, specimens, approved catalog and tokens remain P06/P08 work. No freeze approval or implementation authorization.
+
+## 11. P06/P08 session 2 — owner confirmation
+D165–D168 recorded: all three integrated art placements, subtle decorative texture, bold Archivo date/compact month/year, compact fully colored event cards, Month art behind full grid with contrast protection, curated creative variation. Contextual Schedule paragraph supersedes single sentence (D163), exact copy deferred. Existing widget summary treatment unchanged. Detailed UI specimens, shape/palette/artwork catalog, type/spacing tokens and explicit freeze remain open. No implementation authorization.

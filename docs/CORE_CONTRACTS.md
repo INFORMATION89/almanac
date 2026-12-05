@@ -159,3 +159,6 @@ Headers passed to Rust are limited to those the contract needs (ETag, Retry-Afte
 | C38 | Widget snapshot across midnight in display zone with no events | Widget updates to new date at next allowed update; stale content labeled with its date, never shown as "today" |
 | C39 | Display zone override changed while widget/notification visible | Projections recomputed; local times consistent across surfaces |
 | C40 | Recurrence UNTIL in UTC with zoned DTSTART near DST | Last occurrence included iff its instant ≤ UNTIL |
+
+## P06/P08 session 2 summary presentation (D168)
+Schedule contextual copy is a compact localized paragraph, not restricted to one sentence. Existing deterministic summary facts and projections are unchanged; native localized rendering may combine sentences, with exact content/wording and layout deferred to owner review. Keep widget projection and size-adaptive compact text independent. No generative AI or additional data collection.
