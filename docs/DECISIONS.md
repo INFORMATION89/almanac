@@ -1,0 +1,297 @@
+# Decision log
+
+## 2026-12-04 — accepted
+D001 public open-source; Apache-2.0 licensing direction.
+D002 shared Rust core, native platform UIs, Android first (14+).
+D003 no independently hosted servers; direct Google Calendar API, multiple accounts.
+D004 widgets in 1.0; iOS compatibility without release commitment.
+D005 Schedule one calendar day per vertically paged screen, not multi-day scroll; Month split grid and selected-day list.
+D006 prioritize ongoing-event progress Live Updates subject to platform eligibility; Smartspacer optional and lower priority.
+D007 standard Material 3 Expressive prototype; original Motion UI requirement superseded by D094; research Haze and Compose, prefer platform/library functionality.
+D008 repository/product working name Almanac; formal clearance pending.
+D009 future optional weather, PSC/Commonplace, other providers and MCP; no in-app generative AI.
+D010 no code until first viable product decisions and design freeze; Sonnet-first, maintainability and cost-aware verification.
+
+## 2026-12-04 — Block 03 accepted
+D011 Google calendars only; select/create/rename/manage within provider permissions.
+D012 Timed, all-day and multi-day events; full recurrence and individual occurrence editing.
+D013 Invite attendees and respond to invitations.
+D014 Google colors with optional local overrides.
+D015 Offline search with additional remote results when needed.
+D016 Preserve existing special Google event types; their creation is not required.
+D017 Display calendar-provided events; separate task management deferred.
+D018 English and Spanish for 1.0; localization-ready architecture.
+
+## 2026-12-04 — Block 04 accepted
+D019 Compact chronological timeline; collapse empty hours; overlap indicators on chronological cards; keep empty day pages.
+D020 Internal day scrolling; swipe beyond boundary for day paging.
+D021 Vertical month paging; calendar-colored dots; adaptive split view.
+D022 Shared selected date; locale week start with manual override.
+D023 Add-event action integrated into toolbar; contextual long-press shortcuts.
+D024 Expand event cards into detail pages.
+D025 Open today by default; preserve navigation during active session.
+D026 Current-time indicator and ongoing-event highlighting.
+
+## 2026-12-04 — Block 05 accepted
+D027 Full-screen editor, expandable advanced options.
+D028 Configurable 60-minute duration and default writable calendar; contextual time or next convenient slot.
+D029 Recoverable local drafts and discard confirmation.
+D030 Duplicate and move events within provider capabilities; confirm organizer changes.
+D031 Free-text location with optional external map selection.
+D032 Preserve conferencing links; create Meet where supported; preserve/open attachments, defer addition.
+D033 Manual email and optional native contact picker.
+D034 Ask before sending invitations or material-change notices where supported; offline RSVP queue and pending state.
+D035 Personal deletion undo; confirm attendee-affecting cancellations.
+D036 Deterministic English/Spanish parser research; initial post-1.0 allocation superseded by D039.
+
+## 2026-12-04 — Competitive features and release direction accepted
+D037 Android 1.0 includes calendar sets, event templates, one-tap video meeting join, non-destructive duplicate event consolidation, condensed secondary calendars, ICS event sharing and optional month heatmap.
+D038 Favorite time zones and optional daily briefing deferred.
+D039 Natural-language event creation in 1.0, not MVP; deterministic English/Spanish approach and research requirement retained. Supersedes D036's original timing.
+D040 MVP is a functional calendar with the agreed UI design; additional 1.0 features do not gate MVP. Detailed acceptance criteria still to be frozen.
+D041 Visual direction: Material You-inspired components, plain white/black and red; final visual design subject to moodboard review. Default fixed palette with optional wallpaper-derived Material You dynamic colors (clarified by owner). Calendar-specific colors remain visible and should stand out against monochrome surfaces, independent of theme selection; exact visual treatment pending. [Optional Material You dynamic colors superseded by D097.]
+
+## 2026-12-04 — Block 06 accepted
+D042 Multiple Google accounts from MVP; personal and Workspace accounts subject to administrator authorization.
+D043 Combined view and per-calendar visibility toggles; all accessible shared calendars respecting permissions.
+D044 Minimum required OAuth scopes as features need them.
+D045 Preserve eligible cache and pending edits on expired authorization; request reconnection.
+D046 Warn about unsynchronized changes before account disconnect and local removal.
+D047 Create/rename/change settings/unsubscribe within provider capabilities; confirm destructive operations.
+D048 Preserve sharing; delegate sharing permission management to Google Calendar initially.
+D049 Local-only calendar color overrides; cross-account calendar sets.
+D050 Provider-neutral architecture; CalDAV, Outlook and iCloud research post-1.0.
+D051 Investigate supported alternatives to Google Play Services for authentication; not required for MVP.
+
+## 2026-12-04 — Block 07 accepted
+D052 Full offline reading/editing; prioritize nearby events then remaining accessible history; retain downloaded history with storage controls.
+D053 Sync on open, changes, reconnect, manual refresh and permitted background execution; adaptive scheduling.
+D054 Safe independent-field auto-merge; incompatible changes resolved by user at version/field level.
+D055 Remote deletion versus local edit: preserve authorized local changes and ask whether to recreate or accept deletion.
+D056 Durable pending changes across restarts; transient retries/backoff, visible permanent errors; expired cursor rebuild preserves drafts and pending edits.
+D057 Discreet global status plus event-level pending/error indications.
+D058 Stable identifiers and verification before retrying ambiguous writes.
+D059 Queue approved offline invitations and RSVPs; display pending delivery.
+D060 Undo personal deletion before remote commit.
+D061 Isolate account failures; manual refresh action compatible with paging gestures.
+
+## 2026-12-04 — Block 08 accepted
+D062 Correct existing recurrence display in MVP; advanced editing before 1.0.
+D063 Daily/weekly/monthly/yearly/custom intervals; end never/by date/by count.
+D064 Edit single occurrence, this and following, or whole series; preserve unsupported rules without destructive conversion.
+D065 Local offline recurrence calculation using established library.
+D066 Device display zone by default; optional fixed override.
+D067 Independent event start/end zones; preserve wall-clock time or absolute instant on zone change.
+D068 All-day dates independent of device zone; multi-day events on every relevant day with continuation.
+D069 Preserve intended local recurrence time through DST; explain ambiguous/nonexistent editing times.
+D070 System time format with manual 12/24-hour override; ISO week numbers default, optional locale numbering.
+
+## 2026-12-04 — Block 09 accepted
+D071 Basic reminders from MVP; Google calendar defaults and event overrides; local offline scheduling.
+D072 Explain duplicate notifications; per-calendar controls; snooze/open/directions/join actions where applicable; selectable snooze with configurable default.
+D073 Relevant recent missed reminders without flooding; optional newly detected invitation/cancellation/significant-change notifications.
+D074 Owner desires automatic tracking of every timed event. Separately approved eligibility: finite timed, meaningful user-initiated tracking, no all-day events. Actual automatic promotion subject to platform policy validation; no bypass; use compliant fallback if ineligible.
+D075 Scheduled event name/progress/elapsed/remaining; one selected event by default, switchable.
+D076 Auto-dismiss at end, allow early dismissal; optional standard ongoing timer fallback.
+D077 Respect lock-screen privacy and offer additional content hiding.
+D078 Smartspacer optional after 1.0; system timers and scheduled updates, no continuous background execution.
+
+## 2026-12-04 — Block 10 accepted
+D079 Next event, daily schedule and month widgets after MVP, before 1.0; responsive sizing, app theme default and per-widget appearance. [Per-widget appearance narrowed by D116: content/layout/filters within the shared identity.]
+D080 Individual calendars/calendar sets per widget; daily previous/next/today, month navigation and date opening; event/create/contextual actions.
+D081 Local data updates after changes/sync/time boundaries; optional sensitive-content hiding.
+D082 Google Maps, Transit and compatible map apps where supported; remember preferred app and permit manual selection; travel modes where supported.
+D083 Explicit destination handoff only, no background location; open or copy unrecognized location text; defer integrated travel estimates.
+
+## 2026-12-04 — Additional Schedule requirement
+D084 Contextual natural-language sentence on the Schedule screen summarizing selected day's events, remaining events and scheduled start/end times. No in-app generative AI (D009); deterministic localized text. Proposed MVP placement/allocation and detailed semantics remain open pending design review.
+
+## Additional widget and visual direction (owner input)
+D085 Contextual sentence widget and dynamic scheduled event percentage-remaining widget transitioning to end-of-day information requested; exact states, timing and release allocation pending.
+D086 Vibrant varied colors, day/month visual distinction, bold varied typography and non-AI dithered artwork requested. Preserve D041 calendar colors and optional Material You [Material You part superseded by D097]; reconcile expressive palettes with the default monochrome base during moodboard review. Procedural non-ML rendering is a candidate, not a final technique.
+
+## 2026-12-04 — Moodboard and interaction review
+D087 Owner proposed artwork from public sources/museums/galleries, without AI. Candidate policy: verified public-domain/CC0 or compatible licenses, per-item provenance and rights, offline fallback; no blanket fair-use assumption. Final providers/allocation open.
+D088 Owner proposed collapsing past events and revealing them by downward swipe. Interaction design pending, including paging arbitration and accessibility; no claim that time elapsed equals completion.
+D089 Owner reconsidering mandatory Motion UI; proposed supersession of D007 is Compose/Material-first with maintained libraries for verified gaps. Superseded by D094; no implementation authorized.
+D090 Moodboard reviewed from 12 supplied references; visual proposals in DESIGN_DIRECTION.md, final design tokens and release allocation open.
+
+## 2026-12-04 — Additional motion and artwork requirements
+D091 All interactive animations interruptible, responsive and reversible where applicable; preserve position/velocity where meaningful, target iOS-quality fluidity without copying. Native Compose-first approach, reduced-motion support and device verification required.
+D092 Simple deterministic non-ML algorithm to select compatible colors, artwork and processing for varied yet cohesive temporal identities. Curated compatibility catalog, stable date seeds and rights/contrast/fallback safeguards proposed; exact parameters pending.
+D093 Pretty Progress reviewed as a reference for separable progress data and reusable rendering styles; not a mandate to reproduce its features or designs.
+
+## 2026-12-04 — Block 10A accepted
+D094 Compose and Material first; remove mandatory Motion UI; maintained libraries only for verified gaps.
+D095 Distinct curated monthly palette/artwork; daily variants derived from month; expressive display and consistent UI typography.
+D096 Curated museum and procedural non-AI artwork; compatible automatic processing, sometimes original; Schedule/Month headers and selected widgets; bundled offline collection plus optional downloads.
+D097 Single visual appearance (interpreted as superseding alternate minimal and optional Material You theme choices; normal light/dark and accessibility retained; owner can clarify).
+D098 Automatically collapse past events; swipe/tap expansion; gesture details pending.
+D099 Contextual Schedule sentence from MVP; contextual sentence, dynamic event/day progress and editorial date widgets in 1.0.
+D100 Mandatory anti-vibe-coding rules and task/PR gates in RULES.md; owner requested eight explicit prohibitions, additional safeguards documented. No implementation until freeze.
+
+## Typography direction — owner preference
+D101 Archivo for headers and bold editorial/display elements; Roboto Flex for functional interface typography. Preferred pairing, pending specimen review and exact font file/license, variable axes, type scale and widget compatibility validation. No assets selected or bundled.
+
+## 2026-12-04 — Block 10B accepted
+D102 Human-curated palette combinations, algorithmic selection; each month receives new compatible palette annually, related daily variations, no fixed seasonal rules.
+D103 Select artwork for visual compatibility with palette; avoid nearby repetitions, permit longer-term reuse.
+D104 Vary Archivo weight/width for editorial elements within design tokens; preserve consistent Roboto Flex interface.
+D105 Neutral functional surfaces with colorful editorial areas; preserve artwork identity across light/dark, adapt functional surfaces. Calendar data colors independent.
+
+## 2026-12-04 — Block 10C accepted
+D106 Small human-curated artwork catalog with compatibility metadata; expand through updates and optional curated downloads with storage controls.
+D107 Original, duotone, dithering, halftone and procedural graphics; choose compatible treatments by artwork/palette and rights.
+D108 One primary artwork per month, related daily compositions; vary crop, scale, placement and typography within approved templates.
+D109 Accessible artwork information page for source, creator and rights.
+D110 Preserve date compositions after catalog updates; cache and reuse processed renditions across surfaces. Exact cache/recipe mechanics pending; rights and lawful removal take precedence.
+
+## 2026-12-04 — Block 10D accepted
+D111 Small Schedule date above artwork; collapse header to compact date; fully colored calendar-specific event cards; separate compact all-day section; ongoing scheduled progress; artwork/contextual empty days.
+D112 Month artwork behind grid; filled selected-date indicator, calendar-colored dots, adaptive event panel.
+D113 Shared bottom toolbar Schedule/Month/Today/Add; contextual artwork information action; existing Material Symbols/native icons, no bespoke collection.
+D114 Artwork-derived Schedule surface tint allowed (refines D105); month-specific curated shapes, including selected-date shapes, and creative dynamic shape usage where appropriate. Preserve accessibility, independent calendar colors and interruptible motion; Material/Compose-first implementation. Exact shape and tint tokens pending.
+
+## 2026-12-04 — Block 10E accepted
+D115 Widgets share monthly/daily palettes, artwork and shapes; reusable typography/artwork/bar/matrix layouts; adapt date composition to size; editorial date includes artwork and shape.
+D116 Configure content, layout and calendar filters within shared identity. Automatically transition ongoing/next/end-of-day states, emphasize remaining time/percentage; prioritized overlapping event with additional-event indicator.
+D117 End of scheduled day: show finished-day message, collapse finished day and show tomorrow's schedule in same page/surface. Interpreted as labeled inline next-day preview on Schedule (no change to selected day or one-day navigation); widget representation size-adaptive. Exact extent/gestures pending.
+D118 Adapt widget refresh to supported Android mechanisms, no guaranteed live custom percentage refresh.
+
+## 2026-12-05 — Block 10F accepted
+D119 Interruptible spring motion with velocity continuity where applicable; gesture-driven vertical paging, natural resistance and settling.
+D120 Artwork/palette/shapes transition with navigation; reversible scroll-linked header; gesture/tap past-event reveal.
+D121 Gradual past-event collapse preserving reading position; end-of-day collapse and tomorrow preview without abrupt page change.
+D122 Shared-element detail expansion and interruptible predictive back where supported; Material Expressive toolbar selection/shape transitions.
+D123 Subtle native haptics for meaningful interactions/page selection; respect system preferences and reduced-motion alternatives.
+D124 Centralized Compose/Material motion tokens; device-refresh-aware motion and physical-device frame-pacing verification. Exact parameters and performance budgets pending.
+
+## 2026-12-05 — Owner delegation and Block 11
+D125 Owner delegates routine logical technical choices with evidence/rationale; owner retains design/UI/UX collaboration, material tradeoffs and explicit freeze authorization. No implementation authority.
+D126 Delegated: no telemetry/analytics or automatic crash reporting; local redacted diagnostics with manual sharing; external connection transparency, least privilege and policy compliance.
+D127 Delegated: app-private storage with additional sensitive-data encryption; native protected credentials/keys, no sensitive backups, explicitly non-sensitive preferences only. Optional application lock and sensitive previews.
+D128 Delegated: authorized history with storage controls, separate calendar/artwork caches, protect pending changes; safe disconnect and revocation cleanup, permitted event/non-sensitive preferences export.
+D129 Delegated: responsible vulnerability disclosure, dependency audits and verified patches. Detailed privacy/storage/OAuth/backup requirements and verification gates in PRIVACY_SECURITY.md.
+
+## 2026-12-05 — Blocks 12–15 delegated planning
+D130 Minimal Rust library with native OS adapters/typed UniFFI candidate; encrypted SQLite candidate, atomic local overlay/outbox, account-bound provider streams, structured error/coverage semantics. ARCHITECTURE.md defines invariants; concrete schemas and signatures pending freeze.
+D131 Google native authorization and REST Standard Tier; no backend token exchange or paid enrollment. Verify account binding, background renewal, scope/verification and quota at early gates. Supported live notification/widget/reminder mechanisms only; promotion eligibility conditional.
+D132 Candidate maintained libraries and platform verification gates in DEPENDENCY_RESEARCH.md; exact versions, native builds and license/security audits pending.
+D133 VERIFICATION.md defines synthetic correctness, fault injection, privacy/accessibility, device testing, provisional performance/storage/battery budgets and bounded CI. Targets not measured.
+D134 DEVELOPMENT_POLICY.md operationalizes delegated decisions, task/PR gates, model use and anti-vibe-coding enforcement; no implementation authority.
+ 
+## 2026-12-05 — Block 16 accepted
+D135 Functional MVP with approved layouts/basic editorial identity; progressive polish; private alpha and private beta, selected testers, first public release at 1.0.
+D136 Android exclusively first; desktop research/design planning may overlap Android development; native desktop implementation afterward. No Android milestone dependency on desktop implementation.
+D137 GitHub Releases first; evaluate Google Play separately; delay rather than compromise reliability or approved design.
+D138 Delegated milestone allocation and task graph prepared in RELEASE_PLAN.md and IMPLEMENTATION_PLAN.md; staged freeze recommendation in FREEZE_REVIEW.md remains pending owner approval.
+
+## 2026-12-05 — Block 17 owner decision
+D139 Owner explicitly chooses continued M0 planning rather than staged freeze. All implementation packages remain blocked; extended document-level planning P01–P10 in EXTENDED_PLANNING.md. Core contract draft and synthetic fixture matrix in CORE_CONTRACTS.md; candidate details remain subject to review. No code or tests.
+D140 Delegated native compatibility requirement: verify 16 KiB Android page support for all bundled native libraries and APK alignment/runtime before foundation gate; use NDK r28+ candidate, compatible AGP and verified native dependencies. No version pin or compatibility claim yet.
+
+## 2026-12-05 — Extended M0 contract and provider research
+D141 Delegated logical record constraints, explicit patch operations, separate completeness/freshness, query/command examples, recurrence semantics and 32 synthetic case descriptions recorded in CORE_CONTRACTS.md. Initial configuration values provisional; no physical schema or executable tests.
+D142 P04 candidate: narrow incremental Google scopes, explicit account and verified subject association, native on-device token reacquisition, separate environment/signing setup and free-tier quota model. GOOGLE_AUTHORIZATION.md; actual registration/verification/device proof not performed.
+D143 P03 partial: documented AGP 9.1.1 candidate defaults and separate stable Compose BOM candidate, preliminary license/necessity matrix in TOOLCHAIN_CANDIDATE.md. Full stack compatibility, exact Rust/native releases, security and transitive license audit remain open; not a lockfile.
+
+## 2026-12-05 — Final M0 technical planning audit (delegated; no implementation authority)
+D144 Sans-I/O Rust core: Rust builds provider requests and applies responses transactionally; native code acquires tokens and executes HTTP with OkHttp over the platform trust store. Tokens never enter Rust/FFI. FFI calls are synchronous on background dispatchers; no Rust async runtime or HTTP/TLS stack. Supersedes the open "native HTTPS or Rust HTTP client" choice and token handoff options in ARCHITECTURE.md/GOOGLE_AUTHORIZATION.md.
+D145 jiff 1.x is the single core date/time/zone library and the only converter of event times (native formats components). tzdb: newer of bundled jiff-tzdb and readable Android system tzdata; bundled data updated every release. rrule used only in floating mode behind one adapter; nonexistent recurrence local times never silently dropped or shifted until provider fixtures decide. chrono-tz rejected for zone math (bundles tzdb 2025b).
+D146 P03 candidate set revised from primary sources: AGP 9.4.x, Gradle 9.6.0, JDK 17, Kotlin 2.5.0 (fallback 2.4.21/AGP 9.3), NDK 28.2, Compose BOM 2026.12.00 / material3 1.5.0, Navigation 3 1.2.x, Glance 1.2.0, WorkManager 2.12.0, Rust 1.100.1, UniFFI 0.32.2 (JNA ≥5.17 transitively), rusqlite 0.43 + bundled SQLCipher 4.21 (libtomcrypt), OkHttp 5.5.x. Removed Credential Manager, security-crypto (deprecated), DataStore and Haze. Candidates only; exact pins at M1-01.
+D147 Storage key: random DB key wrapped by a non-exportable Keystore AES-GCM key without user-auth requirement; fail closed; confirmed reset is the only destructive path. Back up nothing; settings travel by export. Not direct-boot aware (disclosed). Initial network inventory recorded.
+D148 Editorial identity algorithm: hash-free modular rotation over curated order, forward chain repetition window, palette count ≥13 and coprime with 12, per-month persisted recipes, integer-only treatments in Rust with native decode/encode and LRU rendition cache; bundled art CC0/public domain only; downloads only from an Almanac-controlled static host. Visual values remain owner work (P06/P08). Small treatment functions need rule-1 exception approval (OD-07).
+D149 Platform integrations per PLATFORM_INTEGRATIONS.md: single next-due exact alarm with USE_EXACT_ALARM and checked inexact fallback; system chronometer for remaining time; promotion only when eligible and per OD-01; widgets via Glance with snapshot validity and inexact scheduling; directions via `geo:` chooser with remembered app and Google Maps URL travel modes; https meeting links only; Navigation 3 and internal immutable PendingIntent deep links.
+D150 Task graph revised to 42 packages (M3-08 basic editorial identity, M4-09 split from M4-03), dependency corrections and owner prerequisites O-01…O-07 (IMPLEMENTATION_PLAN.md).
+D151 Release preflight (RELEASE_PREFLIGHT.md): SPDX headers, generated third-party notices, one owner-held release key for alpha/beta/1.0 (recommendation pending OD-03), OAuth Testing for development/alpha and verification before 1.0, evidence record templates.
+
+## 2026-12-05 — Owner decisions and follow-up research
+D152 OD-01 confirmed: automatic in-app scheduled progress, optional ordinary ongoing notification off by default, Track action for eligible promoted Live Updates; no automatic blanket promotion. API 36 promotion documented; actual support and eligibility device-gated.
+D153 OD-05 confirmed: try free GitHub Pages first; paid domain only if required and separately approved. Google domain ownership/verification remains a release gate.
+D154 OD-06 confirmed: keep Almanac working name, free desk search authorized, final clearance before public 1.0. Existing calendar-related iOS app and GitHub project are conflicts to assess; not legal clearance.
+D155 Owner confirms friends as intended private testers; distribution channel OD-04 not yet selected. OD-02 copyright attribution and OD-03 app ID/signing explanation requested, not approved. OD-07 asks comparison; ARTWORK_TREATMENT_REVIEW.md identifies ditherlib candidate, hybrid recommendation pending owner decision; no exception or dependency adoption.
+D156 Follow-up source check: Google lists play-services-auth 22.0.0; AuthorizationRequest.Builder.setAccount documented for authorization; preserve verified subject binding and two-account proof, no deprecated sign-in APIs. UniFFI documentation/runtime proof remain open. No implementation authorization.
+
+## 2026-12-05 — Owner follow-up decisions
+D157 OD-02 confirmed: copyright attribution Marco García for the owner's original contributions. Add canonical Apache-2.0 text and project NOTICE; contributors retain their respective rights. Third-party notices and item-specific asset rights still require review.
+D158 OD-04 confirmed: private alpha/beta with friends via Firebase App Distribution, no integrated Firebase SDK, analytics or crash reporting. Tester invitation/distribution service is separate from Calendar OAuth test-user authorization. No setup, uploads or invitations performed.
+D159 OD-07 confirmed: maintained-library-first hybrid artwork treatments, with narrowly justified custom functions only when an actual gap is demonstrated. Evaluate ditherlib/native graphics, verify visual fit, maintenance, licenses, deterministic normalized pixel results and performance. No new graphics framework, blanket exception, dependency adoption or implementation authority.
+D160 OD-03 remains open: owner requests project-only app ID without GitHub username. Propose app.almanac.calendar, alternatives org.almanac.calendar, com.almanac.calendar, almanac.calendar; no final selection or signing key creation. Android package registration/eligibility check required before external distribution. Google November 19, 2026 announcement: global developer verification rollout starts January 2027; limited-distribution allowance expanded to 50 authorized devices, no fee or government ID verification for that account type. Evaluate free limited distribution for friends; public release registration route and any cost remain owner-gated. This is separate from OAuth and Firebase.
+ 
+## 2026-12-05 — P06/P08 design session 1
+D161 OD-03 confirmed: application ID app.almanac.calendar, one securely backed-up release signing key controlled by the owner, separate debug identity. Registration eligibility and signing/OAuth setup remain unperformed. No key generation authorized.
+D162 Schedule artwork must be integrated into page composition, not a standalone artwork header/banner. This supersedes the Schedule artwork-header interpretation of D094–D111 and earlier P06 panel proposals; keep compact date and collapsible functional header, subtle artwork-derived page tint, calendar-specific event colors and readable content. Month artwork-behind-grid decision and widget art remain unchanged. Exact placement, opacity, masks, cropping and responsive treatment require specimens.
+D163 Contextual Schedule summary is one compact localized sentence, not a large headline plus supporting sentence. Preserve deterministic facts and partial-coverage qualification.
+D164 Curated palettes may span all four illustrated directions (vivid complementary, earthy/botanical, contemporary print, dark editorial) throughout the year without fixed seasons. These are aesthetic families, not approved hex values or a finalized catalog. P06/P08 visual review continues; no implementation approval.
+
+## 2026-12-05 — P06/P08 design session 2
+D165 Owner approves all three integrated Schedule artwork placements (peripheral, negative-space composition and continuous canvas), chosen within curated monthly templates. Artwork is subtle decorative texture, not a dominant image or dedicated header. Subtle artwork-derived surface tint remains approved; protect readability and calendar-specific colors.
+D166 Bold Archivo date with compact month/year; compact fully colored calendar-specific event cards. Functional header collapses to compact date; preserve readable controls and large-text adaptation. Exact type/spacing tokens remain pending.
+D167 Month artwork integrated behind the entire calendar grid with contrast protection. Allow artwork placement, editorial typography and decorative shapes to vary within curated templates while retaining stable navigation, recognizable controls and accessibility.
+D168 Owner revises D163: contextual Schedule summary should be a paragraph rather than a single sentence. Treat it as a compact natural-language paragraph (one or more sentences), not a separate oversized headline. Exact wording, content priority, length and responsive treatment to be explored later with owner. Existing deterministic localized facts, offline/privacy constraints and no generative AI remain binding. Widget summaries retain size-adaptive compact treatment; no new widget paragraph mandate. No implementation authority.
+
+## 2026-12-05 — P06/P08 design session 3
+D169 External time labels with a connected chronological timeline. Past timed events minimize but retain their timeline dots; active event dot/pill expands to visually indicate scheduled progress. Preserve compact spacing with empty hours collapsed; do not imply proportional elapsed hours through inter-card distance. Exact marker geometry and progress encoding require specimens.
+D170 Ongoing event combines typography and Material progress indication, minimizing separate labels and avoiding eyebrows wherever possible. Combine end time and remaining duration in one natural metadata line (e.g. Ends at 10 AM • 35 min remaining, illustrative only). Avoid redundant progress indicators or unrelated progress meanings; remaining and elapsed values must be coherent. Card shape stays consistent for functional cards, monthly decorative variation elsewhere.
+D171 Earlier events use a single expandable count row plus retained individual timeline dots when collapsed. Swipe reveal should be easy and nonintrusive; retain tap/accessibility alternative. Consider a setting to disable automatic collapse; setting and exact gesture ownership/default require confirmation. Preserve selected date and reading position, reveal before paging when gesture originates in past-event region.
+D172 End-of-day tomorrow preview shows next two or three events and action to open tomorrow. Contextual paragraph should provide substantially more information about tomorrow in this state. Exact copy/fact priority deferred to later paragraph session; respect filters, cache completeness, scheduled facts and privacy, no generative AI.
+D173 Month panel adaptive to selected-day density with visible drag handle; swipe upward to expand selected day's events to fill usable page. Artwork covers the entire Month view rather than only grid (supersedes grid-only scope interpretation of D167), with contrast-protected functional surfaces and continuous monthly identity when panel expands. Selected date remains unchanged; expansion is not a day/month navigation gesture. Exact panel anchors/toolbar behavior and gesture arbitration require specimens; use maintained native Compose/Material mechanisms first. No implementation authority.
+
+## 2026-12-05 — P06/P08 design session 4 and Haze follow-up
+D174 Confirmed vertical progress pill replaces ongoing event dot; use one aligned continuous chronological timeline for past, ongoing and future events, including minimized past dots. Highlight ending-time label only after strictly more than 50% of scheduled duration elapsed; exact 50% remains unhighlighted. Do not imply actual task completion. Native indicator fit, geometry and accessibility proof pending.
+D175 Auto-collapse past events enabled by default with Settings option to disable; downward swipe originating near collapsed past region reveals before previous-day navigation, accessible tap/expand alternative. Avoid inadvertent page change and preserve focus/scroll; exact gesture threshold and nested-scroll behavior require later proof.
+D176 Month panel exactly two resting positions: adaptive split and expanded events filling usable page, shared toolbar visible at both. Visible handle, reversible gestures and unchanged selected date; continuous full-page monthly artwork through expansion.
+D177 Owner prefers overlapping surfaces to be translucent, considers glass for Month panel, and explicitly wants Haze. Haze restored as planned UI dependency for shared backdrop-blur material, superseding its removal/optional-only status in D146. Use Haze for meaningful layered surfaces, initially Month panel and floating toolbar candidates; keep ordinary calendar cards solid. Exact effect modules/version, contrast, fallbacks, licensing and runtime performance remain evidence gates. No blanket refraction or experimental effect approval, dependency install, code or freeze authorization.
+
+## 2026-12-05 — Unified translucent material
+D178 Owner confirms same transparent-with-blur material across all app-owned overlapping surfaces, Android 17 aesthetic reference. Central shared Haze style and tokens; no per-component material variants. Preserve solid event cards and crisp foregrounds; accessibility/privacy/performance fallbacks and native platform-owned UI limitations remain. Exact numerical tokens pending specimens.
+D179 Owner requests latest Haze version evaluation. Haze 2.2.0 (Dec 2) is current documented stable candidate; recheck latest stable and coherent compatibility at adoption, honor existing maturity/pinning/license/security policy. Evaluate 2.x reusable styles and Material 3 integration; prefer simple blur/tint over Glass optics. Android 17 QPR2 native backdrop (full SDK 37.2) experimental opt-in in Haze, default off; captured-source path preserves Android 14 floor and privacy-sensitive source selection. Detailed assessment in TRANSLUCENT_MATERIAL.md. No implementation, install or version pin.
+
+## 2026-12-05 — Haze effects exploration and next design session
+D180 Continue P06/P08 with Haze effects exploration welcomed by owner; evaluate masks, progressive blur, animated tint, Material 3 style integration, content filters/grain for editorial artwork, and Glass merging/interaction/continuous corners for contextual toolbar controls. This records research direction, not blanket approval of effects or modules. Single shared transparent-blur material D178 remains binding; no refraction/dispersion by default, no custom shader framework, no replacement of deterministic artwork pipeline or native Compose/Material gestures/motion. Exact visual choices and runtime evidence pending.
+
+## 2026-12-05 — P06/P08 design session 5
+D181 Owner confirms icon-only toolbar with accessible names, persistent on Schedule and Month including expanded Month panel; top-corner settings/calendar management access and top-corner search action. Preserve selected-state semantics and approved release allocations (search M4-03, advanced management M4-02). Owner leans toward grouped toolbar B and asks rationale for connected C; exact composition not yet approved. B recommended baseline with integrated navigation/action grouping; C only optional transition experiment if meaningful, not reason to require Haze Glass.
+D182 Owner confirms restrained functional full-screen editor with subtle monthly tint and asks stronger distinction of controls from background, potentially using cards, following Material 3 Expressive guidelines. Advanced options expand inline. Preserve previous editor scope, writable calendar/account identity, safe drafts, validation and milestone allocation.
+D183 Official Compose Material 3 research: HorizontalFloatingToolbar supports companion primary action and essential visible controls; use maintained native components first while respecting integrated Add and persistent toolbar. Expressive tonal text fields, contained/segmented ListItem groups, cards for coherent subjects, filled primary buttons, tonal secondary actions, native date/time pickers and theme roles support editor hierarchy. Proposed grouped editor specimen; exact field grouping, calendar selection and button placement pending owner review. No code, dependency or freeze authorization.
+
+## 2026-12-05 — P06/P08 design session 6
+D184 Confirm grouped B toolbar as baseline, C optional animation research only; grouped tonal editor, top-right filled Save, separate start/end date/time controls, calendar color indicator and account name confirmed. No mandatory Haze Glass module.
+D185 Owner leans toward translucent event-detail bottom sheet but explicitly uncertain between sheet and full-screen shared-element card expansion. Keep final presentation open; compare sheet first with expand-to-full-detail alternative, preserving native back/gesture, selected date, permissions and shared material. Do not freeze transition yet.
+D186 Owner requires full Google event color support, not a hardcoded subset. June 2026 Google custom label system verified; EVENT_COLORS.md defines legacy and modern provider paths, account/calendar-scoped label cache, non-destructive unknown handling, event color precedence, narrow metadata read scope/cost implications, guarded mutation and fixtures C41–C46. Read/preserve/select existing colors in MVP; proposed creation/management of custom RGB labels in existing M4-02 before 1.0, owner UX decision pending. No silent color changes, no claim about Notion's actual cause. No implementation or live calls authorized.
+
+## 2026-12-05 — P06/P08 design session 7
+D187 Confirm translucent event detail sheet expanding to full-page details, event-color title container with tonal information groups (calendar color when inherited). Reuse one detail content/state model across expansion; editing remains full-screen. Existing shared material, native gestures, accessible expansion/dismissal and selected-date preservation apply. Exact geometry and transitions remain specimens.
+D188 Confirm complete authorized provider event palette including custom labels, select/preserve existing colors in MVP; custom RGB creation in M4-02 before 1.0, subject to existing permissions, sync and conflict gates. Individually colored events retain small independent calendar-color indicator, with accessible calendar identity. See EVENT_COLORS.md.
+D189 Owner supplied a color-picker graphic reference (Westbund Pink / PANTONE 232 U, printed color-system layout: narrow rounded vertical swatches, greatly expanded selected pink swatch, compact RGB/CMYK metadata). Likes distinctive interfaces; defer exact color picker visual design. Explore an expressive selection composition based on expanded selected swatch, using maintained accessible controls and shared motion/tokens. Reference is inspiration only; no asset reproduction, exact palette, proprietary color data, custom framework or final design approved. Keep dynamic complete provider palette and scalable accessible fallback. No implementation authorization.
+
+## 2026-12-05 — P06/P08 design session 8
+D190 Confirm quick translucent calendar panel with separate full Settings access, calendars grouped by account, and immediate visibility changes on toggle. Calendar-set switcher belongs in quick panel when M4-09 is available. Existing account identity, permissions, pending changes, local filtering and privacy requirements remain. Visibility is a local display choice, not unsubscribe or deletion; no implicit changes to independently configured widgets/reminders.
+D191 Confirm categorized settings pages as in session 8 specimen: Accounts and calendars, Calendar preferences, Appearance, Schedule, Notifications, Widgets, Privacy and security, Storage and synchronization, About Almanac. Grouped Material 3 Expressive tonal containers and subtle monthly tint; overlapping surfaces use shared translucent material. Appearance follows system light/dark by default with manual light/dark override. No separate visual themes or changes to prior editorial palette requirements. Features appear only at approved milestones. Exact control layout and copy remain detailed design work; no implementation authorization.
+
+## 2026-12-05 — P06/P08 session 9 and holiday follow-up
+D192 Confirm natural conversational adaptive paragraph, generally 1–3 sentences, more when useful; dynamic facts, meaningful gaps, gradual tomorrow emphasis, selective typography and default-on disable setting. More-detailed preference proposed Compact/Adaptive/Detailed, not yet confirmed.
+D193 Granular birthday, holiday, meeting, status and ordinary event summaries requested. Owner supplied Notion holiday-calendar screenshot as UI reference. Detect known Google holiday subscriptions via existing authorized calendar identity/provenance; no dedicated holiday eventType or guaranteed universal ID pattern; optional local user classification proposed. Preserve named visible occasions, distinguish observances from legal days off, cautious online meeting inference from metadata/recognized links, no external fetch/extra scopes. See CONTEXTUAL_SUMMARY.md, C47–C52.
+D194 Google Tasks separate REST and MCP APIs researched; REST scheduled date not time/recurrence parity; MCP AI-agent OAuth requirement. Earlier Tasks deferral unchanged, no scope or integration approval. No implementation authorization.
+
+## 2026-12-05 — P06/P08 session 10
+D195 Confirm expressive editorial widgets using shared monthly identity; selectable compositions per compatible widget; content/layout/calendar filters/privacy customization, creative internal shapes within launcher bounds. Time-only redaction default for new widgets until user explicitly enables fuller content. Preserve per-widget filters, accessible live text and honest refresh; no launcher blur or arbitrary palette/artwork overrides approved.
+D196 Confirm Compact, Adaptive and Detailed contextual summary options in Settings, default Adaptive as proposed; summary remains default on and separately disable-able. Known holiday calendars recognized and manual local holiday classification allowed. Scope classification by account/calendar; no provider mutation or new scope. Exact controls/copy and gap/tomorrow thresholds remain pending. See CONTEXTUAL_SUMMARY.md.
+D197 Session 11 proposed editorial study prepared (EDITORIAL_PALETTE_STUDY.md): 13 candidate palette seeds, four shape families and artwork curation directions. Not approved production colors, order, assets or shape tokens. No implementation authorization.
+
+## 2026-12-05 — P06/P08 session 11
+D198 Confirm refine all 13 candidate palette moods using real combinations from A Dictionary of Color Combinations; Wada source primary, no fabricated attribution. Confirm mixed four artwork directions plus procedural graphics, original/duotone/dither/halftone according to compatibility, broad expressive native shape choices, daily accent/type/composition variation, initial 13–20 curated works expandable through updates. Exact palette/asset/token values not approved.
+D199 Reviewed Matt DesLauriers MIT digitization at fixed commit; WADA_PALETTE_REVIEW.md records 13 actual four-color combination candidates, provenance, license text and further rights/contrast review. Original print rights distinct from digital dataset license. No runtime dependency or production adoption. Rotation requirements unchanged; final subset and order pending.
+D200 First four public-domain-labeled Met object candidates documented in ARTWORK_CANDIDATES.md; no asset downloaded, final artwork selection or worldwide rights clearance. Continue representative visual review and broader candidate curation. No implementation authorization.
+
+## 2026-12-05 — P06/P08 session 12 and portable design language
+D201 Confirm actual Wada combinations as primary source with separate accessible derived UI colors, balanced familiar/lesser-known art, multiple cultures/periods/institutions, curated compatible art-to-palette pairings, accessible artwork and palette provenance page. Exact catalog and assets remain open.
+D202 Owner wants Almanac's design work available eventually as rules for Commonplace, to maintain a consistent visual language. Extract shared design principles in SHARED_DESIGN_LANGUAGE.md; keep calendar-specific behavior and user-authored notebook content separate. No shared code/library, Commonplace repository changes or implementation authorized. Commonplace adoption and platform mapping require later review.
+D203 Session 13 proposed typography/material review: Archivo expressive display within curated axes, Roboto Flex stable functional typography, consistent derived color roles, unified translucent material and provenance page. Expand artwork shortlist with NGA public-domain-labeled photographic/print candidates. Exact type/optical tokens and art pairings remain provisional.
+
+## 2026-12-05 — Motion reuse review
+D204 Owner requested reviewing Solstice and Motion-UI animation rules, retaining reusable work for Almanac and later upstreaming genuinely generic interactions rather than reimplementing them per app. MOTION_REUSE.md documents existing principles/API candidates and native-first selection, behavior/style separation, provenance and verification. D094 remains binding: no mandatory Motion dependency, no implementation or new motion values approved. No other repository changed.
+
+## Open
+All OD-01…OD-07 decisions recorded; P06/P08 design collaboration, actual setup/registration and name clearance still pending (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
+Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
