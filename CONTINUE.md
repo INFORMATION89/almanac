@@ -23,3 +23,5 @@
 
 ## Source of truth by topic
 Product: PREPLAN.md, DECISIONS.md · Design: DESIGN_DIRECTION.md, EDITORIAL_IDENTITY.md, TRANSLUCENT_MATERIAL.md, CONTEXTUAL_SUMMARY.md, EDITORIAL_PALETTE_STUDY.md, WADA_PALETTE_REVIEW.md, ARTWORK_CANDIDATES.md, SHARED_DESIGN_LANGUAGE.md, MOTION_REUSE.md · Architecture/contracts: ARCHITECTURE.md, CORE_CONTRACTS.md · Provider auth/colors: GOOGLE_AUTHORIZATION.md, EVENT_COLORS.md · Privacy: PRIVACY_SECURITY.md · Versions/licenses: TOOLCHAIN_CANDIDATE.md · OS integrations: PLATFORM_INTEGRATIONS.md · Tests/budgets: VERIFICATION.md · Tasks: IMPLEMENTATION_PLAN.md · Release: RELEASE_PLAN.md, RELEASE_PREFLIGHT.md · Gates/status: EXTENDED_PLANNING.md, FREEZE_REVIEW.md · Process: RULES.md, AGENTS.md, DEVELOPMENT_POLICY.md.
+
+Motion reuse is also linked from RULES.md (task gate) and SHARED_DESIGN_LANGUAGE.md (portable design baseline); D204 remains the recorded owner direction.
