@@ -9,3 +9,13 @@
 | Katsushika Hokusai — Under the Wave off Kanagawa (The Great Wave) | https://www.metmuseum.org/art/collection/search/36491 ; Public Domain | Landscape woodblock, teal/indigo and paper tones, original or duotone |
  
 Add candidates from multiple institutions and include photography/cartography before final 13–20 selection. Avoid making famous works the only focus; check suitability for subtle Schedule texture and full Month art, flexible crops and widgets. Original procedural graphics may serve as distinct editorial compositions or fallback without AI; keep existing algorithm and hybrid processing gates. No art source runtime dependency, no new permissions. Owner review required before final catalog.
+## Session 12 confirmation and expanded shortlist (D201–D203)
+Owner confirms balanced familiar and lesser-known works, multiple cultures/periods/institutions, compatible curated art/palette pairing and accessible provenance. Additional NGA records explicitly label their media public domain (checked 2026-12-05); no image downloaded, asset hash or final clearance.
+
+| Candidate | Source | Proposed fit |
+|---|---|---|
+| Karl Blossfeldt — Saxifraga aizoon | https://www.nga.gov/artworks/225698-saxifraga-aizoon | Botanical photography, Wada 348 or 273, duotone or dither |
+| Ralph N. Morgan — Calico Print | https://www.nga.gov/artworks/13003-calico-print | Repeating geometric pattern, complementary Wada colors, crop or halftone |
+| Julie C. Brush — Printed Cotton | https://www.nga.gov/artworks/13035-printed-cotton | Organic textile motifs, Wada 329/281 as candidate, original or duotone |
+
+NGA open access policy: https://www.nga.gov/artworks/free-images-and-open-access . Seven shortlisted works total, not a final 13–20 catalog. Continue with additional institutions, cultural/period balance and architectural/cartographic candidates. Pairings are speculative, not visual or contrast verified.

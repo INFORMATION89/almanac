@@ -27,3 +27,5 @@ Session 9 contextual paragraph and granular event classification documented (D19
 D195–D197: widget appearance/privacy/customization and contextual detail/manual holiday classification confirmed; initial 13-palette/shape study prepared for session 11, actual art rights and final tokens pending.
 
 D198–D200: owner approves Wada palette direction and art/shape/treatment mix, 13–20 initial works. First source-backed palette and museum shortlist prepared. Final rights/compatibility/contrast/visual catalog and tokens still open.
+
+D201–D203: session 12 confirmed curation/provenance policy, portable design language requested for future Commonplace adoption, further NGA records and typography/material review prepared. No Commonplace repository changes, final token/catalog approval or implementation.

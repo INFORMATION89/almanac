@@ -45,3 +45,6 @@ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
 DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
 OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Session 12 confirmation (D201)
+Actual Wada combinations primary with separate accessible derived UI roles; curate compatible artwork/palette pairings rather than universal recoloring. Accessible provenance page includes original combination number, source swatches, author/edition, digitization source and license, distinguishing derived colors from historical values. Rights/final subset/rotation remain gated.

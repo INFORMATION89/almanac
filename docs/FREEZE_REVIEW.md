@@ -123,3 +123,6 @@ D195–D196 confirm widgets and time-only default, summary detail preference and
 
 ## 21. Session 11 confirmation and initial curation
 D198–D200: actual Wada combinations and approved editorial direction; WADA_PALETTE_REVIEW.md source/license and 13 sample combinations, ARTWORK_CANDIDATES.md four museum objects marked Public Domain. No final palette order, asset acquisition, comprehensive rights clearance, contrast tests or catalog approval. Remaining P06/P08 specimens/tokens and explicit freeze open.
+
+## 22. Session 12 confirmation and shared design-language handoff
+D201–D203 confirm Wada/curation/provenance approach, SHARED_DESIGN_LANGUAGE.md portable baseline for eventual Commonplace review; no shared library or other repo mutation. Additional public-domain-labeled NGA shortlist, typography/material specimens pending. Final 13–20 assets, rights/contrast, token/geometry approval and explicit freeze remain open.

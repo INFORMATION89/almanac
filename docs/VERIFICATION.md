@@ -48,3 +48,5 @@ Session 9 (not executed): C47–C52 in CONTEXTUAL_SUMMARY.md cover known and unk
 Session 10 (not executed): widget time-only initial redaction across visible and accessible content, explicit full-detail opt-in, independent filters/layout selection, resize/fallback and honest progress refresh; Compact/Adaptive/Detailed preference persistence, local holiday classification/reset/account isolation, no provider mutation. Candidate palette count alone is not catalog/contrast proof.
 
 Session 11: verify Wada source commit and license/attribution chain, combination ID and exact source hex preservation, separate derived roles, valid active count and daily variants, each palette compatible with rights-verified art, contrast in both appearances. Four initial museum records are preliminary evidence; no assets or tests run.
+
+Session 12: validate provenance page original source swatches/IDs vs derived UI colors, accurate art/rights credits, compatible artwork pairings and both appearance modes. Shared rules are documentation only; platform-specific implementation must independently demonstrate accessibility, font, motion and material correctness. No tests run.
