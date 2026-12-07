@@ -90,3 +90,5 @@ D252–D253: verify detail-first external entry and explicit relevant-date Sched
 Session 30 (D254–D256): verify retained A/C/D square layouts, fixed type within each, padded dates 01–31, calendar rollover and full localized accessible date, contrast for both palette sources/background treatments, shape clipping, font fallbacks and large text. Verify compatible resizing and preference restoration without stretching a square composition or changing widget type. Non-square support remains undecided. No tests run.
 
 D257: verify square-only Editorial date bounds/launcher fallback with no stretching, type replacement or preference loss; retain other widget families' independent aspect ratio policies. Exact launcher behavior pending. No tests run.
+
+D258–D260: verify complete visible agenda rows, exact additional-event counts only with known coverage, privacy-safe overflow, chronological reading order and no scroll requirement. Review date redundancy, selected-day context and date navigation with actual launcher layouts; S2 secondary region remains open, no tests run.
