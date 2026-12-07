@@ -40,3 +40,7 @@ Compare compact editorial date compositions without artwork on Schedule. Use the
 - C: day numeral within a restrained curated decorative shape, weekday/month metadata beside it; may work for selected dates or widgets but avoid obscuring date or suggesting a tappable control when none exists.
 
 Use daily Archivo width/weight variations within the approved hierarchy, never change the location or semantic meaning of functional controls. Month selection can use compatible native shape variants while today, selected date and event dots stay independently distinguishable. Retain stable event-card shape and accessibility. Decorative shapes are not catalog artwork; artwork remains Month-only pending owner references. Exact font axes, sizes, spacing, shape presets and contrast await visual review and device validation. No implementation authorization.
+
+## Session 16 confirmation
+
+D215 (session 16, 2026-12-07): owner selects composition A as the Schedule date baseline: dominant Archivo day numeral, weekday and compact month/year in adjacent stacked metadata. Preserve daily curated Archivo width/weight variation, Roboto Flex functional text and summary, stable functional spacing, no artwork on Schedule, collapsible header and one-day paging. Reflow for narrow screens, localized dates, RTL and large text without clipping; collapse retains readable date identity. B/C are unapproved alternate Schedule compositions, not automatic daily variants. Exact font axes, scale, dimensions and compact collapsed appearance remain open; no implementation authorization.

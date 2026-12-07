@@ -216,3 +216,9 @@ Continue non-artwork visual design: functional semantic palette roles, light/dar
 D212–D214 (session 15, 2026-12-07): subtle monthly tint on neutral functional surfaces; individually curated light/dark derived palettes, not automatic inversion; primary action uses a contrast-safe accent derived from the current Wada combination, superseding the earlier permanent red accent. Functional color roles remain stable within a month; daily variation is limited to editorial accents (and previously agreed typography/composition). System/light/dark preference, semantic error/status roles, provider event colors and local calendar overrides remain independent. No new appearance modes, wallpaper palette, exact role values, implementation or freeze approval.
 
 Review compact date hierarchy options in SEMANTIC_COLOR_STUDY.md. Keep calendar cards, summary and toolbar behavior unchanged. Await owner artwork references. No exact font, shape or color tokens finalized.
+
+## Session 16 confirmation and session 17 proposal
+
+D215 (session 16, 2026-12-07): owner selects composition A as the Schedule date baseline: dominant Archivo day numeral, weekday and compact month/year in adjacent stacked metadata. Preserve daily curated Archivo width/weight variation, Roboto Flex functional text and summary, stable functional spacing, no artwork on Schedule, collapsible header and one-day paging. Reflow for narrow screens, localized dates, RTL and large text without clipping; collapse retains readable date identity. B/C are unapproved alternate Schedule compositions, not automatic daily variants. Exact font axes, scale, dimensions and compact collapsed appearance remain open; no implementation authorization.
+
+Next review: [MONTH_DATE_INDICATOR_STUDY.md](MONTH_DATE_INDICATOR_STUDY.md), distinguishing today and selection without changing approved Month panel, grid or artwork scope. Exact artwork visuals deferred until owner references.
