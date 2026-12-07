@@ -29,3 +29,8 @@ D250 (session 29, 2026-12-07): confirm that full-calendar access from an externa
 2B — Calendar-backed sheet plus dedicated calendar action: show the standard expandable detail sheet over the real relevant Schedule; retain ordinary dismiss/close and add an explicit calendar icon that dismisses the detail directly into Schedule, including from expanded detail. Distinct from option 1B because Schedule already exists below it. The action is not a new destination, calendar switcher or editable date picker. Icon carries accessible name “Open schedule”; no permanent explainer. Compare the two without changing event content, calendar identity or controls.
 
 Owner can choose detail-first or calendar-backed after viewing both; a dedicated icon can also be evaluated independently of stack construction. Actual icon choice, placement, action semantics and cold/warm back behavior remain open. No tests run.
+
+## Owner final confirmation
+
+D252 (session 29 final confirmation, 2026-12-07): owner selects detail-first external widget event entry with a dedicated calendar icon. Reuse existing event detail content in a full usable-page entry; calendar action opens full Schedule on the relevant validated civil date (D250). Ordinary close/back remains distinct from opening Schedule. Preserve in-app expandable detail sheet, safe occurrence resolution, filter isolation, drafts, privacy and task/back-stack safeguards. Exact icon placement, warm-stack behavior and native verification remain pending. No implementation authorization.
+Calendar-backed external entry is historical, not selected.
