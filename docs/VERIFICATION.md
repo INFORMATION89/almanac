@@ -106,3 +106,5 @@ D277–D280: verify C1 default, all three retained compositions, natural localiz
 D281–D284: verify two-step draft preservation and cancel/save, per-instance appearance with Wada/Solid defaults, redaction, capability-dependent background fallback, shared editing paths, restored/deleted widget IDs and native launcher lifecycle; test no unsupported actions or private preview content. No tests run.
 
 D285–D289: verify carousel intrinsic aspect ratios, selected/focused state, native motion, accessible alternatives and reduced motion, scroll-away customization preview, direct editing with Change layout and cancel/save isolation, compact thumbnail management rows with no private content or nickname setting, and launcher lifecycle. No tests run.
+
+D290–D293: verify finite carousel, centered draft selection, focused name only and absence of visible selector chrome, accessible navigation/selection and reduced motion, no premature commit, native geometry/preview fit and F1/F3 feasibility. No tests run.
