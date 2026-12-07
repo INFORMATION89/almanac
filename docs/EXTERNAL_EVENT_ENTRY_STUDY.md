@@ -19,3 +19,13 @@ On a cold start, propose a normal Schedule root with detail above it; close reve
 3. Calendar destination: Schedule on relevant occurrence/widget-displayed date (recommended) vs last-used Schedule/Month on that relevant date. Do not change widget filters or app appearance.
 
 No new external integration, exported link, dependency, widget layout, production UI or implementation. References for widget visual design pending owner upload. Verify cold/warm/recreated process, missing/revoked occurrences, pending drafts, task/back stack, collapsed/expanded sheet, accessible dismissal, privacy, selected-date synchronization, filters and large text. Native behavior not yet tested.
+
+## Session 29 comparison requested by owner
+
+D250 (session 29, 2026-12-07): confirm that full-calendar access from an externally opened event leads to Schedule on the relevant occurrence/widget-displayed civil date, resolved against authorized occurrence context. Owner tentatively prefers detail-first entry (1B) and an additional calendar icon (2B) but explicitly requests visual comparisons before deciding; neither entry pattern nor icon placement is frozen. Preserve app/widget filter isolation, privacy, authorized identity, existing missing-target fallback, drafts and normal navigation protections. No implementation authorization.
+
+1B — Detail-first: use the existing event detail content in a full usable-page entry, with an ordinary close/back route and a recognizable calendar icon in the top action area. The calendar action opens Schedule on the event date. A close/back from a cold external entry may return to the source surface; it is distinct from entering Schedule. Exact warm-stack behavior is still a proposal and needs verification. No second detail component.
+
+2B — Calendar-backed sheet plus dedicated calendar action: show the standard expandable detail sheet over the real relevant Schedule; retain ordinary dismiss/close and add an explicit calendar icon that dismisses the detail directly into Schedule, including from expanded detail. Distinct from option 1B because Schedule already exists below it. The action is not a new destination, calendar switcher or editable date picker. Icon carries accessible name “Open schedule”; no permanent explainer. Compare the two without changing event content, calendar identity or controls.
+
+Owner can choose detail-first or calendar-backed after viewing both; a dedicated icon can also be evaluated independently of stack construction. Actual icon choice, placement, action semantics and cold/warm back behavior remain open. No tests run.

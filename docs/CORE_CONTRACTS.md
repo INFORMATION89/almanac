@@ -213,3 +213,6 @@ D236 (session 24 follow-up, 2026-12-07): owner changes contextual paragraph dire
 No change to event queries, projection, clocks or provider operations.
 
 Session 28 (D249): external widget occurrence entry must offer access to full calendar; preserve existing authorized occurrence identity, redaction, app/widget filter isolation and safe date fallback. Proposed navigation alternatives in EXTERNAL_EVENT_ENTRY_STUDY.md; no API or stack implementation approved.
+
+D250 (session 29, 2026-12-07): confirm that full-calendar access from an externally opened event leads to Schedule on the relevant occurrence/widget-displayed civil date, resolved against authorized occurrence context. Owner tentatively prefers detail-first entry (1B) and an additional calendar icon (2B) but explicitly requests visual comparisons before deciding; neither entry pattern nor icon placement is frozen. Preserve app/widget filter isolation, privacy, authorized identity, existing missing-target fallback, drafts and normal navigation protections. No implementation authorization.
+No new public route contract or provider queries approved; widget background preference is local presentation state.
