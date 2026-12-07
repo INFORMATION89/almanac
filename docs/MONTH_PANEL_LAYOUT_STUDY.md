@@ -19,3 +19,9 @@ Both options retain the same event-card component, handle, accessible date ident
 ## Further design questions
 
 Proposed resting split behavior: prioritize full grid, then visible header and as many complete event cards as space permits, independently scroll list or expand when cramped. Empty days retain same compact panel header and appropriate empty-state message (distinguish known empty from unknown). Expanded list may scroll below a compact persistent selected-date identity; decide whether full ribbon scrolls out or remains fixed. Keep all-day and timed sections in one list. Exact dimensions, scroll ownership edge cases, summary collapse and legend/overflow remain review topics; use accessible fallbacks rather than adding a third resting anchor. No implementation, numeric tokens or device validation authorized.
+
+## Session 21 confirmation
+
+D224–D226 (session 21, 2026-12-07): confirm compact selected-day header at split anchor and expressive header at expanded anchor, using the same selected date, event list and (at M4-09) occupied duration/time ribbon. Expanded-panel list scrolling reversibly collapses the full header to a compact persistent date heading; reveal full header again on return to list start. Dense split view has an independently scrollable complete event list and accessible expansion available; no forced expansion or truncation. Preserve two resting anchors, handle/back/accessible expansion, gesture ownership, shared toolbar, artwork continuity, Haze fallback, focus and coverage qualification. No third anchor, duplicate list, extra provider calls, new feature scope or implementation authorization. Exact measurements, scroll thresholds and large-text layout remain pending.
+
+Next review: [MONTH_LEGEND_STUDY.md](MONTH_LEGEND_STUDY.md).

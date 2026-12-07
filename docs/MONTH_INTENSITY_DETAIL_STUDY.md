@@ -31,3 +31,6 @@ D220–D222 (session 19, 2026-12-07): fixed elapsed-time bands 0, >0–2h, >2–
 Next: [SELECTED_DAY_TIME_STUDY.md](SELECTED_DAY_TIME_STUDY.md) for occupied-time header concepts.
 
 Session 20 (D223): selected-day panel uses editorial occupied-time ribbon A; full-day chronological intervals and accessible exact duration. See SELECTED_DAY_TIME_STUDY.md. Legend, overflow and split/expanded composition still open.
+
+Session 21 (D224–D226): D224–D226 (session 21, 2026-12-07): confirm compact selected-day header at split anchor and expressive header at expanded anchor, using the same selected date, event list and (at M4-09) occupied duration/time ribbon. Expanded-panel list scrolling reversibly collapses the full header to a compact persistent date heading; reveal full header again on return to list start. Dense split view has an independently scrollable complete event list and accessible expansion available; no forced expansion or truncation. Preserve two resting anchors, handle/back/accessible expansion, gesture ownership, shared toolbar, artwork continuity, Haze fallback, focus and coverage qualification. No third anchor, duplicate list, extra provider calls, new feature scope or implementation authorization. Exact measurements, scroll thresholds and large-text layout remain pending.
+Legend and overflow review: MONTH_LEGEND_STUDY.md.
