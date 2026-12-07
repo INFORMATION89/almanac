@@ -334,6 +334,12 @@ D224 Confirm compact split header and expressive expanded header, sharing date, 
 D225 Confirm expanded header collapses to a compact persistent date heading during list scroll; reversible at list start.
 D226 Confirm independently scrollable complete dense-day list in split with expansion available. Preserve approved two anchors, gesture ownership, toolbar, coverage and material. No implementation authorization.
 
+## 2026-12-07 — P06/P08 session 22
+D227 Confirm compact below-grid intensity legend with expandable details; adaptive calendar dots with +N for additional calendars.
+D228 Confirm Appearance setting plus Month quick access, persistent single preference.
+D229 Selected fill replaces intensity backing on selected date; restore intensity on deselection. Supersedes conflicting D220 visual layering; today outline, dot modes and occupied-time projection remain independent.
+D230 Owner requires self-explanatory interface, no pervasive explainers; keep essential labels, accessible semantics and necessary conditional disclosures. No implementation authorization.
+
 ## Open
 All OD-01…OD-07 decisions recorded; P06/P08 design collaboration, actual setup/registration and name clearance still pending (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

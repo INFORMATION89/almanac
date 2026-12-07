@@ -45,3 +45,6 @@ This is a portable design principle for later Commonplace review, not a requirem
 
 D215 (session 16, 2026-12-07): owner selects composition A as the Schedule date baseline: dominant Archivo day numeral, weekday and compact month/year in adjacent stacked metadata. Preserve daily curated Archivo width/weight variation, Roboto Flex functional text and summary, stable functional spacing, no artwork on Schedule, collapsible header and one-day paging. Reflow for narrow screens, localized dates, RTL and large text without clipping; collapse retains readable date identity. B/C are unapproved alternate Schedule compositions, not automatic daily variants. Exact font axes, scale, dimensions and compact collapsed appearance remain open; no implementation authorization.
 The generalizable rule is a dominant editorial display element with adjacent compact contextual metadata and stable functional typography. Calendar day hierarchy is Almanac-specific; do not transfer it automatically to Commonplace.
+
+## Session 22 self-explanatory design principle (D230)
+Use recognizable affordances, meaningful labels and coherent hierarchy; avoid adding explainer text, info icons or tutorials to every element. Preserve accessible names, necessary error/privacy/coverage explanations and justified optional details. Almanac-specific heatmap layering is not a Commonplace requirement.

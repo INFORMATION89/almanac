@@ -26,3 +26,6 @@ Owner likes print-inspired expanded-swatch color selection (Westbund Pink / PANT
 ## Session 19 Month grid clarification (D222)
 
 Calendar-presence dots use effective calendar display color, even when individual events have explicit labels. Account/calendar identity, not RGB, defines distinctness. Preserve individual event color resolution and calendar cue in cards/detail. No provider writes or palette changes.
+
+## Session 23 color-picker review
+See EVENT_COLOR_PICKER_STUDY.md for design-only expanded swatch strip vs full grid proposals, based on the previously documented owner reference. Existing provider and permission contracts remain binding. No implementation authorization.
