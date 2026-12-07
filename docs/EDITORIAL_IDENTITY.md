@@ -74,3 +74,11 @@ Session 10–11 (D195–D197): widgets use expressive shared identity with selec
 D198–D200: curated actual Wada combinations as editorial palette source, preserve provenance/IDs and source swatches separately from derived UI roles. WADA_PALETTE_REVIEW.md records dataset/license and candidate sample, ARTWORK_CANDIDATES.md initial item shortlist. Confirm 13–20 initial artworks, mixed art/procedural directions, compatible treatments, broad shapes and daily type/accents/composition. Existing coprime count, rotation, rights/contrast lint and hybrid treatment gates unchanged. No production assets.
 
 D201–D203: source-backed Wada primary with separately derived accessible UI roles, balanced multi-institution/culture/period art, curated compatible pairings and accessible art/palette information. SHARED_DESIGN_LANGUAGE.md extracts portable principles; calendar rotation and app-specific behavior are not automatically shared with Commonplace. Exact values/assets and cross-platform proofs remain gated.
+
+## Session 13 confirmations (D206–D208, 2026-12-07)
+
+- D206: Archivo display typography uses curated daily width and weight variation in editorial date/month headings and compatible widgets. Roboto Flex is consistent throughout functional UI, including the contextual paragraph with selective emphasis in the same family. Keep stable readable functional roles and user font scaling; no arbitrary per-screen font or axis values.
+- D207: One shared translucent material with context-resolved tint and opacity, constrained by the common optical identity and contrast-safe fallback. Stable functional spacing with variable editorial compositions, not variable control spacing. Event cards remain solid and provider colors independent. Preserve native Material controls, approved Haze evaluation and native-first motion.
+- D208: Accessible artwork information page includes artwork, institution, rights, actual Wada source swatches and derived UI colors, clearly distinguishing source from adaptation. Use available creator/title/date/source/credit/treatment metadata and provenance links. No exact numeric type, spacing, opacity or blur tokens, assets or implementation approved.
+
+Session 14: see EDITORIAL_PAIRING_STUDY.md for preliminary pairing candidates and coverage gaps. All catalog rights, contrast, rendering and rotation gates remain in force.

@@ -26,3 +26,7 @@ Keep this portable specification in Almanac during M0. When the owner requests C
 
 ## Shared motion development and reuse
 The [motion reuse audit](MOTION_REUSE.md) is the detailed portable interaction reference. Preserve Solstice and Motion interaction principles; use native platform motion and standard controls first. Motion-UI is frozen (D205), not an adoption or upstream target. Keep app-specific composition local; extract small independent reusable code only after two actual apps demonstrate the same unmet need and the owner approves. Native desktop and iOS implementations share behavior contracts, not Android code. No dependency, extraction, cross-repository implementation or new token values are authorized.
+
+## Session 13 portable design confirmation (D206–D208)
+
+Curated daily width/weight changes for Archivo editorial display; consistent Roboto Flex functional text and same-family selective summary emphasis. Shared translucent material with contextual tint/opacity, stable functional spacing and flexible editorial composition. Artwork provenance includes institution, rights, source palette swatches and separately labeled derived colors. These are Almanac decisions and reusable design principles for later Commonplace review, not shared implementation or numeric tokens.

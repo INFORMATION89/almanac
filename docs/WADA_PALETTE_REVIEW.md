@@ -48,3 +48,7 @@ OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## Session 12 confirmation (D201)
 Actual Wada combinations primary with separate accessible derived UI roles; curate compatible artwork/palette pairings rather than universal recoloring. Accessible provenance page includes original combination number, source swatches, author/edition, digitization source and license, distinguishing derived colors from historical values. Rights/final subset/rotation remain gated.
+
+## Session 13 provenance confirmation (D208)
+
+The accessible artwork information page includes artwork, institution and rights, actual Wada source swatches and separately labeled derived UI colors, along with source/edition, digitization and license provenance. Pairing study: EDITORIAL_PAIRING_STUDY.md. Final subset, rotation, derived role values and rights review remain open.
