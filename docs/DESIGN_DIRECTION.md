@@ -1,5 +1,7 @@
 # Almanac — Visual direction (M0)
 
+> **Active functional color direction (D212–D214):** neutral-based surfaces with subtle monthly tint and curated light/dark role sets; monthly derived primary accent replaces fixed red. Daily changes affect editorial accents only. Earlier monochrome/red proposals below are historical where conflicting. See [SEMANTIC_COLOR_STUDY.md](SEMANTIC_COLOR_STUDY.md).
+
 > **Active artwork scope (D209–D211):** Month-only artwork presentation for now. Earlier Schedule/widget artwork references below are historical or deferred. Retain palette, typography and native decorative shapes on those surfaces; do not render catalog artwork there. See EDITORIAL_PAIRING_STUDY.md and DECISIONS.md. No implementation authorization.
 
 Reading note (2026-12-05): sections are chronological; where they conflict, later confirmed blocks (10A–10F) supersede earlier text, e.g. the single expressive appearance replaces optional Material You.
@@ -208,3 +210,9 @@ See [EDITORIAL_PAIRING_STUDY.md](EDITORIAL_PAIRING_STUDY.md) for candidate pairi
 D209–D211 (2026-12-07, session 14): multiple curated compatible artworks per palette; prefer transformed artworks (duotone, dithering, halftone; exact treatments after visual references); original non-ML procedural graphics are independent editorial catalog entries. Expand real artwork shortlist to 13–20 before final catalog. Owner's explicit comment limits visible artwork to Month view for now, superseding earlier Schedule/widget artwork display plans. The selected artwork remains continuous across Month panel anchors; preserve contrast and solid event cards. Schedule and widgets retain editorial palettes, typography and native decorative shapes without artwork renditions, including procedural artwork; artwork display outside Month is deferred, not rejected permanently. Earlier relative intensity preference (subtle Schedule, stronger Month/widgets) is retained only for potential future review. Attribution page still shows artwork/provenance. No exact treatment, assets, role tokens, implementation, dependency or freeze authorization.
 
 Continue non-artwork visual design: functional semantic palette roles, light/dark contrast, day typography hierarchy, selected-date shape and Schedule/Month layout using existing contracts. Await owner visual references before final Month artwork crops/treatments; do not manufacture final reference specimens or repeat settled decisions.
+
+## Session 15 confirmations and session 16 proposal
+
+D212–D214 (session 15, 2026-12-07): subtle monthly tint on neutral functional surfaces; individually curated light/dark derived palettes, not automatic inversion; primary action uses a contrast-safe accent derived from the current Wada combination, superseding the earlier permanent red accent. Functional color roles remain stable within a month; daily variation is limited to editorial accents (and previously agreed typography/composition). System/light/dark preference, semantic error/status roles, provider event colors and local calendar overrides remain independent. No new appearance modes, wallpaper palette, exact role values, implementation or freeze approval.
+
+Review compact date hierarchy options in SEMANTIC_COLOR_STUDY.md. Keep calendar cards, summary and toolbar behavior unchanged. Await owner artwork references. No exact font, shape or color tokens finalized.

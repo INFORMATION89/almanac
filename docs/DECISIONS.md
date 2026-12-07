@@ -305,6 +305,11 @@ D209 Confirm multiple compatible artworks per palette, prefer transformed artwor
 D210 Explicit owner clarification: artwork visible only in Month for now; supersedes Schedule/widget artwork display. Preserve broader relative intensity direction for future review only. Schedule and widgets retain editorial palette/type/shapes; attribution page unchanged.
 D211 Expand real artwork shortlist to 13–20 before finalizing. Seven additional item-level museum records documented (14 real candidates total). No final assets, exact visual tokens or implementation authorization.
 
+## 2026-12-07 — P06/P08 session 15
+D212 Confirm neutral functional foundations with subtle monthly tint and individually derived dark palettes; preserve System/Light/Dark and source/derived color distinction.
+D213 Confirm monthly derived primary action accent, superseding fixed red in earlier D041/Block 10 proposals. Preserve semantic status/error and provider event/calendar color meaning.
+D214 Confirm daily color changes only for editorial accents; stable functional roles throughout a month. Existing daily Archivo variation and composition remain. Exact color tokens and implementation not approved. See SEMANTIC_COLOR_STUDY.md for illustrative contrast samples and session 16 proposal.
+
 ## Open
 All OD-01…OD-07 decisions recorded; P06/P08 design collaboration, actual setup/registration and name clearance still pending (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

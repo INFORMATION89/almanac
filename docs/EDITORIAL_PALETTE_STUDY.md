@@ -28,3 +28,8 @@ Candidate directions: botanical and natural-history prints; abstract geometric/p
 
 ## Session 11 decision (D198–D200)
 Owner approves refining all 13 mood references, with actual Wada combinations as source rather than invented palettes. See WADA_PALETTE_REVIEW.md for source-backed candidate data; prior five-color seeds remain mood references, not historical Wada combinations or final tokens. Owner approves mixed art directions, broad native shape variety, daily accent/type/composition changes and 13–20 initial artworks. See ARTWORK_CANDIDATES.md for first item-level shortlist. All exact values/assets remain provisional.
+
+## Session 15 direction
+
+D212–D214 (session 15, 2026-12-07): subtle monthly tint on neutral functional surfaces; individually curated light/dark derived palettes, not automatic inversion; primary action uses a contrast-safe accent derived from the current Wada combination, superseding the earlier permanent red accent. Functional color roles remain stable within a month; daily variation is limited to editorial accents (and previously agreed typography/composition). System/light/dark preference, semantic error/status roles, provider event colors and local calendar overrides remain independent. No new appearance modes, wallpaper palette, exact role values, implementation or freeze approval.
+The original seed palettes are mood references only. SEMANTIC_COLOR_STUDY.md uses actual Wada source IDs and illustrative derived roles. No final shape, palette or tokens approved.

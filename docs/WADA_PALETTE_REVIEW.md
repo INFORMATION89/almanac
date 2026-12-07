@@ -52,3 +52,8 @@ Actual Wada combinations primary with separate accessible derived UI roles; cura
 ## Session 13 provenance confirmation (D208)
 
 The accessible artwork information page includes artwork, institution and rights, actual Wada source swatches and separately labeled derived UI colors, along with source/edition, digitization and license provenance. Pairing study: EDITORIAL_PAIRING_STUDY.md. Final subset, rotation, derived role values and rights review remain open.
+
+## Session 15 derived role confirmation
+
+D212–D214 (session 15, 2026-12-07): subtle monthly tint on neutral functional surfaces; individually curated light/dark derived palettes, not automatic inversion; primary action uses a contrast-safe accent derived from the current Wada combination, superseding the earlier permanent red accent. Functional color roles remain stable within a month; daily variation is limited to editorial accents (and previously agreed typography/composition). System/light/dark preference, semantic error/status roles, provider event colors and local calendar overrides remain independent. No new appearance modes, wallpaper palette, exact role values, implementation or freeze approval.
+Source combinations remain immutable; derived role values are separately curated. See SEMANTIC_COLOR_STUDY.md for illustrative pairs only.
