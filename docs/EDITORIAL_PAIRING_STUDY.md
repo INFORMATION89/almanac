@@ -1,5 +1,7 @@
 # Editorial pairing study — session 14 proposal
 
+> **Active artwork scope (D209–D211):** Month-only artwork presentation for now. Earlier Schedule/widget artwork references below are historical or deferred. Retain palette, typography and native decorative shapes on those surfaces; do not render catalog artwork there. See EDITORIAL_PAIRING_STUDY.md and DECISIONS.md. No implementation authorization.
+
 2026-12-07 · M0 / P06/P08 · Proposal only. D198–D203 and D206–D208 remain binding. Source Wada IDs and original swatches are from WADA_PALETTE_REVIEW.md; existing museum candidates and preliminary rights evidence are from ARTWORK_CANDIDATES.md. These pairings are design hypotheses, not image-based color extraction, asset approval or final contrast verification.
 
 | Wada ID | Existing artwork candidate | Initial treatment to compare |
@@ -26,3 +28,9 @@ The other six shortlist groups (259, 266, 292, 301, 308, 338) are unpaired; thes
 Prefer flexible curated art/palette compatibility instead of fixed pairings? Favor original art when suitable? Permit stronger treatments in widgets and Month than Schedule? Keep procedural compositions as distinct optional catalog entries? Prioritize expanding real art shortlist before finalizing palette rotation?
 
 No assets downloaded, new rights claims, implementation, dependency adoption or exact token approval. Verify actual artwork images, item-specific rights/credits, source palette license chain, light/dark contrast, real font rendering, crop and device performance before freezing the catalog.
+
+## Owner confirmation — session 14
+
+D209–D211 (2026-12-07, session 14): multiple curated compatible artworks per palette; prefer transformed artworks (duotone, dithering, halftone; exact treatments after visual references); original non-ML procedural graphics are independent editorial catalog entries. Expand real artwork shortlist to 13–20 before final catalog. Owner's explicit comment limits visible artwork to Month view for now, superseding earlier Schedule/widget artwork display plans. The selected artwork remains continuous across Month panel anchors; preserve contrast and solid event cards. Schedule and widgets retain editorial palettes, typography and native decorative shapes without artwork renditions, including procedural artwork; artwork display outside Month is deferred, not rejected permanently. Earlier relative intensity preference (subtle Schedule, stronger Month/widgets) is retained only for potential future review. Attribution page still shows artwork/provenance. No exact treatment, assets, role tokens, implementation, dependency or freeze authorization.
+
+The original-vs-transformed comparisons above are retained as historical options; transformed art is now preferred. Consult the expanded ARTWORK_CANDIDATES.md shortlist. Pairings remain many-to-many proposals until reference review and contrast validation.

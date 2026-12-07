@@ -300,6 +300,11 @@ D206 Confirm daily curated Archivo width/weight variation for editorial typograp
 D207 Confirm one shared translucent material with contextual tint/opacity, stable functional spacing with variable editorial compositions; preserve contrast fallbacks and solid event cards. Exact material and spacing values pending.
 D208 Confirm accessible artwork information page with artwork, institution, rights, original Wada swatches and derived colors, visibly distinguished. Preserve detailed attribution requirements. No implementation authorization, assets, final color or numeric tokens approved.
 
+## 2026-12-07 — P06/P08 session 14
+D209 Confirm multiple compatible artworks per palette, prefer transformed artwork throughout, independent non-ML procedural graphic catalog entries. Exact techniques and compatibility pending references.
+D210 Explicit owner clarification: artwork visible only in Month for now; supersedes Schedule/widget artwork display. Preserve broader relative intensity direction for future review only. Schedule and widgets retain editorial palette/type/shapes; attribution page unchanged.
+D211 Expand real artwork shortlist to 13–20 before finalizing. Seven additional item-level museum records documented (14 real candidates total). No final assets, exact visual tokens or implementation authorization.
+
 ## Open
 All OD-01…OD-07 decisions recorded; P06/P08 design collaboration, actual setup/registration and name clearance still pending (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.

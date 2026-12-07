@@ -1,6 +1,8 @@
 # Platform integrations — P07
 2026-12-05. Specification for reminders, ongoing-event notifications and Live Updates, widgets, directions, meeting join and in-app navigation/deep links. Source of truth for these topics (DEPENDENCY_RESEARCH.md notes are summaries). Product behaviour is from Blocks 09, 10, 10E (D071–D083, D115–D118); items marked **OD** need owner input (FREEZE_REVIEW.md). Nothing here is device-verified.
 
+> **Active artwork scope (D209–D211):** Month-only artwork presentation for now. Earlier Schedule/widget artwork references below are historical or deferred. Retain palette, typography and native decorative shapes on those surfaces; do not render catalog artwork there. See EDITORIAL_PAIRING_STUDY.md and DECISIONS.md. No implementation authorization.
+
 ## 1. Shared rules
 - Rust computes what to show and when (CORE_CONTRACTS.md projections); native code only schedules OS work and renders. No duplicate time or filtering logic in Kotlin.
 - No foreground service, wake lock or periodic job exists solely for progress, widgets or reminders. OS limits are disclosed, not worked around.
@@ -67,3 +69,7 @@ Verified (Android Live Update guide, 2026-12-05): promotion requires an ongoing 
 Session 10 review brief (proposed): six existing widget types, shared monthly/daily identity and responsive layouts, compact granular summary using CONTEXTUAL_SUMMARY.md; progress remaining time/percentage with honest OS refresh, text/bar/matrix editorial variants. Per-widget filters and redaction, time-only default confirmed in D195. Launcher widgets are not in-app Haze layers; no live backdrop blur or unsupported font/shape guarantee. Exact sizes and layout choices pending owner specimens.
 
 Session 10 D195 confirms multiple selectable editorial compositions per compatible widget (including text/bar/matrix progress where viable), shared monthly identity, per-widget content/layout/calendar filters/redaction and creative internal shapes within launcher bounds. No manual palette/artwork overrides. Time-only default must suppress names, occasion/meeting classifications and locations, including accessible descriptions and cached output; full detail only by explicit choice. No live backdrop blur or new launcher capabilities assumed. Keep independent calendar filters, OS refresh limits and native accessibility. Exact widget specimens and device proof still pending.
+
+## Session 14 widget artwork scope (D210)
+
+Widgets retain editorial date, palette, typography and decorative native or procedural shape framing, but no catalog artwork or artwork renditions in current scope; do not fetch, cache or deliver art bitmaps for widgets. Earlier artwork-enabled widget examples are deferred until an explicit owner review. Preserve existing privacy, content and OS refresh contracts.

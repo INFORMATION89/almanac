@@ -1,6 +1,8 @@
 # Editorial identity — P08 technical specification and algorithm review
 2026-12-05. Implements approved D092, D095–D096, D102–D110, D114–D115 without changing them. Visual values (palettes, artworks, shapes, templates, type tokens) are owner-collaborative P06/P08 work and are **not** defined here. No assets selected, downloaded or generated.
 
+> **Active artwork scope (D209–D211):** Month-only artwork presentation for now. Earlier Schedule/widget artwork references below are historical or deferred. Retain palette, typography and native decorative shapes on those surfaces; do not render catalog artwork there. See EDITORIAL_PAIRING_STUDY.md and DECISIONS.md. No implementation authorization.
+
 ## 1. Review of the earlier proposed algorithm (DESIGN_DIRECTION.md)
 | Concern | Finding | Resolution |
 |---|---|---|
@@ -82,3 +84,9 @@ D201–D203: source-backed Wada primary with separately derived accessible UI ro
 - D208: Accessible artwork information page includes artwork, institution, rights, actual Wada source swatches and derived UI colors, clearly distinguishing source from adaptation. Use available creator/title/date/source/credit/treatment metadata and provenance links. No exact numeric type, spacing, opacity or blur tokens, assets or implementation approved.
 
 Session 14: see EDITORIAL_PAIRING_STUDY.md for preliminary pairing candidates and coverage gaps. All catalog rights, contrast, rendering and rotation gates remain in force.
+
+## Session 14 confirmed scope
+
+D209–D211 (2026-12-07, session 14): multiple curated compatible artworks per palette; prefer transformed artworks (duotone, dithering, halftone; exact treatments after visual references); original non-ML procedural graphics are independent editorial catalog entries. Expand real artwork shortlist to 13–20 before final catalog. Owner's explicit comment limits visible artwork to Month view for now, superseding earlier Schedule/widget artwork display plans. The selected artwork remains continuous across Month panel anchors; preserve contrast and solid event cards. Schedule and widgets retain editorial palettes, typography and native decorative shapes without artwork renditions, including procedural artwork; artwork display outside Month is deferred, not rejected permanently. Earlier relative intensity preference (subtle Schedule, stronger Month/widgets) is retained only for potential future review. Attribution page still shows artwork/provenance. No exact treatment, assets, role tokens, implementation, dependency or freeze authorization.
+
+Do not schedule, generate, decode or cache artwork renditions for Schedule or launcher widgets under current scope. Preserve deterministic catalog/selection requirements for Month and attribution; artwork cache remains for Month use. Any future cross-surface artwork requires owner review. Actual visual reference, rights and contrast gates remain open.

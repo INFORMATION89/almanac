@@ -19,3 +19,19 @@ Owner confirms balanced familiar and lesser-known works, multiple cultures/perio
 | Julie C. Brush — Printed Cotton | https://www.nga.gov/artworks/13035-printed-cotton | Organic textile motifs, Wada 329/281 as candidate, original or duotone |
 
 NGA open access policy: https://www.nga.gov/artworks/free-images-and-open-access . Seven shortlisted works total, not a final 13–20 catalog. Continue with additional institutions, cultural/period balance and architectural/cartographic candidates. Pairings are speculative, not visual or contrast verified.
+
+## Session 14 expansion — preliminary item-level evidence (2026-12-07)
+
+Seven additional museum records (14 real works total, within the 13–20 curation target; none finally selected or downloaded). Met and NGA records label media public domain; the four Cleveland records explicitly permit copying, modification and distribution under their open access program (https://www.clevelandart.org/open-access). Exact asset license/credit, source image resolution, cultural context, attribution and treatment suitability remain to be reviewed. Proposed Wada IDs are hypotheses, not measured colors or final pairings.
+
+| Candidate | Institution and rights record | Proposed treatment/compatible palette |
+|---|---|---|
+| José Guadalupe Posada — The brave cinematographer skeleton | Met, https://www.metmuseum.org/art/collection/search/729588 (Public Domain) | Mexican print, halftone/duotone; 338 or 308 |
+| Paul Klee — Small World (Kleinwelt) | NGA, https://www.nga.gov/artworks/8110-small-world-kleinwelt (public-domain media) | Abstract print, dither/duotone; 301 or 329 |
+| Unidentified artist — Map of China | Met, https://www.metmuseum.org/art/collection/search/51550 (Public Domain) | Cartographic ink/silk detail, duotone; 259 or 292 |
+| Fragment (Egypt, Mamluk sultanate, 1200s–1300s) | CMA, https://www.clevelandart.org/art/1929.845 (open access) | Repeated fish motifs, halftone; 292 or 266 |
+| Eugène Atget — Rue de la Montagne-Sainte-Geneviève (1898) | CMA, https://www.clevelandart.org/art/1985.115 (open access) | Architectural photography, dither/duotone; 329 or 292 |
+| Landscape (China, Ming dynasty) | CMA, https://www.clevelandart.org/art/1917.94 (open access) | Handscroll crop, soft duotone; 259 or 281 |
+| Textile fragment (Pre-Columbian, c. 900 A.D.) | CMA, https://www.clevelandart.org/art/1992.367 (open access) | Geometric textile crop, halftone; 308 or 338; review cultural context |
+
+All candidates are for Month artwork only at this stage; independent procedural entries are separate from the real artwork count. No final treatment, image asset, source download or legal clearance. Await owner visual references before selecting compositions. 

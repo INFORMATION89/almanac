@@ -1,5 +1,7 @@
 # Almanac — Visual direction (M0)
 
+> **Active artwork scope (D209–D211):** Month-only artwork presentation for now. Earlier Schedule/widget artwork references below are historical or deferred. Retain palette, typography and native decorative shapes on those surfaces; do not render catalog artwork there. See EDITORIAL_PAIRING_STUDY.md and DECISIONS.md. No implementation authorization.
+
 Reading note (2026-12-05): sections are chronological; where they conflict, later confirmed blocks (10A–10F) supersede earlier text, e.g. the single expressive appearance replaces optional Material You.
 
 Owner direction, 2026-12-04: Material You-inspired, using existing components; plain white/black and red. Moodboard reviewed from supplied screenshots; final design remains open. This is a visual direction, not final design approval.
@@ -200,3 +202,9 @@ Session 13 typography/material and editorial specimens remain the next visual de
 ## Session 14 proposal — palette/artwork pairing review
 
 See [EDITORIAL_PAIRING_STUDY.md](EDITORIAL_PAIRING_STUDY.md) for candidate pairings using actual Wada IDs, proposed treatments and cross-surface composition rules. Review palette variety, artwork fidelity, art placement and the role of procedural compositions; curate 13–20 artwork records with rights evidence before final catalog approval. Exact derived colors, daily variants, shapes and typography/material tokens remain open. No implementation.
+
+## Session 14 confirmations and next design work
+
+D209–D211 (2026-12-07, session 14): multiple curated compatible artworks per palette; prefer transformed artworks (duotone, dithering, halftone; exact treatments after visual references); original non-ML procedural graphics are independent editorial catalog entries. Expand real artwork shortlist to 13–20 before final catalog. Owner's explicit comment limits visible artwork to Month view for now, superseding earlier Schedule/widget artwork display plans. The selected artwork remains continuous across Month panel anchors; preserve contrast and solid event cards. Schedule and widgets retain editorial palettes, typography and native decorative shapes without artwork renditions, including procedural artwork; artwork display outside Month is deferred, not rejected permanently. Earlier relative intensity preference (subtle Schedule, stronger Month/widgets) is retained only for potential future review. Attribution page still shows artwork/provenance. No exact treatment, assets, role tokens, implementation, dependency or freeze authorization.
+
+Continue non-artwork visual design: functional semantic palette roles, light/dark contrast, day typography hierarchy, selected-date shape and Schedule/Month layout using existing contracts. Await owner visual references before final Month artwork crops/treatments; do not manufacture final reference specimens or repeat settled decisions.
