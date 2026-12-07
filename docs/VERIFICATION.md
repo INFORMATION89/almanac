@@ -108,3 +108,5 @@ D281–D284: verify two-step draft preservation and cancel/save, per-instance ap
 D285–D289: verify carousel intrinsic aspect ratios, selected/focused state, native motion, accessible alternatives and reduced motion, scroll-away customization preview, direct editing with Change layout and cancel/save isolation, compact thumbnail management rows with no private content or nickname setting, and launcher lifecycle. No tests run.
 
 D290–D293: verify finite carousel, centered draft selection, focused name only and absence of visible selector chrome, accessible navigation/selection and reduced motion, no premature commit, native geometry/preview fit and F1/F3 feasibility. No tests run.
+
+D294–D297: verify E1 explicit tap selection versus scroll, equal apparent sizes, check-only selection with contrast and accessible state, single selected-color label, provider palette completeness/unknown identity and reset, draft save/cancel, in-place expansion, gesture arbitration, reduced motion and native feasibility. No tests run.
