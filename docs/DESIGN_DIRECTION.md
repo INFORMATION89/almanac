@@ -269,3 +269,7 @@ D231 (session 23, 2026-12-07): owner confirms A with animated Cover Flow-inspire
 Native-first carousel/expansion guidance and limitations recorded in EVENT_COLOR_PICKER_STUDY.md. No mandatory perspective effect or exact handle design approved.
 
 D232 (session 23 clarification, 2026-12-07): owner supplies a carousel reference with rounded adjacent cards and clarifies that the only mandatory visual requirement at this stage is consistent swatch size. Keep color swatches equal in size; do not enlarge the selected swatch or assign different sizes according to carousel position. This supersedes D231's earlier size-hierarchy/expanded-swatch proposals. Preserve existing color identity, selection and accessibility contracts. Cover Flow-inspired motion, downward expansion into a grid, handle, exact geometry and transition treatment are exploration directions, not frozen implementation requirements; revisit later with owner. No text-heavy explanation, no copied reference asset, no code or implementation authorization.
+
+## Session 24 contextual paragraph proposal
+
+See [CONTEXTUAL_COPY_STUDY.md](CONTEXTUAL_COPY_STUDY.md). Preserve D168/D192–D196/D206/D215/D230, default Adaptive, same-family emphasis, direct conversational localized scheduling facts and no standalone summary card, extra help icons or artwork on Schedule. Owner review pending on tomorrow trigger, meaningful gap threshold and fact priority; actual template/typography validation later. No implementation authorization.

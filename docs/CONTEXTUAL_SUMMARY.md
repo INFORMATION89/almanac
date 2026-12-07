@@ -34,3 +34,7 @@ https://developers.google.com/workspace/tasks/guides/configure-mcp-server
 C47 birthday/self/anniversary/custom/unknown and missing names/redaction. C48 recognized holiday subscription vs misleading name or unknown ID, user classification/reset, observance not assumed day off. C49 conference metadata and valid link vs spoofed/ordinary host/attendees-only, never fetch. C50 mixed all-day/status/overlap/tentative/declined/multi-day, correct counts/gaps. C51 selected dates, midnight, zone, filters, today/tomorrow partial coverage and redaction. C52 EN/ES pluralization/name formatting, semantic emphasis, adaptive length and visibility. M2-09 authorized provider proof, M3-05 summary and M4-05 widget gates. No tests run.
 
 Session 10: Compact limits to the highest-priority facts; Adaptive generally 1–3 sentences and expands when useful; Detailed includes more relevant supported facts without filler. Exact template budgets and thresholds remain pending; widget text size/privacy independently bound. No fixed truncation of required incomplete-data warnings.
+
+## Session 24 copy review proposal
+
+See [CONTEXTUAL_COPY_STUDY.md](CONTEXTUAL_COPY_STUDY.md) for synthetic EN/ES examples across morning, midday, final-event, finished, empty, future, past and partial-coverage states; proposed tomorrow trigger, gap threshold and fact-priority review. Existing confirmed summary contracts are unchanged. No implementation or new product decision.
