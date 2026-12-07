@@ -11,3 +11,9 @@
 - Artwork is continuous across Month grid and panel, but exact artwork, scrim strength and crop await owner visual references. Specimens use palette-only fallback, not a proposed artwork design. Verify date text, today/selection, focus, dots and backdrop contrast in light/dark, dense days, 200% font scale, RTL and week-number mode. Use native controls and supported shape presets; no custom shape framework.
 
 No numeric tokens, shape catalog, dependencies or implementation approved.
+
+## Session 17 owner confirmation
+
+D216 (session 17, 2026-12-07): owner selects Month date indicator A. Today uses a thin circular outline; the selected date uses a filled native-compatible curated monthly shape in the monthly primary/on-primary roles. When both are the same date, preserve an independently visible outer outline around the fill, with sufficient separation and contrast, rather than concealing either state. Semantics independently announce today and selected. Stable date-cell geometry, hit targets, event-indicator row and seven-column grid; honor week-start override, optional week numbers, RTL, large text, reduced motion and artwork contrast/fallback. Exact shape presets, dimensions and outline tokens pending. No implementation authorization.
+
+Option B remains historical, not approved. Next indicator density review: MONTH_EVENT_DENSITY_STUDY.md.
