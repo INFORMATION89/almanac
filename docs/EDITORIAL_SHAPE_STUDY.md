@@ -1,0 +1,20 @@
+# Editorial shape roles — session 27 proposal
+
+2026-12-07 · M0/P06/P08 · Design-only. D206–D207, D210, D212–D216, D229, D232, D237–D242 remain binding. The earlier EDITORIAL_PALETTE_STUDY.md records broad candidate shape families. This review narrows where they can appear, not exact paths or numerical corner sizes.
+
+## Role separation
+Functional: event cards, input fields, toolbar, time rail, today outline, dialog/overlay semantics, swatch footprints and touch targets stay consistent. Material 3 Expressive native role-based shapes first, including native state changes when appropriate. No rotating event-card corners or custom control framework. Existing filled selected-date shape is the designated editorial exception; selection replaces the intensity fill and preserves today outline and dots in enabled modes.
+
+Editorial: monthly shape family may influence the selected date, internal widget composition and approved Month artwork masks. Candidate families: soft rounded square/capsule, asymmetric rounded rectangle/arch, rounded polygon, scalloped flower and circular/oval. Select from supported native presets, not copied or custom arbitrary paths. Keep selected-date graphic within a stable footprint with readable numeral and independent today outline; no change to hit region or calendar-cell sizing. Exact artwork masks wait for owner references. Schedule is typography-led and has no catalog artwork; optional decorative geometry must not compete with date, summary or event cards.
+
+## Proposed choices
+- Monthly identity breadth: use a curated mixed family pool, including expressive angular and organic silhouettes that pass fit/contrast checks (recommended), or restrict to restrained round/soft-rectangle families. This refines the previously approved broad native shape selection; not a fixed catalog or a requirement that every family work for every role.
+- Cross-surface shape relationship: use role-appropriate variants from the same monthly family, not an identical stretched silhouette everywhere (recommended); alternatively repeat the exact same silhouette wherever it fits. Date indicator, widget frame/internal graphic, and artwork mask have different dimensions; don't change launcher-owned outer shape.
+- Schedule decorative placement: keep typography-led header free of additional decorative shapes initially (recommended), or permit one small compatible editorial shape where it does not interfere with date, summary or controls. Existing native functional shapes stay.
+ 
+Use existing deterministic monthly shape selection; no arbitrary per-day functional geometry. Validate each native candidate against stable footprint, 200% text scale, selected/today overlap, heatmap modes, light/dark and Month artwork, reduced motion, narrow screens and RTL. Geometry examples are conceptual sketches, not exact MaterialShapes assets or compatibility evidence. Actual presets, catalog count/rotation, shape-size/corner tokens and API compatibility require later review. No artwork acquisition, code, dependency, CI or freeze approval.
+
+## Session 27 confirmation
+
+D243–D245 (session 27, 2026-12-07): approve a broad curated pool of geometric and organic monthly shape families from supported native presets; use role-compatible variants from the same monthly family rather than stretching an identical silhouette across surfaces. Keep Schedule typography-led with no additional decorative shapes. Native functional shapes and event cards, swatch dimensions, stable date-cell footprint and independent today outline remain consistent. Editorial variation is limited to approved roles such as selected Month date, internal widget compositions and future approved Month artwork masks; respect launcher-owned outer bounds. Selected-date fill replaces heat backing (D229), with independent dot modes. Preserve monthly deterministic identity, Month-only artwork, accessible contrast/fit and reduced motion. No exact preset catalog, dimensions, paths, artwork mask, dependency or implementation approved.
+Next: [WIDGET_COMPOSITION_STUDY.md](WIDGET_COMPOSITION_STUDY.md).

@@ -1,0 +1,21 @@
+# Month artwork composition — session 41 proposal
+
+2026-12-07 · M0/P06/P08 · Design only. D209–D214, D216, D224–D230 and D243–D245 remain binding: catalog art is visible only in the app's Month view, continuous across the panel anchors; Schedule and widgets do not render artwork. Functional surfaces, calendar colors, today outline/selected shape, density modes, persistent toolbar and accessibility remain independent. Multiple curated artworks per compatible Wada palette; prefer transformed work; procedural non-ML catalog entries are separate. Do not generate AI artwork, download or add production images, or assume rights from availability. Earlier owner visual references for actual art treatment remain pending.
+
+## Proposed composition specimens (schematic, no actual artwork)
+Compare an identical synthetic Month grid and an abstract placeholder motif, not a real artwork or production pattern. These proposals refine placement and contrast, not catalog selection or an actual image effect.
+
+- A1 Full-bleed field: artwork occupies the entire Month background, with a localized tonal contrast scrim beneath the calendar/header where necessary. Expanded selected-day panel uses the existing shared translucent material with opaque fallback; event cards remain solid. Same continuous artwork throughout the Month surface, no separate art card. Strongest editorial presence.
+- A2 Contrast-led field: same continuous artwork, with stronger palette-derived translucent protection behind the complete calendar region, artwork most visible near the lower edge and around the grid. Maintain one connected composition, not isolated header artwork or a different panel image. Useful when the grid is dense or imagery is high-frequency.
+- A3 Graphic field: same continuous artwork, using a compatible curated monthly shape as an editorial mask/accent within the larger background composition, with the remaining area tonal. Do not replace calendar cell or functional geometry. Mask is a candidate only, and must respect crop, rights, attribution, contrast and the continuity rule; no decorative Schedule or widget extension.
+
+## Treatment review
+Keep prior approved transformed-art preference and library-first hybrid direction. Duotone, ordered dither, halftone and permitted original renditions are existing candidate treatments, not automatically assigned by month. Compare with the same real artwork only once the owner provides a reference or an explicitly chosen rights-reviewed source. Do not treat a schematic as an approved artwork, a true dither/halftone rendering, a license check or a verified implementation. Exact treatment intensity, masking/crop, scrim/opacity, source attribution, processing, memory and performance gates remain pending.
+
+## Owner review
+Select placement candidate(s) for refinement; decide whether contrast protection is artwork-adaptive within curated bounds or a consistent base with conditional stronger fallback (both must meet accessible contrast). Decide whether to review actual reference art next or continue other visual tokens while art remains open. No change to approved in-app Month panel behavior, intensity semantics, catalog rights or release scope. No code, assets, dependencies, CI, builds or tests authorized.
+
+## Session 41 confirmation
+
+D302–D303 (session 41, 2026-12-07): owner retains A1 Full-bleed field, A2 Contrast-led field and A3 Graphic field for further Month artwork refinement. Contrast protection adapts to the artwork within curated limits rather than imposing one fixed opacity/treatment; verify readable calendar/header/selection/indicators and translucent panel contrast, including dark/light, crop and panel anchors, with stronger protection or opaque fallback where needed. No fixed scrim, mask, treatment strength or one-to-one art/palette assignment approved. Artwork remains Month-only and continuous across panel anchors; no Schedule/widget artwork. Owner requests real artwork review next. Retain previous library-first hybrid treatment direction, curated compatible Wada pairings, independent procedural entries and rights/provenance gates. No implementation authorization.
+See [MONTH_ARTWORK_REFERENCE_STUDY.md](MONTH_ARTWORK_REFERENCE_STUDY.md) for actual source references and proposed treatments.
