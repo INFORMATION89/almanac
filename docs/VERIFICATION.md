@@ -88,3 +88,5 @@ Session 29 (D250–D251): verify full calendar destination date, multi-day occur
 D252–D253: verify detail-first external entry and explicit relevant-date Schedule action, normal close/back, no duplicate tasks or lost drafts; test Wada default, system dynamic color option, persistence/independence of palette and background choices, dynamic-color changes, safe fallback, contrast, redaction and no extra wallpaper access. No tests run.
 
 Session 30 (D254–D256): verify retained A/C/D square layouts, fixed type within each, padded dates 01–31, calendar rollover and full localized accessible date, contrast for both palette sources/background treatments, shape clipping, font fallbacks and large text. Verify compatible resizing and preference restoration without stretching a square composition or changing widget type. Non-square support remains undecided. No tests run.
+
+D257: verify square-only Editorial date bounds/launcher fallback with no stretching, type replacement or preference loss; retain other widget families' independent aspect ratio policies. Exact launcher behavior pending. No tests run.

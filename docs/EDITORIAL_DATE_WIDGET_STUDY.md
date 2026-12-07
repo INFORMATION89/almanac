@@ -22,3 +22,8 @@ These are new proposals, not retained or approved layouts. Use the same syntheti
 - Alternative: do not support a standalone landscape date widget. Continue using other widget families for wide spaces.
 
 Explore whether landscape support is wanted before fixing supported aspect ratios or styles. Wide specimens are illustrative; no promised launcher grid dimensions or minimum spans. If supported later, use distinct compatible landscape layout with persistent square preference restored on return to square; exact behavior for unavoidable launcher resize remains to verify. If square-only, investigate public resize constraints and graceful compatibility fallback rather than assuming all launchers enforce a precise 1:1 ratio. No code, dependencies, assets or CI.
+
+## Session 31 confirmation
+
+D257 (session 31, 2026-12-07): owner confirms the standalone Editorial date widget is square-only. Retain A/C/D, fixed typography and padded numeral (D254–D256); do not pursue L1/L2/L3 landscape candidates. Use supported launcher resize constraints where possible; if the launcher supplies non-square bounds, preserve the square composition and preferred style with a graceful fit/fallback rather than stretching, creating an alternate landscape design or changing widget type. Exact supported sizes, fallback, font metrics and device behavior remain unverified. Other widget families may use landscape and other compatible aspect ratios. No implementation authorization.
+L1/L2/L3 are historical rejected proposals; no further standalone landscape date layouts in current scope.
