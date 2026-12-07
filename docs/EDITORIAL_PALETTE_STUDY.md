@@ -33,3 +33,5 @@ Owner approves refining all 13 mood references, with actual Wada combinations as
 
 D212–D214 (session 15, 2026-12-07): subtle monthly tint on neutral functional surfaces; individually curated light/dark derived palettes, not automatic inversion; primary action uses a contrast-safe accent derived from the current Wada combination, superseding the earlier permanent red accent. Functional color roles remain stable within a month; daily variation is limited to editorial accents (and previously agreed typography/composition). System/light/dark preference, semantic error/status roles, provider event colors and local calendar overrides remain independent. No new appearance modes, wallpaper palette, exact role values, implementation or freeze approval.
 The original seed palettes are mood references only. SEMANTIC_COLOR_STUDY.md uses actual Wada source IDs and illustrative derived roles. No final shape, palette or tokens approved.
+
+Session 27 proposed role-specific shape review: [EDITORIAL_SHAPE_STUDY.md](EDITORIAL_SHAPE_STUDY.md). No final shape catalog or numeric tokens approved.

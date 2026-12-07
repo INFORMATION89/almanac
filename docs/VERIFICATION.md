@@ -76,3 +76,5 @@ Session 24 (D233–D235): verify exactly 60-minute vs shorter between-interval g
 D236: verify editorial overview across day states and detail preferences, relevant occasions and scheduled span/count, remaining commitments, gap accuracy, no filler or false attendance/availability claims, EN/ES and coverage qualification. Earlier upcoming-first preference superseded. No tests run.
 
 Session 25 (D237–D239): verify open editorial gaps with unchanged functional spacing, Archivo weekday/day numeral, compact Roboto Flex metadata and bold same-family summary emphasis in EN/ES, narrow/large-text layouts and light/dark appearances. Actual fonts/metrics and collapsed header remain pending. No tests run.
+
+Session 26 (D240–D242): verify reversible scroll-linked header collapse, same selected date, pinned editorial strip, no duplicate accessible date/summary nodes, paragraph restoration, bounded daily font variation, focus and list position, paging/past reveal gesture ownership, finished-day tomorrow preview, coverage, light/dark, large text and reduced motion. No tests run.

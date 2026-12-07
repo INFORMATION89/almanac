@@ -17,3 +17,8 @@ Both are presentation options for the same Schedule, not new destinations. Prefe
 - Compact header daily type variation: retain restrained daily Archivo variation within stable measured bounds (recommended) or fixed compact typography. Full header continues approved daily variation.
 
 Exact dimensions, spacing, type axis limits, transition thresholds, scroll ownership, reduced-motion behavior, native API compatibility and physical validation remain open. Large-text reflow must not shrink interactive targets or omit date/error information; don't add a new toolbar or new permanent explainers. No tests, code, assets or dependencies authorized.
+
+## Session 26 confirmation
+
+D240–D242 (session 26, 2026-12-07): confirm A, the compact pinned editorial date strip on Schedule scroll, with contracted Archivo day numeral and adjacent weekday/month/year. Contextual paragraph scrolls away with expanded content; no abbreviated duplicate summary. Restore the full editorial header at the top; preserve date identity, existing actions, coverage/error information, focus and scroll position, daily paging and past-event reveal. Retain restrained daily Archivo width/weight variation in compact state within stable measured bounds, with accessible reflow. Use native scroll/motion and shared translucent material only for overlapping layers, with contrast-safe fallback. Exact font metrics, scroll thresholds, geometry, animation and physical validation remain pending. No implementation authorization.
+Next: [EDITORIAL_SHAPE_STUDY.md](EDITORIAL_SHAPE_STUDY.md).
