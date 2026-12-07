@@ -104,3 +104,5 @@ D273–D276: verify P3 default/P1–P3 choice persistence, duration-first and ex
 D277–D280: verify C1 default, all three retained compositions, natural localized date context, automatic complete-sentence density adaptation, redaction and coverage at small/large bounds, same-family selective bold and no redundant heading/date or duplicate C3 timing. Verify style preference restoration, supported complementary context, font and native host rendering. No tests run.
 
 D281–D284: verify two-step draft preservation and cancel/save, per-instance appearance with Wada/Solid defaults, redaction, capability-dependent background fallback, shared editing paths, restored/deleted widget IDs and native launcher lifecycle; test no unsupported actions or private preview content. No tests run.
+
+D285–D289: verify carousel intrinsic aspect ratios, selected/focused state, native motion, accessible alternatives and reduced motion, scroll-away customization preview, direct editing with Change layout and cancel/save isolation, compact thumbnail management rows with no private content or nickname setting, and launcher lifecycle. No tests run.
