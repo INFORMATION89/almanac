@@ -184,3 +184,9 @@ Actual Wada combinations primary, accessible derived UI colors separate; balance
 
 ## Cross-project motion reuse (2026-12-05)
 See [MOTION_REUSE.md](MOTION_REUSE.md) for the Solstice/Motion-UI review, portable behavior rules, native-first candidate map, verification gates and future upstream process. This supplements Block 10F and does not authorize Motion adoption, new effects, tokens or implementation.
+
+## Native-first motion update (D205, 2026-12-07)
+
+Motion-UI is frozen as a general-purpose framework ([decision / PR #37](https://github.com/INFORMATION89/Motion-UI/pull/37)); preserve its research and interaction principles as reference, not a dependency or upstream implementation queue. Almanac owns specialized interactions and uses native Compose, Material 3 Expressive and reviewed Haze facilities first. Do not add a Motion dependency, resume the framework audit, copy inherited code or propose routine Motion upstream work. Verify behavior and licensing in the app. Extract a small independent reusable solution only after at least two actual apps demonstrate the same unmet need and the owner approves the scope. Existing design/verification requirements and M0 no-implementation gate remain binding.
+
+Session 13 typography/material and editorial specimens remain the next visual design task; no palette, type, artwork or material tokens are finalized by this change.

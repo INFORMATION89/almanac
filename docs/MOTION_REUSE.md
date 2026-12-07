@@ -2,6 +2,12 @@
 
 2026-12-05 · M0/P06/P08 · Planning only. No implementation, dependency pin, public API change or freeze approval. This supplements the approved D091, D094, D119–D122 motion direction and later Schedule/Month design decisions; it does not replace them.
 
+## Active direction — 2026-12-07 (D205)
+
+Motion-UI is frozen as a general-purpose framework ([decision / PR #37](https://github.com/INFORMATION89/Motion-UI/pull/37)); preserve its research and interaction principles as reference, not a dependency or upstream implementation queue. Almanac owns specialized interactions and uses native Compose, Material 3 Expressive and reviewed Haze facilities first. Do not add a Motion dependency, resume the framework audit, copy inherited code or propose routine Motion upstream work. Verify behavior and licensing in the app. Extract a small independent reusable solution only after at least two actual apps demonstrate the same unmet need and the owner approves the scope. Existing design/verification requirements and M0 no-implementation gate remain binding.
+
+The candidate Motion API column below is historical reference only. The earlier upstream workflow is superseded.
+
 ## Source review
 
 - [Solstice motion](https://github.com/INFORMATION89/Solstice/blob/main/docs/MOTION.md), [morph study](https://github.com/INFORMATION89/Solstice/blob/main/docs/MORPH_STUDY.md), [toolbar proposal](https://github.com/INFORMATION89/Solstice/blob/main/docs/TOOLBAR_MOTION_PLAN.md) and [rules](https://github.com/INFORMATION89/Solstice/blob/main/docs/RULES.md): reusable interaction requirements, not permission to copy inherited source.
@@ -16,7 +22,7 @@
 4. When a control truly becomes a surface, retain the source relationship, return to it where available, and maintain coherent material, bounds and shape. Do not force a morph on unrelated content. Choreograph readable text/icons and interior content with the container, avoiding squashed or double-readable text. Keep fallback behavior for unavailable anchors and reduced motion.
 5. Explicitly assign gesture/state ownership; no competing drag handlers or animation completion gates. Keep navigation/domain state separate from visual progress. Preserve accessibility semantics, alternate tap actions, focus, RTL, large text and reduced-motion preferences; reduce decorative travel/overshoot/blur without removing meaning or direct manipulation.
 6. Keep animation reads in layout/draw where practical; avoid broad per-frame recomposition and gratuitous ambient animation. Haptics use approved semantic native feedback only, respecting settings and never replacing visual/semantic feedback.
-7. Behavior, style and application configuration are independent. Almanac owns editorial identity, artwork/palette selection, calendar colors, schedule semantics and navigation policy. Generic mechanics may be considered for Motion Core; configurable components for optional Motion UI. Android APIs are not presumed portable to desktop/iOS.
+7. Behavior, style and application configuration are independent. Almanac owns editorial identity, artwork/palette selection, calendar colors, schedule semantics and navigation policy. Specialized mechanics stay app-owned unless a separately approved extraction meets the active direction. Android APIs are not presumed portable to desktop/iOS.
 
 ## Candidate map (no new API or dependency approved)
 
@@ -31,9 +37,9 @@
 
 The Solstice moon dial, weather windows, custom toolbar bud, weather-specific motion and inherited source are not transferred into Almanac. Solstice behavior studies may inform general interaction contracts. Any actual code reuse requires verified origin and compatible licensing; no inherited Breezy implementation or consumer assets may be copied into Motion.
 
-## Later implementation and upstream feedback
+## Later implementation and reuse
 
-After explicit freeze/implementation authorization, inventory actual Almanac call sites and tests; measure native behavior before proposing a gap. If a verified generic interaction is already supported by a reviewed Motion revision, reuse the API rather than rewriting it. Keep product-specific compositions local. If a genuine shared gap remains, document the input/state/gesture contract, expected outcomes, reusable scope, alternatives and evidence; propose an independently reviewed Motion Core/UI issue or PR without consumer branding or domain logic. Validate it in Motion Lab with configurable styling and tests, then consume the reviewed/pinned API in separate app changes. No automatic migration or library expansion. Commonplace may reuse portable rules later, subject to native platform mapping and its own review.
+After explicit freeze/implementation authorization, evaluate native APIs at actual Almanac call sites, measure behavior, and document a narrowly scoped application-owned implementation only where maintained libraries fall short. Motion Lab and existing source are reference material; no framework migration, dependency or upstream work is required. Any later extraction follows D205. Commonplace may reuse portable behavior rules subject to native platform mapping and its own review.
 
 ## Verification gates
 
