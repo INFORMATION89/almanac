@@ -20,7 +20,7 @@ Status: owner reviewed; selected additions approved for 1.0, others deferred as 
 | Duplicate display consolidation | 1.0 (approved) | Non-destructive; use provider identity evidence, including iCalUID and occurrence identity, not title/time alone; preserve account-specific copies and explicit edit target; never suppress uncertain matches. |
 | Condensed secondary calendars | 1.0 design phase (approved) | Optional per-calendar density; preserve accessibility and details. |
 | ICS event sharing | 1.0 (approved) | Standard library, privacy preview, omit private fields by default as appropriate; no independent local calendar provider. |
-| Month heatmap | 1.0 design phase (approved) | Optional alternative to approved colored dots; union busy time, avoid double counting overlaps; define all-day and free/transparent semantics and DST; accessible legend. |
+| Month heatmap | 1.0 / M4-09 (approved) | D217–D219: intensity-only default at delivery, dots-only and both modes selectable; union busy time, Wada-derived tonal scale, accessible legend; thresholds and exact presentation pending. |
 | Favorite time zones | Deferred | Reuse timezone library; preserve event timezone and calendar day boundaries. |
 | Daily briefing | Deferred | Optional local summary, no AI, separate from Solstice weather; notification timing/privacy in Block 09. |
 | Natural language entry | 1.0 (approved; supersedes earlier deferral) | Research deterministic maintained English/Spanish parsers, confirmation preview; no cloud LLM. |
@@ -35,3 +35,5 @@ Mandatory accounts beyond calendar provider, custom booking servers, automatic A
 
 ## Month intensity reference follow-up (2026-12-07)
 Owner requests color intensity for busy dates. See MONTH_EVENT_DENSITY_STUDY.md for official Timepage, BusyCal and Fantastical findings, candidate hybrid with dots and union busy-time scoring; no additional feature or implementation authorization.
+
+Session 18 confirms D217–D219 (2026-12-07, session 18): measure Month intensity by union of occupied scheduled time, not event count; default to Intensity only once the heatmap feature is delivered, with local persistent selection of Intensity, Calendar dots, or Both. Curated tonal variations of each monthly Wada-derived palette, separate light/dark roles, no permanent traffic-light gradient. Preserve independent today outline, selected-date fill, provider event colors in day detail, accessible busy duration and coverage semantics, and Month-only artwork. Exact band boundaries, selected-date heat placement, dot identity/overflow and legend layout remain under review. Existing M4-09/1.0 allocation retained; MVP colored-dot display before heatmap delivery, no premature settings. No implementation authorization.

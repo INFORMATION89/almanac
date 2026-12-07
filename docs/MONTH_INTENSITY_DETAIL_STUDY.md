@@ -1,0 +1,25 @@
+# Month intensity detail study — session 19 proposal
+
+2026-12-07 · P06/P08 · Design only. D217–D219 approve the busy-time metric, default display, switchable modes and monthly tonal direction. D216 remains binding. No final visual tokens, code or artwork approval.
+
+## Proposed scale
+
+Use fixed elapsed-hour bands rather than a relative ranking within each month: 0, >0–2h, >2–4h, >4–6h, >6h. Exact 2/4/6h boundaries belong to the lower band. A blocking all-day event occupies the actual civil day and is darkest; a day with only free events is neutral if complete coverage. Missing coverage gets a distinct non-color cue and explicit accessible description, not a neutral no-events claim. Bands remain proposals. Actual hours remain available in selected-day information and semantics (never imply personal stress or guaranteed availability). Use separate accessible light/dark tonal ramps derived from the monthly Wada palette; no color values finalized.
+
+## Selection layering options
+
+A (recommended): soft rounded tonal cell backing around the existing filled selected-date shape; backing remains visible around the shape so selection never destroys the busy-day cue. Today retains separate circular outline; if selected today, outline remains distinguishable from selected fill and heat backing. Date remains a single touch target.
+
+B: small horizontal tonal strip beneath each date, leaving the date/selection graphic untouched. Less interference with artwork but weaker glanceability. Both mode must reserve sufficient space for dots below or beside strip without conflating meanings.
+
+C: full heatmap cell color with selection marked only by outline. Not recommended because it changes the approved filled selection shape; requires explicitly superseding D216.
+
+## Legend and details
+
+Propose a compact five-swatch legend, with range labels available in accessible text and compact help; optionally expose exact occupied duration in the selected-day panel (proposed e.g. “3h 30m scheduled busy time”) without an additional navigation destination. Avoid confusing visible events with blocking time. Retain selected-day cards and panel anchors, shared toolbar and date-state semantics. A free birthday still appears in the day list and may show calendar presence in dot modes. No artwork rendition outside Month.
+
+Dots-only and Both retain unresolved calendar-presence vs occurrence dots question from MONTH_EVENT_DENSITY_STUDY.md; recommend calendar-presence using effective calendar color, not event-label color, with stable order and compact overflow counting additional calendars. This is a proposal, not an approved resolution. Event detail still preserves individual event colors. 
+
+## Validation
+
+Confirm range boundaries, overlapping events, all-day, midnight crossing, recurrence, DST, timezone change, filtered calendars, coverage unknown/partial/stale, selected/today combination, switching modes with selected date unchanged, persisted setting, contrast on art/light/dark, large text, RTL, week numbers, accessible legend and per-day duration. Exact shape geometry, legend placement, mode control placement, thresholds and dot capacity require specimen review. No tests run, no implementation authorization.

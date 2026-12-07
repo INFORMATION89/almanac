@@ -232,3 +232,9 @@ Next review: [MONTH_EVENT_DENSITY_STUDY.md](MONTH_EVENT_DENSITY_STUDY.md). Calen
 ## Session 18 intensity exploration
 
 Owner requests a day-level color intensity indicator. See MONTH_EVENT_DENSITY_STUDY.md for comparison with Timepage, BusyCal and Fantastical and a proposed Wada-derived tonal scale. Keep today and selection independent, artwork contrast and calendar colors intact. Exact metric, visual layer, dots/overflow and display preference remain open. No implementation.
+
+## Session 18 confirmations and session 19 proposal
+
+D217–D219 (2026-12-07, session 18): measure Month intensity by union of occupied scheduled time, not event count; default to Intensity only once the heatmap feature is delivered, with local persistent selection of Intensity, Calendar dots, or Both. Curated tonal variations of each monthly Wada-derived palette, separate light/dark roles, no permanent traffic-light gradient. Preserve independent today outline, selected-date fill, provider event colors in day detail, accessible busy duration and coverage semantics, and Month-only artwork. Exact band boundaries, selected-date heat placement, dot identity/overflow and legend layout remain under review. Existing M4-09/1.0 allocation retained; MVP colored-dot display before heatmap delivery, no premature settings. No implementation authorization.
+
+Review [MONTH_INTENSITY_DETAIL_STUDY.md](MONTH_INTENSITY_DETAIL_STUDY.md) for fixed busy-hour bands, separate selection and heat layers, compact legend and optional selected-day duration detail. No changes to approved Month panel anchors or artwork scope.
