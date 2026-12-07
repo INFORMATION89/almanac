@@ -94,3 +94,5 @@ D257: verify square-only Editorial date bounds/launcher fallback with no stretch
 D258–D260: verify complete visible agenda rows, exact additional-event counts only with known coverage, privacy-safe overflow, chronological reading order and no scroll requirement. Review date redundancy, selected-day context and date navigation with actual launcher layouts; S2 secondary region remains open, no tests run.
 
 D261–D263: verify compact selected-date navigation, privacy/coverage of contextual and Month modules, accessible date grid, same-type fallback on resize, and if world clocks are authorized later, DST/day rollover/zone selection, current-time correctness, native rendering/refresh, accessibility and no extra permissions/network/polling. No tests run.
+
+D264–D268: verify nested S2 selection persistence, heading-free contextual copy and accessible identity, grid-date local update with app date/filter isolation, correct event detail entry, both clock formats and optional matching digital time below analog, DST/rollover, readability, native refresh/fallback and no polling or unnecessary permissions. No tests run.
