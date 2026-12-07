@@ -32,3 +32,6 @@ Provider references: [Google Events](https://developers.google.com/workspace/cal
 
 ## Avoid
 Mandatory accounts beyond calendar provider, custom booking servers, automatic AI scheduling, chat/task system duplication, excessive view modes or configuration, custom routing infrastructure. Maintain two main views and offline-first design. User comments and store descriptions are hypotheses for usability tests, not verified performance claims. Freeze detailed acceptance criteria before implementation; no code or dependency pins during M0.
+
+## Month intensity reference follow-up (2026-12-07)
+Owner requests color intensity for busy dates. See MONTH_EVENT_DENSITY_STUDY.md for official Timepage, BusyCal and Fantastical findings, candidate hybrid with dots and union busy-time scoring; no additional feature or implementation authorization.

@@ -228,3 +228,7 @@ Next review: [MONTH_DATE_INDICATOR_STUDY.md](MONTH_DATE_INDICATOR_STUDY.md), dis
 D216 (session 17, 2026-12-07): owner selects Month date indicator A. Today uses a thin circular outline; the selected date uses a filled native-compatible curated monthly shape in the monthly primary/on-primary roles. When both are the same date, preserve an independently visible outer outline around the fill, with sufficient separation and contrast, rather than concealing either state. Semantics independently announce today and selected. Stable date-cell geometry, hit targets, event-indicator row and seven-column grid; honor week-start override, optional week numbers, RTL, large text, reduced motion and artwork contrast/fallback. Exact shape presets, dimensions and outline tokens pending. No implementation authorization.
 
 Next review: [MONTH_EVENT_DENSITY_STUDY.md](MONTH_EVENT_DENSITY_STUDY.md). Calendar-presence vs event-occurrence dots and dense-day overflow remain open; reconcile D021 and EVENT_COLORS.md only after owner choice. No artwork treatment finalized.
+
+## Session 18 intensity exploration
+
+Owner requests a day-level color intensity indicator. See MONTH_EVENT_DENSITY_STUDY.md for comparison with Timepage, BusyCal and Fantastical and a proposed Wada-derived tonal scale. Keep today and selection independent, artwork contrast and calendar colors intact. Exact metric, visual layer, dots/overflow and display preference remain open. No implementation.
