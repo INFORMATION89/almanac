@@ -1,6 +1,6 @@
 # Device-first development proposal
 
-2026-12-07 — D304 pauses visual sessions. Proposed staging only; no implementation permission.
+2026-12-07 — D304 pauses visual sessions. Staged M1 approved by D305; later slice planning only. Historical proposal follows.
 
 1. Owner approves a revised staged M0 freeze and merges the approved planning baseline (PR #1). All seven OD decisions are recorded; P06/P08 unresolved visual refinements remain deferred rather than silently signed off. Freeze M1 only initially; do not require a final art catalog to evaluate a debug foundation build.
 2. Execute existing M1-01 through M1-05 with dependency, licensing, ABI, encrypted storage, key lifecycle, reproducibility and test gates intact. Produce a minimal private debug build as part of Android boundary evidence, launch it on the owner's phone and record actual successful startup, Rust boundary and store proof. A foundation diagnostic is not the working calendar product. No release signing or Google credentials needed for fixture-only debug APK; actual install method and device compatibility require verification.
@@ -10,3 +10,7 @@
 
 ## Approval boundary
 Recommended next owner action: approve staged M1 foundation only with deferred nonblocking visual refinement; authorize separate early-device slice planning, not its implementation, and approve PR #1 merge separately. Until then all 42 packages remain NOT STARTED/BLOCKED. No code, CI, provider setup, dependency changes, credentials, builds or release actions performed. This proposal does not automatically amend the implementation graph.
+
+## Approval — D305
+D305 (owner approval, 2026-12-07): approve staged M1 foundation development and device-first sequencing following the verified merge of planning PR #1 into main (1b8d087becfeec116a3ff2a20cab5615c6ebd2cf). The M1-01 through M1-05 work packages are authorized subject to their existing prerequisites, task briefs, dependency, security/licensing, verification and merge gates. Deferred P06/P08 artwork, typography tokens, motion refinements and widget design do not block M1. This is not a full MVP freeze or authorization for M2–M7, M3-01 production visual acceptance, real provider calls, release signing/registration, publication or paid services. Prepare a separate early functional fixture-only phone slice with explicit dependency and acceptance criteria for owner review; do not implement that slice or reorder existing M2/M3 packages until its task brief is accepted. Preserve all confirmed requirements; resume speculative visual refinement only after a meaningful working calendar runs on the owner's phone. The M1 diagnostic APK is a foundation proof, not a complete calendar. No application work or checks have been performed in this approval-recording change.
+See [M1_HANDOFF.md](M1_HANDOFF.md).
