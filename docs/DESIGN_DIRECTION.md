@@ -273,3 +273,8 @@ D232 (session 23 clarification, 2026-12-07): owner supplies a carousel reference
 ## Session 24 contextual paragraph proposal
 
 See [CONTEXTUAL_COPY_STUDY.md](CONTEXTUAL_COPY_STUDY.md). Preserve D168/D192–D196/D206/D215/D230, default Adaptive, same-family emphasis, direct conversational localized scheduling facts and no standalone summary card, extra help icons or artwork on Schedule. Owner review pending on tomorrow trigger, meaningful gap threshold and fact priority; actual template/typography validation later. No implementation authorization.
+
+## Session 24 confirmation
+
+D233–D235 (session 24, 2026-12-07): introduce tomorrow facts when only the final eligible timed event remains or the last scheduled timed end is within the next two hours. At finished-day state prioritize tomorrow, without changing selected date. Meaningful gaps are at least 60 elapsed minutes between merged occupied intervals, not day-edge gaps. Respect visibility, availability, coverage and civil-day/zone semantics. Owner selects upcoming commitments first with additional context when useful, and requests a side-by-side comparison with the richer editorial overview; this selection stands unless owner revises it. No colons or semicolons as sentence punctuation in generated paragraph templates; prefer natural sentences. Preserve locale/user clock formatting (e.g. 14:00) and literal authorized names rather than stripping their punctuation; this is a formatting interpretation, not a change to the time preference. Compact/Adaptive/Detailed remain unchanged. No implementation authorization.
+The two copy styles are compared in CONTEXTUAL_COPY_STUDY.md; no final text or typography tokens frozen.

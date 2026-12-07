@@ -70,3 +70,5 @@ Session 22 (D227–D230): verify selected cell suppresses heat backing and resto
 Session 23 (D231): verify horizontal browse vs downward expansion, tap/accessibility equivalent, reverse/interrupt/collapse, selected identity/draft preservation, visible swatch continuity and nonvisible fallback, full provider palette access, large text, focus, RTL, reduced motion, gesture arbitration with editor/grid scrolling and frame pacing. No tests run.
 
 D232: verify equal swatch sizing independently of selected state and carousel position. Exact animation, handle and layout validation deferred until owner reviews the motion exploration. No tests run.
+
+Session 24 (D233–D235): verify exactly 60-minute vs shorter between-interval gaps, overlap union, day-edge exclusion, final remaining timed event, exact two-hour trigger, finished-day priority and selection unchanged, partial/stale coverage, time-zone/DST and visibility changes. Verify EN/ES template prose avoids colon/semicolon punctuation without modifying localized clocks or literal names; maintain semantic emphasis, detail modes and coverage warnings. No tests run.
