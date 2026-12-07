@@ -13,3 +13,6 @@ Met open access policy: https://www.metmuseum.org/hubs/open-access . Palette IDs
 
 ## Owner review
 Compare original references; choose which to study further and preferred treatment directions, with more than one treatment allowed per reference. Prefer transformed works overall per D209, but allow original where suitable. Use actual rights-reviewed source and non-AI transformations in a later explicitly requested design comparison, not production code. A1/A2/A3 retained and artwork-adaptive contrast confirmed. A future comparison should keep the source/crop constant while comparing duotone, ordered dither and halftone where appropriate; preserve recognizable work, test calendar readability and verify actual image resolution, rights/credit, asset hash, crop and processing before adoption. No artificial claims of real transformed specimens. Continue with additional institutions and cultural/period diversity in subsequent review; other shortlist entries remain preliminary. No code, assets, builds, CI or implementation authorized.
+
+## Deferred by owner — D304
+Session 42 is paused, not approved. Resume real artwork review after a working Almanac calendar runs on the owner's physical phone. No catalog or treatment selection inferred.

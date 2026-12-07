@@ -66,3 +66,8 @@ Critical path: M1 foundation -> M2 correctness (M2-09 needs O-02/O-03) -> M3 MVP
 
 ## Taskboard
 All 42 work packages remain not started and blocked; owner selected extended M0 planning, see EXTENDED_PLANNING.md. First candidate after approved freeze and merged baseline: M1-01 only. Owner and agents may continue documentation/preflight research before freeze without code or CI. Use statuses NOT STARTED, READY, IN PROGRESS, BLOCKED, REVIEW, DONE (DONE only after accepted evidence and merge/owner gate). Do not infer completion from task title or PR creation. Track PR and test evidence as work progresses.
+
+## Device-first review sequence (D304)
+
+D304 (owner direction, 2026-12-07): suspend further speculative visual design sessions until a working Almanac product is running on the owner's physical Android phone. Preserve all confirmed design decisions and retain unapproved candidates, including session 42 artwork review, as deferred rather than approved or discarded. Prioritize readiness for a device-first development milestone and defer optional design refinements until hands-on feedback. This changes the review sequence, not the approved product scope, license, privacy/security/quality requirements or release gates. The owner has not explicitly authorized a freeze, merge, implementation, dependency changes, CI or live provider access in this turn; those gates remain in force. Prepare a staged execution proposal for explicit approval.
+See DEVICE_FIRST_PLAN.md for proposed staging. Existing task dependencies and gates remain binding until explicitly revised; all 42 packages remain blocked.

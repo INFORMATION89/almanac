@@ -1,6 +1,6 @@
 # Handoff — 2026-12-05 (final M0 technical planning audit)
 
-**State:** M0 planning. No application code, prototypes, dependencies, CI, credentials or provider calls. Freeze NOT approved; owner chose continued planning (D139). All 42 implementation packages are NOT STARTED / BLOCKED. Work happens on branch `docs/m0-preplan` (PR #1); do not merge.
+**State:** M0 planning; further visual design paused by owner (D304). No application code, prototypes, dependencies, CI, credentials or provider calls. Freeze NOT approved; owner chose continued planning (D139). All 42 implementation packages are NOT STARTED / BLOCKED. Work happens on branch `docs/m0-preplan` (PR #1); do not merge.
 
 **Product decisions:** Blocks 01–16 confirmed (summary in docs/PREPLAN.md, log in docs/DECISIONS.md D001–D143). Block 17: continued planning.
 
@@ -91,7 +91,7 @@ Reference review correction: all three owner images were visually inspected from
 
 **Session 41:** D302–D303 (session 41, 2026-12-07): owner retains A1 Full-bleed field, A2 Contrast-led field and A3 Graphic field for further Month artwork refinement. Contrast protection adapts to the artwork within curated limits rather than imposing one fixed opacity/treatment; verify readable calendar/header/selection/indicators and translucent panel contrast, including dark/light, crop and panel anchors, with stronger protection or opaque fallback where needed. No fixed scrim, mask, treatment strength or one-to-one art/palette assignment approved. Artwork remains Month-only and continuous across panel anchors; no Schedule/widget artwork. Owner requests real artwork review next. Retain previous library-first hybrid treatment direction, curated compatible Wada pairings, independent procedural entries and rights/provenance gates. No implementation authorization.
 
-**Next:** session 42 actual artwork reference and treatment review (docs/MONTH_ARTWORK_REFERENCE_STUDY.md), then remaining catalog/visual tokens and unresolved widget capability/delivery gates including M3 intensity sequencing. F1/F3 carousel choice remains open for native-first review. No implementation or empirical work until explicit authorization.
+**Next:** device-first staged freeze review (docs/DEVICE_FIRST_PLAN.md). Session 42 artwork and all further visual refinement are deferred until a working calendar product runs on the owner's physical Android phone. Preserve confirmed decisions; no implementation/merge/CI/provider authorization yet.
 
 **Motion review (D204–D205):** [docs/MOTION_REUSE.md](docs/MOTION_REUSE.md) records portable interaction principles and native-first verification. Motion-UI framework development is frozen; no adoption or routine upstream work. Keep application-owned specialized behavior, verify maintained library gaps, and extract only after two actual use cases plus owner approval. Session 14 direction confirmed; artwork reference review pending; no implementation authorized.
 

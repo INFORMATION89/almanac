@@ -126,3 +126,8 @@ D198–D200: actual Wada combinations and approved editorial direction; WADA_PAL
 
 ## 22. Session 12 confirmation and shared design-language handoff
 D201–D203 confirm Wada/curation/provenance approach, SHARED_DESIGN_LANGUAGE.md portable baseline for eventual Commonplace review; no shared library or other repo mutation. Additional public-domain-labeled NGA shortlist, typography/material specimens pending. Final 13–20 assets, rights/contrast, token/geometry approval and explicit freeze remain open.
+
+## Owner direction — device-first review (D304)
+
+D304 (owner direction, 2026-12-07): suspend further speculative visual design sessions until a working Almanac product is running on the owner's physical Android phone. Preserve all confirmed design decisions and retain unapproved candidates, including session 42 artwork review, as deferred rather than approved or discarded. Prioritize readiness for a device-first development milestone and defer optional design refinements until hands-on feedback. This changes the review sequence, not the approved product scope, license, privacy/security/quality requirements or release gates. The owner has not explicitly authorized a freeze, merge, implementation, dependency changes, CI or live provider access in this turn; those gates remain in force. Prepare a staged execution proposal for explicit approval.
+See [DEVICE_FIRST_PLAN.md](DEVICE_FIRST_PLAN.md) for a proposed staged freeze, M1 proof and early phone slice. The prior staged freeze prerequisite for fully approved P06 specimens would need explicit owner revision for this route. No freeze approved.
