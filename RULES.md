@@ -1,6 +1,6 @@
 # Development rules
 
-- Planning freeze: no application code, architecture scaffolding, dependency installation, CI setup or technical spikes until the owner approves the frozen MVP specification. Research first.
+- Planning freeze: only explicitly approved staged packages may execute. D305 authorizes M1-01 through M1-05 subject to their gates; all other implementation remains blocked until separately authorized. Research first.
 - Maintainability: prefer standard platform APIs and maintained libraries. Do not reinvent existing systems, add speculative abstractions or hardcode configuration, UI values, localization or business limits. Use platform design tokens and resource conventions; explain justified constants.
 - Native, offline-first, provider-neutral core; no mandatory servers, no in-app generative AI. Integrations are optional. Preserve offline edits and account isolation.
 - Security: least privilege, secure platform credential storage, no embedded secrets or real user data in tests/logs. Review dependency licenses and security. Do not circumvent platform notification policies.
@@ -36,3 +36,6 @@ The owner delegates routine technical planning decisions to agents when the logi
 
 ## Self-explanatory UI (D230)
 Prefer clear visual hierarchy and familiar affordances. Do not add pervasive explanation labels, info buttons or onboarding prompts to compensate for ambiguous design; preserve accessible semantics, meaningful control labels and necessary contextual disclosures. Optional details only when useful. No change to privacy, error reporting or accessibility gates.
+
+## Current authorization
+D305 (owner approval, 2026-12-07): approve staged M1 foundation development and device-first sequencing following the verified merge of planning PR #1 into main (1b8d087becfeec116a3ff2a20cab5615c6ebd2cf). The M1-01 through M1-05 work packages are authorized subject to their existing prerequisites, task briefs, dependency, security/licensing, verification and merge gates. Deferred P06/P08 artwork, typography tokens, motion refinements and widget design do not block M1. This is not a full MVP freeze or authorization for M2–M7, M3-01 production visual acceptance, real provider calls, release signing/registration, publication or paid services. Prepare a separate early functional fixture-only phone slice with explicit dependency and acceptance criteria for owner review; do not implement that slice or reorder existing M2/M3 packages until its task brief is accepted. Preserve all confirmed requirements; resume speculative visual refinement only after a meaningful working calendar runs on the owner's phone. The M1 diagnostic APK is a foundation proof, not a complete calendar. No application work or checks have been performed in this approval-recording change.
