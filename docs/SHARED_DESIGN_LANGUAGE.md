@@ -48,3 +48,8 @@ The generalizable rule is a dominant editorial display element with adjacent com
 
 ## Session 22 self-explanatory design principle (D230)
 Use recognizable affordances, meaningful labels and coherent hierarchy; avoid adding explainer text, info icons or tutorials to every element. Preserve accessible names, necessary error/privacy/coverage explanations and justified optional details. Almanac-specific heatmap layering is not a Commonplace requirement.
+
+## Session 25 editorial rhythm principle
+
+D237–D239 (session 25, 2026-12-07): approve open editorial spacing rhythm, with additional negative space around the date and contextual paragraph while keeping functional event-card padding, timeline spacing, toolbar and touch targets stable. Schedule weekday uses expressive Archivo alongside the dominant day numeral; month/year metadata remains compact Roboto Flex. Contextual paragraph uses selective bold Roboto Flex emphasis, not color-only distinction or a second headline. Preserve D206/D207/D215/D236, no artwork on Schedule, large-text reflow, localization and native-first components. Earlier compact editorial rhythm and Roboto Flex weekday options are not the baseline. Exact dp/sp values, font axes/weights, font assets and motion values remain unapproved. No implementation authorization.
+For future Commonplace review, reuse the distinction between open editorial rhythm and stable functional spacing and bold same-family emphasis. Almanac date-specific typography is not a mandated Commonplace composition.

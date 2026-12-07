@@ -74,3 +74,5 @@ D232: verify equal swatch sizing independently of selected state and carousel po
 Session 24 (D233–D235): verify exactly 60-minute vs shorter between-interval gaps, overlap union, day-edge exclusion, final remaining timed event, exact two-hour trigger, finished-day priority and selection unchanged, partial/stale coverage, time-zone/DST and visibility changes. Verify EN/ES template prose avoids colon/semicolon punctuation without modifying localized clocks or literal names; maintain semantic emphasis, detail modes and coverage warnings. No tests run.
 
 D236: verify editorial overview across day states and detail preferences, relevant occasions and scheduled span/count, remaining commitments, gap accuracy, no filler or false attendance/availability claims, EN/ES and coverage qualification. Earlier upcoming-first preference superseded. No tests run.
+
+Session 25 (D237–D239): verify open editorial gaps with unchanged functional spacing, Archivo weekday/day numeral, compact Roboto Flex metadata and bold same-family summary emphasis in EN/ES, narrow/large-text layouts and light/dark appearances. Actual fonts/metrics and collapsed header remain pending. No tests run.
