@@ -14,3 +14,8 @@ Keep prior approved transformed-art preference and library-first hybrid directio
 
 ## Owner review
 Select placement candidate(s) for refinement; decide whether contrast protection is artwork-adaptive within curated bounds or a consistent base with conditional stronger fallback (both must meet accessible contrast). Decide whether to review actual reference art next or continue other visual tokens while art remains open. No change to approved in-app Month panel behavior, intensity semantics, catalog rights or release scope. No code, assets, dependencies, CI, builds or tests authorized.
+
+## Session 41 confirmation
+
+D302–D303 (session 41, 2026-12-07): owner retains A1 Full-bleed field, A2 Contrast-led field and A3 Graphic field for further Month artwork refinement. Contrast protection adapts to the artwork within curated limits rather than imposing one fixed opacity/treatment; verify readable calendar/header/selection/indicators and translucent panel contrast, including dark/light, crop and panel anchors, with stronger protection or opaque fallback where needed. No fixed scrim, mask, treatment strength or one-to-one art/palette assignment approved. Artwork remains Month-only and continuous across panel anchors; no Schedule/widget artwork. Owner requests real artwork review next. Retain previous library-first hybrid treatment direction, curated compatible Wada pairings, independent procedural entries and rights/provenance gates. No implementation authorization.
+See [MONTH_ARTWORK_REFERENCE_STUDY.md](MONTH_ARTWORK_REFERENCE_STUDY.md) for actual source references and proposed treatments.

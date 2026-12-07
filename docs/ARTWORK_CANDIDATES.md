@@ -35,3 +35,5 @@ Seven additional museum records (14 real works total, within the 13–20 curatio
 | Textile fragment (Pre-Columbian, c. 900 A.D.) | CMA, https://www.clevelandart.org/art/1992.367 (open access) | Geometric textile crop, halftone; 308 or 338; review cultural context |
 
 All candidates are for Month artwork only at this stage; independent procedural entries are separate from the real artwork count. No final treatment, image asset, source download or legal clearance. Await owner visual references before selecting compositions. 
+
+Session 42: exact four original Met records (697702, 823652, 362798, 36491) reopened 2026-12-07; all explicitly mark images Public Domain. See MONTH_ARTWORK_REFERENCE_STUDY.md for credits and candidate treatment comparisons. No asset acquisition or clearance of other entries; 14-work shortlist unchanged.
