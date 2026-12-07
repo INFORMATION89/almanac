@@ -102,3 +102,5 @@ D269–D272: verify M1 default, M1/M3 open-date action, M2 widget-local date int
 D273–D276: verify P3 default/P1–P3 choice persistence, duration-first and explicitly remaining percentage, consistent matrix/bar/text snapshots, quantization and accurate native refresh/fallback, overlap +N, tomorrow next-event plus additional-event count with complete coverage, no bogus progress in upcoming/finished states, redaction and resize. No tests run.
 
 D277–D280: verify C1 default, all three retained compositions, natural localized date context, automatic complete-sentence density adaptation, redaction and coverage at small/large bounds, same-family selective bold and no redundant heading/date or duplicate C3 timing. Verify style preference restoration, supported complementary context, font and native host rendering. No tests run.
+
+D281–D284: verify two-step draft preservation and cancel/save, per-instance appearance with Wada/Solid defaults, redaction, capability-dependent background fallback, shared editing paths, restored/deleted widget IDs and native launcher lifecycle; test no unsupported actions or private preview content. No tests run.
