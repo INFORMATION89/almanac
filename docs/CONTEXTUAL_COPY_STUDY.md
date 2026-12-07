@@ -33,12 +33,16 @@ D233–D235 (session 24, 2026-12-07): introduce tomorrow facts when only the fin
 
 Same synthetic facts for both options. Today is Monday at 11 AM; one timed event ended at 10 AM; two remain, an online meeting 2–3 PM and studio review 4–5 PM. There is a four-hour gap between 10 AM and 2 PM and a one-hour gap between the two remaining events. Today is also Maya's birthday (authorized visible occasion). Complete visible-calendar coverage. No claim about personal availability.
 
-**A — Upcoming commitments first (owner selected)**
+**A — Upcoming commitments first (superseded)**
 - EN: You have **2 events left** today. Your next is an online meeting at **2 PM**. It's also Maya's birthday.
 - ES: Te quedan **2 eventos** hoy. El siguiente es una reunión en línea a las **2 de la tarde**. También es el cumpleaños de Maya.
 
-**B — Richer editorial overview**
+**B — Richer editorial overview (owner selected)**
 - EN: It's Maya's birthday today. You have **3 scheduled events**, spanning 9 AM to 5 PM. Two remain, with a **one-hour gap** between your afternoon commitments.
 - ES: Hoy es el cumpleaños de Maya. Tienes **3 eventos programados**, de 9 de la mañana a 5 de la tarde. Te quedan dos, con **una hora de intervalo** entre los eventos de la tarde.
 
 Both use the same supported facts and can adapt to detail preference. A prioritizes the next commitment and B gives a wider view of the day. No mandatory extra clause, greeting or standalone summary card. Examples are proposed localized wording, not frozen strings. Clarification: the ended morning event began at 9 AM. The current schedule gap is not described as guaranteed availability. Preserve actual user clock preferences when rendering. The owner may revise the selected emphasis after this comparison. Next visual review after feedback: remaining typography/spacing/shape specimens, without assuming artwork or picker motion approval.
+
+## Owner revision
+
+D236 (session 24 follow-up, 2026-12-07): owner changes contextual paragraph direction to B, the richer editorial overview, superseding D235's upcoming-commitments-first ordering only. Compose a natural localized overview of relevant occasions, overall scheduled span/count, remaining commitments and meaningful gaps as supported and useful; vary the lead according to the day state, not a fixed birthday-first formula. Next-event timing can still be included when useful. Adaptive remains default; Compact prioritizes the most useful supported facts and Detailed adds context without filler. Finished-day tomorrow priority, final-event/two-hour trigger, >=60-minute gap rule, no colon/semicolon prose punctuation, coverage and privacy safeguards, deterministic local EN/ES templates, and Roboto Flex selective emphasis remain binding. Exact strings remain illustrative. No implementation authorization.

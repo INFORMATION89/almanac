@@ -72,3 +72,5 @@ Session 23 (D231): verify horizontal browse vs downward expansion, tap/accessibi
 D232: verify equal swatch sizing independently of selected state and carousel position. Exact animation, handle and layout validation deferred until owner reviews the motion exploration. No tests run.
 
 Session 24 (D233–D235): verify exactly 60-minute vs shorter between-interval gaps, overlap union, day-edge exclusion, final remaining timed event, exact two-hour trigger, finished-day priority and selection unchanged, partial/stale coverage, time-zone/DST and visibility changes. Verify EN/ES template prose avoids colon/semicolon punctuation without modifying localized clocks or literal names; maintain semantic emphasis, detail modes and coverage warnings. No tests run.
+
+D236: verify editorial overview across day states and detail preferences, relevant occasions and scheduled span/count, remaining commitments, gap accuracy, no filler or false attendance/availability claims, EN/ES and coverage qualification. Earlier upcoming-first preference superseded. No tests run.
