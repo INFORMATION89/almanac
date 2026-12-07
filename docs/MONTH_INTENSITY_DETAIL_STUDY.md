@@ -23,3 +23,9 @@ Dots-only and Both retain unresolved calendar-presence vs occurrence dots questi
 ## Validation
 
 Confirm range boundaries, overlapping events, all-day, midnight crossing, recurrence, DST, timezone change, filtered calendars, coverage unknown/partial/stale, selected/today combination, switching modes with selected date unchanged, persisted setting, contrast on art/light/dark, large text, RTL, week numbers, accessible legend and per-day duration. Exact shape geometry, legend placement, mode control placement, thresholds and dot capacity require specimen review. No tests run, no implementation authorization.
+
+## Session 19 confirmations
+
+D220–D222 (session 19, 2026-12-07): fixed elapsed-time bands 0, >0–2h, >2–4h, >4–6h, >6h; exact 2/4/6h in lower band; busy all-day occupies actual civil day, missing coverage is not zero. Tonal rounded day-cell backing remains visible around filled selection, with independent today outline. Selected-day panel shows total occupied scheduled time; owner wants a more creative visual presentation, potentially incorporating a strip, so exact presentation remains open. Dot modes (including pre-heatmap MVP) use one dot per distinct visible calendar with eligible occurrences, effective calendar display color, not event-label color or RGB deduplication. Event cards retain individual event colors and independent calendar identity. Overflow counts additional calendars, not events; precise capacity/order and legend placement remain pending. No implementation authorization.
+
+Next: [SELECTED_DAY_TIME_STUDY.md](SELECTED_DAY_TIME_STUDY.md) for occupied-time header concepts.

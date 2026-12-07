@@ -321,6 +321,11 @@ D217 Confirm Month intensity from total occupied scheduled time; merge overlappi
 D218 Confirm Intensity only default when heatmap delivered; allow persistent switching between Intensity, Calendar dots and Both. Existing M4-09/1.0 timing retained; no change to MVP scope.
 D219 Confirm tonal intensity derived from current Wada palette, separate light/dark roles. Preserve today/selection and calendar identity. Exact thresholds, geometry, dots semantics and legend still open. No implementation authorization.
 
+## 2026-12-07 — P06/P08 session 19
+D220 Confirm fixed two-hour occupied-time bands with darkest >6h and distinct known-zero/unknown coverage; tonal cell backing remains visible around selected fill and independent today outline.
+D221 Confirm selected-day total occupied time; owner requests a more creative visual presentation, possibly a strip. Exact graphic remains open.
+D222 Confirm one dot per distinct visible calendar, effective calendar display color, not per-event or event-label color. Overflow capacity/order and legend remain pending. No implementation authorization.
+
 ## Open
 All OD-01…OD-07 decisions recorded; P06/P08 design collaboration, actual setup/registration and name clearance still pending (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
