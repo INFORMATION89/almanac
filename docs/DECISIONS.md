@@ -367,6 +367,12 @@ D243 Confirm broad curated geometric and organic monthly shape families using su
 D244 Confirm compatible role-specific variants from the same monthly shape family, not identical stretched silhouettes.
 D245 Confirm typography-led Schedule with no additional decorative shapes; native functional shapes remain. Exact presets, dimensions and masks remain pending. No implementation authorization.
 
+## 2026-12-07 — P06/P08 session 28
+D246 Confirm typography-led default date widget; retain compatible selectable compositions.
+D247 Confirm automatic compatible resize within the same widget type, retaining explicit style preference.
+D248 Confirm neutral widget agenda rows with permitted calendar-color accents; in-app solid colored cards unchanged.
+D249 Require direct access to full Almanac calendar after a widget event opens; no isolated detail trap. Exact route/affordance pending. Defer further widget styling until owner references arrive. No implementation authorization.
+
 ## Open
 All OD-01…OD-07 decisions recorded; P06/P08 design collaboration, actual setup/registration and name clearance still pending (FREEZE_REVIEW.md §5); empirical gates (FREEZE_REVIEW.md §4). Earlier list below kept for history; most items are now specified in the documents named in D141–D151.
 Remaining design details and gesture validation, editor edge cases, provider limits, detailed sync contract and verification, detailed recurrence/time-zone contracts and verification, notification permissions and automatic Live Updates eligibility/selection semantics, widget and directions API verification, contextual summary details and moodboard review, privacy, architecture contracts, dependency versions, testing budgets, release scope. See PREPLAN.md for blocks and CALENDAR_RESEARCH.md for accepted and deferred feature candidates; DESIGN_DIRECTION.md for pending visual decisions. No proposed decision becomes accepted until confirmed or delegated within approved constraints.
