@@ -110,3 +110,5 @@ D285–D289: verify carousel intrinsic aspect ratios, selected/focused state, na
 D290–D293: verify finite carousel, centered draft selection, focused name only and absence of visible selector chrome, accessible navigation/selection and reduced motion, no premature commit, native geometry/preview fit and F1/F3 feasibility. No tests run.
 
 D294–D297: verify E1 explicit tap selection versus scroll, equal apparent sizes, check-only selection with contrast and accessible state, single selected-color label, provider palette completeness/unknown identity and reset, draft save/cancel, in-place expansion, gesture arbitration, reduced motion and native feasibility. No tests run.
+
+D298–D301: verify layered rail appearance may vary apparent swatch sizes while expanded grid cells remain equal; transition converges to uniform grid and reverses without lost selection or duplicated IDs, accessible targets/checks, handle gesture/tap, interruption, reduced motion and explicit draft/save behavior. Supersedes prior collapsed-rail size-equality checks. No tests run.
