@@ -29,3 +29,5 @@ Calendar-presence dots use effective calendar display color, even when individua
 
 ## Session 23 color-picker review
 See EVENT_COLOR_PICKER_STUDY.md for design-only expanded swatch strip vs full grid proposals, based on the previously documented owner reference. Existing provider and permission contracts remain binding. No implementation authorization.
+
+Session 23 (D231): animated Cover Flow-inspired carousel expands downward into full grid via gesture/handle, not All colors text. Same authorized palette, selection identity, draft and permission gates. See EVENT_COLOR_PICKER_STUDY.md.

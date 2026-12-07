@@ -44,3 +44,7 @@ After explicit freeze/implementation authorization, evaluate native APIs at actu
 ## Verification gates
 
 Before accepting an interaction: rapid taps/retargeting, reversal while opening/closing, drag takeover during settle, momentum handoff, nested scrolling at boundaries, header/panel/pager arbitration (history reveal before previous-day paging), interrupted back, source removed or resized, event updates during motion, day rollover without stealing focus, reduced motion, TalkBack/focus, text scaling/RTL, and frame pacing/performance on real Android devices. Verify the existing agreed interaction behavior rather than introduce new visual effects. Use focused tests and one coherent CI batch later; exact tokens, performance budgets, dependencies and device results are pending. No code or tests run at M0.
+
+## Event color picker motion (D231)
+
+Native Material carousel and Compose anchored expansion/shared-bounds candidates; no Motion-UI dependency. See EVENT_COLOR_PICKER_STUDY.md for gesture ownership, visible swatch identity continuity, interruption, limitations and later verification. No implementation authorized.
