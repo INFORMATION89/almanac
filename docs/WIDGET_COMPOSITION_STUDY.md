@@ -1,0 +1,20 @@
+# Widget editorial composition — session 28 proposal
+
+2026-12-07 · M0/P06/P08 · Design only. Refines D195, D206–D211, D212–D214 and D243–D245, not new widget features. PLATFORM_INTEGRATIONS.md §4 and existing widget privacy/refresh/navigation contracts remain authoritative. Six widgets are 1.0/M4-05 scope. No widget catalog artwork, live backdrop blur, custom launcher framework, palette override or additional widget type.
+
+## Editorial date widget
+A — Type-led (recommended initial composition): dominant Archivo day numeral, weekday/month metadata, monthly accent and optionally one small compatible internal shape, with negative space. Compact formats keep the most important date elements; larger formats give the numeral and shape more breathing room.
+B — Shape-led: same date identity, dominant internal monthly shape as a colored surface around the numeral; weekday and month metadata remain readable, shape never becomes an implied control. Both may be selectable when compatible with actual launcher size. Respect launcher outer clipping and preserve date readability. Editorial font support is unverified; existing fallback order applies, functional text remains accessible.
+
+## Daily and next-event widgets
+Propose content-first resizing: smallest compatible sizes show one upcoming/ongoing event with its permitted timing; larger next-event sizes add permitted metadata; daily widget adds additional complete event rows within available space and preserves approved previous/next/today controls where compatible. No artificial filler, truncated essential labels or hidden navigation. Calendar identity remains independent of monthly accent; keep native role-based functional containers. On resize, use a compatible layout of the selected widget type and composition, do not silently turn a Daily widget into a Next event widget. A compact Daily may show one row and continuation count if coverage supports it. When scope is incomplete qualify counts. Compare an automatic compatible reflow vs forcing users to choose layouts manually on every resize; recommended automatic with persistent explicit style preference and reversible fallback if the chosen composition is unavailable at the new size.
+
+## Privacy-aware information hierarchy
+Default time-only as approved D195: display generic event label, time, duration/count if permitted, but no title, occasion classification, location or other private details in pixels, semantics or cache. No new privacy exceptions for decorative graphic or color. Use existing redaction contract including hidden level and full detail by explicit choice. Avoid redundant explanatory text. No implication of free time, actual attendance or completion. Never let decorative shapes obscure functional controls.
+ 
+## Proposed decisions
+- Default editorial date composition: type-led or shape-led; preserve the other as a selectable compatible composition where feasible.
+- Widget resize policy: automatically adapt content/layout within same widget type and keep explicit preference, or manual layout selection only.
+- Agenda visual treatment: compact fully colored event surfaces with privacy-safe identity cues where allowed, or restrained neutral rows with permitted calendar-color accents. Both follow redaction, actual provider color contracts and contrast. At default time-only use neutral fallback wherever a color would disclose hidden calendar/occasion identity; verify against approved privacy rules rather than creating a new exception.
+
+Illustrative specimen palette and geometry only. No exact launcher grid dimensions, typography tokens, supported size thresholds, font rendering, component availability or performance claim. Existing M4-05 verification must include redaction, resize/rotation, launcher differences, 200% text, contrast, accessibility, independent filters, stale/offline coverage and refresh accuracy. Progress and Month widget specimens follow in separate review. No code, assets, builds, CI, dependencies, freeze or implementation authorization.

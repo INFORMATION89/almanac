@@ -73,3 +73,8 @@ Session 10 D195 confirms multiple selectable editorial compositions per compatib
 ## Session 14 widget artwork scope (D210)
 
 Widgets retain editorial date, palette, typography and decorative native or procedural shape framing, but no catalog artwork or artwork renditions in current scope; do not fetch, cache or deliver art bitmaps for widgets. Earlier artwork-enabled widget examples are deferred until an explicit owner review. Preserve existing privacy, content and OS refresh contracts.
+
+## Session 27 shape relationship and session 28 proposal
+
+D243–D245 (session 27, 2026-12-07): approve a broad curated pool of geometric and organic monthly shape families from supported native presets; use role-compatible variants from the same monthly family rather than stretching an identical silhouette across surfaces. Keep Schedule typography-led with no additional decorative shapes. Native functional shapes and event cards, swatch dimensions, stable date-cell footprint and independent today outline remain consistent. Editorial variation is limited to approved roles such as selected Month date, internal widget compositions and future approved Month artwork masks; respect launcher-owned outer bounds. Selected-date fill replaces heat backing (D229), with independent dot modes. Preserve monthly deterministic identity, Month-only artwork, accessible contrast/fit and reduced motion. No exact preset catalog, dimensions, paths, artwork mask, dependency or implementation approved.
+See WIDGET_COMPOSITION_STUDY.md for proposed default date composition, resize policy and agenda row treatment. Existing redaction, type, refresh and navigation rules remain unchanged; no device proof.

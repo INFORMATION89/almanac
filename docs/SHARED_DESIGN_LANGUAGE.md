@@ -55,3 +55,5 @@ D237–D239 (session 25, 2026-12-07): approve open editorial spacing rhythm, wit
 For future Commonplace review, reuse the distinction between open editorial rhythm and stable functional spacing and bold same-family emphasis. Almanac date-specific typography is not a mandated Commonplace composition.
 
 Session 26 (D240–D242): preserve editorial hierarchy when display collapses into compact functional navigation; allow restrained display variation only within stable accessible bounds. Calendar date-strip composition is Almanac-specific. No shared code or numeric tokens.
+
+Session 27 (D243–D245): use consistent functional geometry alongside a curated editorial shape family with role-compatible variants. Almanac's monthly rotation and typography-led Schedule constraints are app-specific; no mandate for Commonplace or shared implementation.

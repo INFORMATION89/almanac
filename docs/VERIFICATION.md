@@ -78,3 +78,5 @@ D236: verify editorial overview across day states and detail preferences, releva
 Session 25 (D237–D239): verify open editorial gaps with unchanged functional spacing, Archivo weekday/day numeral, compact Roboto Flex metadata and bold same-family summary emphasis in EN/ES, narrow/large-text layouts and light/dark appearances. Actual fonts/metrics and collapsed header remain pending. No tests run.
 
 Session 26 (D240–D242): verify reversible scroll-linked header collapse, same selected date, pinned editorial strip, no duplicate accessible date/summary nodes, paragraph restoration, bounded daily font variation, focus and list position, paging/past reveal gesture ownership, finished-day tomorrow preview, coverage, light/dark, large text and reduced motion. No tests run.
+
+Session 27 (D243–D245): verify candidate native shapes fit stable date cell, selected/today and heat/dot modes, legibility, widget internal bounds and accessible roles, same functional geometry across months, no decorative Schedule shapes or artwork outside Month, large-text and reduced-motion fallback. Exact presets and device proof pending. No tests run.
