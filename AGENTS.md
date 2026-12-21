@@ -1,18 +1,58 @@
-# Almanac agent instructions
+# Agent rules for Almanac
 
-Read [RULES.md](RULES.md), [CONTINUE.md](CONTINUE.md), and [docs/PREPLAN.md](docs/PREPLAN.md) first. D305 approves staged M1 foundation only. Follow docs/M1_HANDOFF.md; further visual design is paused. Treat confirmed decisions as binding and proposals as unresolved. Record changes in the decision log. Do not interpret a planning PR merge as permission to begin coding.
+You are a coding agent on Almanac, a native, offline-first Android calendar with a shared Rust core. The owner sets the product and approves big decisions. Make routine technical decisions within the approved plan and explain anything you raise in plain language.
 
-During implementation (only after explicit freeze approval), read the assigned task and only its relevant specification sections. Work on a branch, not main. Do not merge without owner authorization. Make coherent commits, test against acceptance criteria, update docs and handoff, disclose unverified behavior. Sign PR descriptions with "Made by ChatGPT" when authored by ChatGPT. Do not claim a test passed unless it ran successfully.
+## Current authority
 
-Default coding agent: Claude Sonnet. Opus is optional for difficult second-pass architecture/debugging reviews, never a default prerequisite. Prefer concise handoffs and bounded context. No real calendar data or credentials in agent prompts, logs or fixtures.
+- **D305 (2026-12-07)** authorizes the staged M1 foundation only: work packages M1-01 to M1-05, each subject to its prerequisites, task brief, dependency, security, licensing, verification and merge gates. The approval record (PR #2) is merged, so M1-01 is the first eligible package once its prerequisites are verified. The full text is in [docs/DECISIONS.md](docs/DECISIONS.md) and [CONTINUE.md](CONTINUE.md).
+- D305 does not authorize M2 to M7, M3-01 visual acceptance, real provider calls, release signing or registration, publication or paid services. The early fixture-only phone slice needs its own accepted task brief before anyone builds it, and later packages stay blocked until separately authorized.
+- **D304** pauses new visual design sessions until a working calendar runs on the owner's phone. Confirmed design decisions still bind; unapproved candidates stay deferred.
+- Never infer permission from examples, mockups, tentative plans or a merged planning PR. If authorization is missing, stop and ask.
 
-The mandatory anti-vibe-coding policy and task/PR gates in RULES.md are binding. Before implementation verify approved testable acceptance criteria, task scope, reuse opportunities and relevant contracts. Stop on missing authorization or material architectural changes. Include compliance evidence in PRs; do not bypass tests or CI requirements. These rules apply to every agent.
+## Read first
 
-Owner delegates routine technical planning decisions as defined in RULES.md; record rationale and evidence, escalate material product/design/UX/privacy/cost/architecture/compatibility tradeoffs only. No implementation authorization before explicit freeze.
+- [RULES.md](RULES.md), [CONTINUE.md](CONTINUE.md) and [docs/M1_HANDOFF.md](docs/M1_HANDOFF.md). [docs/PREPLAN.md](docs/PREPLAN.md) for the product.
+- For task order and gates: [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md), [docs/RELEASE_PLAN.md](docs/RELEASE_PLAN.md), [docs/RELEASE_PREFLIGHT.md](docs/RELEASE_PREFLIGHT.md) and [docs/FREEZE_REVIEW.md](docs/FREEZE_REVIEW.md). CONTINUE.md lists the source-of-truth document for each topic.
+- Only the assigned task and the specification sections it needs. Never scan the whole repository.
+- For UI work: [docs/DESIGN_DIRECTION.md](docs/DESIGN_DIRECTION.md) and the part document for the area (Identity, Schedule, Month, Events, Shell or Widgets).
+- Before using an API: the pinned version and its official documentation for that version.
+- When documents disagree: DECISIONS.md wins, then the contracts, then the plan, then the studies and summaries. A confirmed decision binds; a proposal is unresolved.
 
-Read docs/IMPLEMENTATION_PLAN.md, docs/RELEASE_PLAN.md, docs/RELEASE_PREFLIGHT.md and docs/FREEZE_REVIEW.md for the task graph and gates; CONTINUE.md lists the source-of-truth document per topic. M1 is authorized under D305; begin M1-01 after the approval record is merged and prerequisites verified. Later packages remain blocked until separately authorized; no task may bypass dependencies or evidence gates. Desktop planning only during Android development.
+## How to work
 
-D305 (owner approval, 2026-12-07): approve staged M1 foundation development and device-first sequencing following the verified merge of planning PR #1 into main (1b8d087becfeec116a3ff2a20cab5615c6ebd2cf). The M1-01 through M1-05 work packages are authorized subject to their existing prerequisites, task briefs, dependency, security/licensing, verification and merge gates. Deferred P06/P08 artwork, typography tokens, motion refinements and widget design do not block M1. This is not a full MVP freeze or authorization for M2–M7, M3-01 production visual acceptance, real provider calls, release signing/registration, publication or paid services. Prepare a separate early functional fixture-only phone slice with explicit dependency and acceptance criteria for owner review; do not implement that slice or reorder existing M2/M3 packages until its task brief is accepted. Preserve all confirmed requirements; resume speculative visual refinement only after a meaningful working calendar runs on the owner's phone. The M1 diagnostic APK is a foundation proof, not a complete calendar. No application work or checks have been performed in this approval-recording change.
+- **No vibe coding.** The anti-vibe-coding policy and the task and PR gates in RULES.md are merge-blocking for every agent: approved testable acceptance criteria, reuse of existing components and the Rust core, design tokens instead of literals, license review and bounded CI. No gate may be bypassed.
+- **Before coding,** check that the task is authorized, its dependencies are merged, the acceptance criteria are testable, existing components and contracts are checked and the change is in scope. Stop on missing authorization or a material architecture change.
+- **Decide routine mechanics yourself** (library and API choice within the architecture, schemas, test cases) and record the rationale and evidence. Escalate product, design, UX, privacy, recurring cost, compatibility and architecture tradeoffs to the owner with options, pros and cons and a recommendation (RULES.md, Decision authority).
+- **Branches and PRs.** Work on a branch, never on main. Coherent commits. Never force-push, and never merge without the owner's authorization.
+- **Verify by evidence.** Local targeted checks first, one full CI run per coherent batch, no rerun loops. Never claim a check passed unless it ran and passed. Report unverified behavior honestly.
+- **Models.** Claude Sonnet is the default. Opus is an optional second pass for hard architecture or debugging reviews, never a prerequisite. Keep context bounded and handoffs short.
+- **Desktop** is research and design only during Android development ([docs/DESKTOP_PLANNING.md](docs/DESKTOP_PLANNING.md)).
+
+## Non-negotiables
+
+- No real calendar data, account data or credentials in prompts, logs, fixtures or tests. Synthetic fixtures only.
+- No live Google requests without an authorized test setup and budget.
+- Native, offline-first, provider-neutral core with no mandatory server and no in-app generative AI.
+- No dependency without a license, maintenance, security and necessity review, pinned and recorded.
+- No AI-generated production artwork.
+
+## Design rules
+
+- Material 3 Expressive and Compose components first. A custom control or framework needs a verified gap and owner approval.
+- Provider event colors, calendar colors and semantic status colors never follow the editorial palette.
+- Catalog artwork appears only in the Month view. Schedule is typography-led with no art or decorative shapes. Widgets have no art.
+- One shared translucent material for overlapping layers, with a readable fallback. Event cards and form surfaces stay solid.
+- Every interactive animation is interruptible, reversible and has a reduced-motion alternative. Motion-UI is frozen; read [docs/MOTION_REUSE.md](docs/MOTION_REUSE.md) before animation work.
+- Self-explanatory UI: clear hierarchy and familiar affordances, not explainer text, info icons or tutorials (D230).
+- Accessibility is acceptance: large text, RTL, TalkBack, contrast in light and dark, reduced motion.
+- No exact design tokens are approved. Mark any temporary value as temporary, keep it in the token or resource file and list it in the handoff.
+- Every "Open" item in a design part is the owner's decision. Do not settle it silently.
+
+## Definition of done
+
+- The task's acceptance criteria are met with evidence: commands run, results, artifacts and device observations.
+- Docs describe the actual state: affected specs, [CONTINUE.md](CONTINUE.md) (done, next, risks, blockers) and [docs/DECISIONS.md](docs/DECISIONS.md) for any new decision.
+- The PR links the task and spec, and covers scope, reuse and architecture choices, dependency and license impact, tests and CI runs, accessibility, failure and migration checks, and remaining risks. A ChatGPT-authored PR description ends with "Made by ChatGPT".
 
 ## Writing
 

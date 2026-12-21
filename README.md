@@ -22,6 +22,7 @@ Android first. Other platforms will reuse the Rust core with their own native in
 | Understand the product | [Pre-plan](docs/PREPLAN.md) · [Architecture](docs/ARCHITECTURE.md) |
 | See what has been decided | [Decision log](docs/DECISIONS.md) |
 | See what is being built next | [Handoff](CONTINUE.md) · [M1 handoff](docs/M1_HANDOFF.md) · [Implementation plan](docs/IMPLEMENTATION_PLAN.md) |
+| Work on the design | [Design direction](docs/DESIGN_DIRECTION.md) |
 | Change the code | [AGENTS.md](AGENTS.md) · [RULES.md](RULES.md) |
 
 ## License
