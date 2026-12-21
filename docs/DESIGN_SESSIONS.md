@@ -1,4 +1,9 @@
-# Almanac — Visual direction (M0)
+# Almanac design sessions (chronological record)
+
+This file holds every design session from 2026-12-04 to 2026-12-07, in the order they happened. It used to be `DESIGN_DIRECTION.md` (title "Almanac — Visual direction (M0)") and moved here on 2026-12-21, unchanged below this note. Older documents that cite "DESIGN_DIRECTION.md" or "DESIGN_DIRECTION.md §P06" mean this file.
+
+Read [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md) and its part documents for the current direction. Use this file to see how a decision was reached. Where the two disagree, [DECISIONS.md](DECISIONS.md) decides.
+
 
 > **Active functional color direction (D212–D214):** neutral-based surfaces with subtle monthly tint and curated light/dark role sets; monthly derived primary accent replaces fixed red. Daily changes affect editorial accents only. Earlier monochrome/red proposals below are historical where conflicting. See [SEMANTIC_COLOR_STUDY.md](SEMANTIC_COLOR_STUDY.md).
 
