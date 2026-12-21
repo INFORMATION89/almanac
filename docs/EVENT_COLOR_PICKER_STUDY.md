@@ -1,6 +1,6 @@
 # Event color picker — session 23 proposal
 
-2026-12-07 · M0 / P06/P08. Resume deferred D189 print-inspired swatch reference (Westbund Pink / PANTONE 232 U; owner-supplied image described in DESIGN_DIRECTION.md, not copied). D230 requires understandable visual hierarchy without excessive explainers. All examples synthetic; no provider palette, exact tokens or implementation approved.
+2026-12-07 · M0 / P06/P08. Resume deferred D189 print-inspired swatch reference (Westbund Pink / PANTONE 232 U; owner-supplied image described in DESIGN_SESSIONS.md, not copied). D230 requires understandable visual hierarchy without excessive explainers. All examples synthetic; no provider palette, exact tokens or implementation approved.
 
 A — Expanded swatch strip (recommended): shared-material picker surface with horizontal rounded swatches, equal-size swatches show a clear selection mark and selected name (D232 supersedes selected enlargement); calendar default is a clearly labeled first choice. Stable 48dp minimum touch target, readable name and optional actual RGB in details, no decorative Pantone metadata. Use a scrollable strip for a bounded visible subset with downward gesture/handle expansion to the full grid within the same picker (D231; supersedes the text action), especially large provider palettes. The selected ID remains stable, use existing native selection/layout/animation primitives; no independent picker framework.
 

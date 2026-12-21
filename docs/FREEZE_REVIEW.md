@@ -9,7 +9,7 @@ Status: **STAGED M1 APPROVED (D305, 2026-12-07); full freeze remains open.** M0 
 | P03 Toolchain/licensing | Documentary complete as candidate set with verified versions/licenses (TOOLCHAIN_CANDIDATE.md) | play-services-auth version unread (registry host unreachable here); all build/alignment gates M1 |
 | P04 Google provider | Documentary complete; policy facts verified (GOOGLE_AUTHORIZATION.md) | O-03 setup; OD-05; device proof M2 |
 | P05 Time/recurrence | Documentary complete: jiff time authority, tzdb policy, floating rrule adapter, DST/UNTIL cases | Provider DST-gap behaviour and corpus M2-02/M2-09 |
-| P06 MVP design specification | **Open — needs owner.** Specimen brief prepared (DESIGN_DIRECTION.md §P06) | Owner specimen sessions; tokens |
+| P06 MVP design specification | **Open — needs owner.** Specimen brief prepared (DESIGN_SESSIONS.md §P06) | Owner specimen sessions; tokens |
 | P07 Notifications/widgets/directions/navigation | Documentary complete (PLATFORM_INTEGRATIONS.md) | OD-01; device gates M3-06/M4-04/M4-05 |
 | P08 Editorial identity | Technical spec and algorithm review complete (EDITORIAL_IDENTITY.md) | **Owner**: palettes, catalog, shapes, templates, specimens; OD-07 |
 | P09 Release preflight | Documentary complete (RELEASE_PREFLIGHT.md) | OD-02…OD-06 and O-items (owner actions) |
@@ -72,7 +72,7 @@ Plain-language summaries; each has a recommendation. Optional comments welcome.
 - **OD-05 Domain for Google verification (recurring cost).** Google requires the homepage and privacy policy on a verified domain you own; it is unclear whether a free GitHub Pages address qualifies. *Recommendation:* buy a domain (small yearly fee) before submitting verification; *alternative:* try GitHub Pages first and accept possible delay.
 - **OD-06 Name clearance.** Two iPhone apps already use "Almanac" in the calendar/events space. *Recommendation:* free desk search now (plan in RELEASE_PREFLIGHT.md §3), decide before 1.0; professional search only if you plan store distribution or trademark registration.
 - **OD-07 Small custom image treatments.** Duotone/dither/halftone are a few small integer functions; no maintained library provides exactly these. RULES.md rule 1 requires your approval for the exception. *Recommendation:* approve.
-- **Design collaboration (P06/P08).** Specimen sessions per DESIGN_DIRECTION.md §P06, including: contextual sentence wording, collapsed past-events row, tomorrow preview density, default widget redaction (proposed: time only), and palette/artwork/shape catalog counts (≥13 palettes, 13–20 bundled artworks).
+- **Design collaboration (P06/P08).** Specimen sessions per DESIGN_SESSIONS.md §P06, including: contextual sentence wording, collapsed past-events row, tomorrow preview density, default widget redaction (proposed: time only), and palette/artwork/shape catalog counts (≥13 palettes, 13–20 bundled artworks).
 
 ## 6. Freeze options for the owner (unchanged in principle)
 1. **Staged freeze** after P06 specimens are approved and OD-02/OD-03 are answered: authorize M1 only (foundation proof), plus M3-01 design tokens; everything else stays gated by its dependencies and evidence.

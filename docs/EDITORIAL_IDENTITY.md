@@ -3,7 +3,7 @@
 
 > **Active artwork scope (D209–D211):** Month-only artwork presentation for now. Earlier Schedule/widget artwork references below are historical or deferred. Retain palette, typography and native decorative shapes on those surfaces; do not render catalog artwork there. See EDITORIAL_PAIRING_STUDY.md and DECISIONS.md. No implementation authorization.
 
-## 1. Review of the earlier proposed algorithm (DESIGN_DIRECTION.md)
+## 1. Review of the earlier proposed algorithm (now DESIGN_SESSIONS.md)
 | Concern | Finding | Resolution |
 |---|---|---|
 | Determinism | "Stable seed" was unspecified; language hash functions (Rust `DefaultHasher`, Kotlin `hashCode`) are not stable across versions/platforms; floating-point colour math can differ across devices. | No hashing or RNG at all: selection uses modular rotation over curated order fields and integer arithmetic only (§3). Pixel treatments use integer math so output is byte-identical (golden checksums). |
@@ -54,7 +54,7 @@ Performance targets (to measure at M3-08 on the reference device): one rendition
 Determinism across restarts and processes; golden checksums for each treatment; adjacent-day/month difference where catalog allows; annual difference for each month over p years; catalog lint; fallback when no compatible artwork; withdrawal re-resolution; cache eviction and re-render equality; contrast checks per palette/role in light and dark; reduced-motion transitions; rendition timing on reference device.
 
 ## 8. What needs the owner (P06/P08)
-Palette values and count (≥13), daily variant sets, initial artwork list (proposal: 13–20 bundled items so every palette has a compatible bundled artwork), shape families, templates and type roles, approval of representative specimens (DESIGN_DIRECTION.md §P06 specimen brief). The algorithm above does not constrain visual taste beyond the counts it needs.
+Palette values and count (≥13), daily variant sets, initial artwork list (proposal: 13–20 bundled items so every palette has a compatible bundled artwork), shape families, templates and type roles, approval of representative specimens (DESIGN_SESSIONS.md §P06 specimen brief). The algorithm above does not constrain visual taste beyond the counts it needs.
 
 ## OD-07 follow-up — hybrid direction confirmed; backend unresolved
 See ARTWORK_TREATMENT_REVIEW.md. Proposed pure integer effects are reference semantics. Owner approves maintained-library-first hybrid, including narrowly justified small custom functions only for demonstrated gaps. ditherlib 1.0.0 provides ordered dithering and halftone with custom palettes; assess maintained-library fit first, preserve approved visual intent and native decoding/encoding. Exact integer determinism/duotone compatibility and dependency graph must be verified. No blanket exception, package installed or implementation approved. OD-07 decision recorded (D159); M3-08 requires exact backend review, licensing, evidence and approved specimens before implementation.
