@@ -52,7 +52,29 @@ You are a coding agent on Almanac, a native, offline-first Android calendar with
 
 - The task's acceptance criteria are met with evidence: commands run, results, artifacts and device observations.
 - Docs describe the actual state: affected specs, [CONTINUE.md](CONTINUE.md) (done, next, risks, blockers) and [docs/DECISIONS.md](docs/DECISIONS.md) for any new decision.
-- The PR links the task and spec, and covers scope, reuse and architecture choices, dependency and license impact, tests and CI runs, accessibility, failure and migration checks, and remaining risks. A ChatGPT-authored PR description ends with "Made by ChatGPT".
+- The PR links the task and spec, and covers scope, reuse and architecture choices, dependency and license impact, tests and CI runs, accessibility, failure and migration checks, and remaining risks.
+
+## Skills
+
+The owner's skills are on their computer, not in this repo. Before a task, check your session's skill list and run the one that fits, even if the owner doesn't name it.
+
+| When | Skill |
+|---|---|
+| The owner says "catch up", or returns to an old thread | `catch-up` |
+| Opening a pull request | `file-pr` |
+| The owner asks you to watch a pull request | `babysit-pr` |
+| An old pull request has to fit today's `main` | `modernize` |
+| Writing any comment on GitHub | `leaving-pr-comments` |
+| Looking over a screen or mockup before the owner sees it | `nudge` |
+
+Run each skill as written, with these settings for this repo:
+
+- **Ask the owner first** before a force push, closing a pull request or issue, or deleting a branch. Where a skill would rebase a pushed branch, merge `main` into it instead.
+- `file-pr`: open finished work as ready for review. Use a draft only while work is unfinished.
+- `babysit-pr`: run `pr-wait` with `--until green`, because the default waits for a review bot this repo doesn't have. This is the allowed way to wait for CI. If the pull request has no checks, don't start it: look once and report. Put its fixes in one push.
+- `nudge` gives an opinion on screens that exist. It doesn't replace the owner's decision or start a design session (D304).
+- End pull request descriptions the way `file-pr` does, naming the model that did the work. This replaces "Made by ChatGPT" wherever a document here still asks for it.
+- If a skill isn't in your list, follow this file and carry on.
 
 ## Writing
 
